@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T07:42:51.365Z",
+ "updatedAt": "2026-11-28T19:58:29.256Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -26127,6 +26127,13 @@
   },
   "p-e-w/heretic": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "nolist_policy",
+     "url": "https://news.ycombinator.com/item?id=50676672",
+     "date": "2026-11-28T11:42:26Z",
+     "snippet": "Farewell (891 points)"
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49804458",
@@ -115470,13 +115477,35 @@
   "sayyadirfanali/myna": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "Octoth0rpe",
+     "url": "https://news.ycombinator.com/item?id=50677863",
+     "date": "2026-11-28T14:09:47Z",
+     "snippet": "My current two favs are: - Myna: https://github.com/sayyadirfanali/Myna/tree/main - SF Mono: https://developer.apple.com/fonts/ Hack is a great font overall, but I strongly prefer a slashed zero over a dotted one. I recognize how that's problematic for Nordic users though."
+    },
+    {
      "source": "HN front page",
      "author": "birdculture",
      "url": "https://news.ycombinator.com/item?id=45849342",
      "date": "2025-11-07T18:27:36Z",
      "snippet": "Myna: Monospace typeface designed for symbol-heavy programming languages (407 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-11-28T19:58:28.362Z",
+   "meta": {
+    "name": "Myna",
+    "fullName": "sayyadirfanali/Myna",
+    "description": "monospace typeface designed for symbol-rich programming",
+    "homepage": null,
+    "stars": 1656,
+    "language": "Python",
+    "topics": [],
+    "license": "OFL-1.1",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-06-17T17:34:57Z"
+   },
+   "listedAt": "2026-11-28T19:58:29.255Z"
   },
   "matisojka/qqqa": {
    "mentions": [
@@ -116475,13 +116504,13 @@
      "snippet": "Show HN: Pyscn – Python code quality analyzer for vibe coders (136 points)"
     }
    ],
-   "checkedAt": "2026-11-21T19:11:45.785Z",
+   "checkedAt": "2026-11-28T19:58:28.572Z",
    "meta": {
     "name": "pyscn",
     "fullName": "ludo-technologies/pyscn",
     "description": "Code quality analysis for Python in the age of AI coding.",
     "homepage": "https://docs.codescan.dev/",
-    "stars": 1116,
+    "stars": 1121,
     "language": "Go",
     "topics": [
      "architecture-analysis",
@@ -116495,7 +116524,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-14T14:09:31Z"
+    "pushedAt": "2026-11-26T11:40:56Z"
    },
    "listedAt": "2026-11-21T19:11:46.227Z"
   },
@@ -160434,6 +160463,13 @@
     {
      "source": "HN comment",
      "author": "yababa_y",
+     "url": "https://news.ycombinator.com/item?id=50680144",
+     "date": "2026-11-28T17:50:47Z",
+     "snippet": "except the trajectory contains more information than just the endpoints. sometimes you want to capture and splice good examples to amplify the ability of the language model to find and stay into that basin. \"few-shot learning\" is still one of the most powerful in-context techniqu"
+    },
+    {
+     "source": "HN comment",
+     "author": "yababa_y",
      "url": "https://news.ycombinator.com/item?id=50672568",
      "date": "2026-11-27T23:07:05Z",
      "snippet": "(but beyond what siblings said, that's what motivated me to build https://github.com/emberian/cv . it's also great for making custom trajectories that splice the best out of several sessions. rewind&regenerate-with-oracle-advice is a more reliable workflow than refactor-and-conti"
@@ -164720,7 +164756,7 @@
      "snippet": "most tweets you see were written in the last day. most great tweets happened in the past! free extension here: https://github.com/polymathematics/motmot"
     }
    ],
-   "checkedAt": "2026-11-21T19:11:46.027Z",
+   "checkedAt": "2026-11-28T19:58:28.787Z",
    "meta": {
     "name": "motmot",
     "fullName": "polymathematics/motmot",
@@ -166382,13 +166418,46 @@
   "alesha-pro/llm.asm": {
    "mentions": [
     {
+     "source": "Fosstodon",
+     "author": "mastodon:reverend@social.undeadnetwork.de",
+     "url": "https://social.undeadnetwork.de/@reverend/117693628219790114",
+     "date": "2026-11-28T10:37:27.000Z",
+     "snippet": "The Pervertet Dance – Cut The Balls! The Liquidation of the Internet and the End of Market Capitalism 2026 was yet another year of radical change. The digital space has transformed at a breathtaking pace. While the public is slowly (and rightly) becoming frightened and feels it h"
+    },
+    {
      "source": "HN front page",
      "author": "miohtama",
      "url": "https://news.ycombinator.com/item?id=50648365",
      "date": "2026-11-25T22:15:34Z",
      "snippet": "Bare Metal Qwen (136 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-11-28T19:58:28.996Z",
+   "meta": {
+    "name": "llm.asm",
+    "fullName": "alesha-pro/llm.asm",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "homepage": null,
+    "stars": 2799,
+    "language": "Assembly",
+    "topics": [
+     "assembly",
+     "avx2",
+     "bare-metal",
+     "llm",
+     "machine-learning",
+     "nasm",
+     "osdev",
+     "qwen",
+     "transformer",
+     "x86-64"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-28T18:24:45Z"
+   },
+   "listedAt": "2026-11-28T19:58:29.256Z"
   },
   "lsernau/grh-lean": {
    "mentions": [
@@ -167024,6 +167093,61 @@
      "url": "https://hachyderm.io/@jriou/117692655736545299",
      "date": "2026-11-28T06:30:08.000Z",
      "snippet": "Yesterday, I plugged our open source tool called Canary NG to measure the availability and latency of our database endpoints on one of our etcd clusters. Naively, I thought it would be a good option to use password authentication, like any database management system out there. Th"
+    }
+   ]
+  },
+  "andrewaylett/jj-gh": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "andrewaylett",
+     "url": "https://news.ycombinator.com/item?id=50678112",
+     "date": "2026-11-28T14:32:46Z",
+     "snippet": "I had a similar thought, and the result is https://github.com/andrewaylett/jj-gh/ One feature I quite enjoy is the ability to sync PR summaries to match their commit message. Another is the fix up, which reparents any PRs that might have been shuffled since they were created. I'm"
+    }
+   ]
+  },
+  "rmcrackan/libation": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "l0b0",
+     "url": "https://news.ycombinator.com/item?id=50678072",
+     "date": "2026-11-28T14:28:44Z",
+     "snippet": "For anyone who still has credits, or want to buy Audible exclusives, there's https://github.com/rmcrackan/Libation . Worked for me. As a second step, I would recommend pausing your subscription. If they don't renege, I'll cancel mine."
+    }
+   ]
+  },
+  "okapia/titi": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "opk",
+     "url": "https://news.ycombinator.com/item?id=50676724",
+     "date": "2026-11-28T11:51:28Z",
+     "snippet": "I've made a couple of attempts at trying to get an asm.js or wasm build of zsh working in a browser as a way to put a demo on the zsh website. But I'm more of a systems person with little clue about web tech so never got as far as something usable. The furthest I got involved rew"
+    }
+   ]
+  },
+  "mjl-/qwm": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "marttt",
+     "url": "https://news.ycombinator.com/item?id=50676271",
+     "date": "2026-11-28T10:09:31Z",
+     "snippet": "A Rio fork for Inferno would be (or, would have been :) great, IMO the original poor-mans-Classic-Windows look is not that compelling. There is the qwm window manager [1], though. There's still a strange charm to how small the Inferno system is, and the wm/sh shell also has a nic"
+    }
+   ]
+  },
+  "gregbell/unlab": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "gregbell",
+     "url": "https://news.ycombinator.com/item?id=50675565",
+     "date": "2026-11-28T07:36:59Z",
+     "snippet": "Super fun and impressive project. I really love how fast it all starts up and the wayland compositor performance is crazy. It got me excited enough to do this too https://news.ycombinator.com/item?id=50675517 (the hard part is all done by unkernel). Code at https://github.com/gre"
     }
    ]
   }
@@ -167784,6 +167908,7 @@
   "48420827": 1793608060819,
   "48434240": 1795244512767,
   "48449187": 1793608065776,
+  "48450261": 1795895871740,
   "48466488": 1793608039681,
   "48528029": 1793608070784,
   "48542100": 1793608060658,
@@ -167914,21 +168039,21 @@
   "50484421": 1795680652538,
   "50488230": 1795813991585,
   "50494696": 1795851739923,
-  "50510042": 1795851740414,
-  "50513451": 1795851740515,
-  "50520076": 1795851740848,
-  "50555002": 1795851740286,
-  "50565484": 1795851740742,
-  "50577613": 1795851740277,
-  "50583761": 1795851740783,
-  "50600771": 1795851740838,
-  "50622809": 1795851740215,
-  "50630809": 1795851740291,
-  "50643310": 1795851740198,
-  "50643767": 1795851740849,
-  "50649864": 1795851740248,
-  "50655664": 1795851739686,
-  "50656763": 1795851740152,
-  "50657957": 1795851740716
+  "50510042": 1795895872127,
+  "50513451": 1795895871927,
+  "50520076": 1795895872249,
+  "50555002": 1795895871640,
+  "50565484": 1795895871869,
+  "50577613": 1795895871928,
+  "50583761": 1795895872237,
+  "50600771": 1795895871997,
+  "50622809": 1795895871599,
+  "50630809": 1795895872041,
+  "50643310": 1795895871634,
+  "50643767": 1795895872199,
+  "50649864": 1795895871750,
+  "50655664": 1795895871565,
+  "50656763": 1795895871579,
+  "50657957": 1795895871979
  }
 }
