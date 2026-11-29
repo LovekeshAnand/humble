@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T19:58:29.256Z",
+ "updatedAt": "2026-11-29T07:20:15.715Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -25598,6 +25598,13 @@
    "mentions": [
     {
      "source": "HN comment",
+     "author": "exhilaration",
+     "url": "https://news.ycombinator.com/item?id=50683909",
+     "date": "2026-11-29T01:02:49Z",
+     "snippet": "I'm personally using this locally: https://github.com/mateogon/pdf-narrator (it's a Python frontend for Kokoro) on my M1 Macbook Air (from 2020, with 8GB RAM) and it's incredible. I make my own audiobooks now - for free! My favorite voice is am_michael and here's a sample: https:"
+    },
+    {
+     "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49818923",
      "date": "2026-09-23T16:48:04Z",
      "snippet": "You might find this interesting, it seems to be exactly what you need to make an audio drama: https://github.com/Finrandojin/alexandria-audiobook Also the Qwen3-TTS demo is cool, you can describe the voice you want: https://huggingface.co/spaces/Qwen/Qwen3-TTS I came across both ",
@@ -33083,6 +33090,13 @@
   },
   "openobserve/openobserve": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Onavo",
+     "url": "https://news.ycombinator.com/item?id=50685561",
+     "date": "2026-11-29T06:41:18Z",
+     "snippet": "Separating compute and storage is fine and all but you have to make sure the scaling curve makes sense. Cloud native designs are great but until recently ram was extremely cheap and you can go very, very far with just a single node. Anything less than 10TB, until fairly recently "
+    },
     {
      "source": "Fosstodon",
      "author": "mastodon:camilleroux@mastodon.social",
@@ -42231,13 +42245,13 @@
      "author": "nik_ca"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:17.406Z",
+   "checkedAt": "2026-11-29T07:20:12.196Z",
    "meta": {
     "name": "xmpp-web",
     "fullName": "nioc/xmpp-web",
     "description": "Lightweight web chat client for XMPP server",
     "homepage": null,
-    "stars": 196,
+    "stars": 198,
     "language": "Vue",
     "topics": [
      "muc",
@@ -45768,7 +45782,7 @@
      "snippet": "Location: Munich, Germany Remote: Yes Willing to relocate: Yes Technologies: Rust, Typescript/JavaScript, C#/.NET, MongoDb, PostgresDb, Kafka, MQTT, React, React Native, RabbitMQ, Similarity Search, Vector Databases, CRDT, AWS, Azure, Pulumi, Terraform Résumé/CV: https://github.c"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:17.624Z",
+   "checkedAt": "2026-11-29T07:20:12.450Z",
    "meta": {
     "name": "Resume",
     "fullName": "ahmad2smile/Resume",
@@ -51438,7 +51452,7 @@
      "snippet": "A soccer tracking app for who is playing and who isn't and what positions.[^1] A weight tracking application.[^2] A time tracker for how many hours my daughter was driving.[^3] An app to help my wife randomly pick meals for the upcoming week.[^4] Logic (CLI) to organize finances "
     }
    ],
-   "checkedAt": "2026-11-22T06:42:17.933Z",
+   "checkedAt": "2026-11-29T07:20:12.688Z",
    "meta": {
     "name": "Soccer",
     "fullName": "jon49/Soccer",
@@ -51450,7 +51464,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-15T05:50:46Z"
+    "pushedAt": "2026-11-29T00:03:46Z"
    }
   },
   "jon49/weighttracker": {
@@ -51470,7 +51484,7 @@
      "snippet": "A soccer tracking app for who is playing and who isn't and what positions.[^1] A weight tracking application.[^2] A time tracker for how many hours my daughter was driving.[^3] An app to help my wife randomly pick meals for the upcoming week.[^4] Logic (CLI) to organize finances "
     }
    ],
-   "checkedAt": "2026-11-22T06:42:18.185Z",
+   "checkedAt": "2026-11-29T07:20:12.901Z",
    "meta": {
     "name": "WeightTracker",
     "fullName": "jon49/WeightTracker",
@@ -51482,7 +51496,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-15T06:01:57Z"
+    "pushedAt": "2026-11-27T08:01:44Z"
    }
   },
   "jon49/drive-time-tracking": {
@@ -58580,7 +58594,7 @@
      "snippet": "Set up a family chat, with a built-in helper agent? https://github.com/pkulak/barnaby-home"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:18.435Z",
+   "checkedAt": "2026-11-29T07:20:13.146Z",
    "meta": {
     "name": "barnaby-home",
     "fullName": "pkulak/barnaby-home",
@@ -87408,19 +87422,19 @@
      "snippet": "The Ubuntu DDoS drove me to build a new apt-cacher with two goals: be able to supply typical packages when the upstream is unavailable and be more reliable than the existing apt-cacher/apt-cacher-ng. It's looking like I'll be doing a 1.0 release next week (it's been in beta for ~"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:18.671Z",
+   "checkedAt": "2026-11-29T07:20:13.414Z",
    "meta": {
     "name": "apt-cacher-ultra",
     "fullName": "linsomniac/apt-cacher-ultra",
     "description": "An improved apt caching proxy with the goal of surviving upstream outages.",
     "homepage": null,
-    "stars": 30,
+    "stars": 33,
     "language": "Go",
     "topics": [],
     "license": "CC0-1.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-21T20:51:32Z"
+    "pushedAt": "2026-11-29T05:35:41Z"
    },
    "listedAt": "2026-11-22T06:42:20.117Z"
   },
@@ -105915,13 +105929,13 @@
      "snippet": "Show HN: Clawk – Give coding agents a disposable Linux VM, not your laptop (226 points)"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:19.023Z",
+   "checkedAt": "2026-11-29T07:20:13.681Z",
    "meta": {
     "name": "clawk",
     "fullName": "clawkwork/clawk",
     "description": "Give coding agents a disposable Linux VM, not your laptop",
     "homepage": null,
-    "stars": 1048,
+    "stars": 1052,
     "language": "Go",
     "topics": [
      "agent-sandbox",
@@ -111886,12 +111900,38 @@
    "mentions": [
     {
      "source": "HN front page",
+     "author": "p2detar",
+     "url": "https://news.ycombinator.com/item?id=50682659",
+     "date": "2026-11-28T22:12:15Z",
+     "snippet": "PocketBase has moved off GitHub (288 points)"
+    },
+    {
+     "source": "HN front page",
      "author": "Onavo",
      "url": "https://news.ycombinator.com/item?id=47062561",
      "date": "2026-02-18T16:11:00Z",
      "snippet": "Pocketbase lost its funding from FLOSS fund (125 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-11-29T07:20:13.936Z",
+   "meta": {
+    "name": "pocketbase",
+    "fullName": "pocketbase/pocketbase",
+    "description": "Open Source realtime backend in 1 file",
+    "homepage": "https://pocketbase.io",
+    "stars": 61601,
+    "language": "Go",
+    "topics": [
+     "authentication",
+     "backend",
+     "golang",
+     "realtime"
+    ],
+    "license": "MIT",
+    "archived": true,
+    "fork": false,
+    "pushedAt": "2026-10-26T18:07:11Z"
+   }
   },
   "khalildh/garment-notation": {
    "mentions": [
@@ -139185,13 +139225,46 @@
   "quickwit-oss/quickwit": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "Onavo",
+     "url": "https://news.ycombinator.com/item?id=50685561",
+     "date": "2026-11-29T06:41:18Z",
+     "snippet": "Separating compute and storage is fine and all but you have to make sure the scaling curve makes sense. Cloud native designs are great but until recently ram was extremely cheap and you can go very, very far with just a single node. Anything less than 10TB, until fairly recently "
+    },
+    {
      "source": "HN front page",
      "author": "francoismassot",
      "url": "https://news.ycombinator.com/item?id=38902042",
      "date": "2024-01-07T15:35:39Z",
      "snippet": "Show HN: Quickwit – OSS Alternative to Elasticsearch, Splunk, Datadog (145 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-11-29T07:20:14.204Z",
+   "meta": {
+    "name": "quickwit",
+    "fullName": "quickwit-oss/quickwit",
+    "description": "Cloud-native OSS search engine for observability",
+    "homepage": "https://quickwit.io",
+    "stars": 11823,
+    "language": "Rust",
+    "topics": [
+     "big-data",
+     "cloud-native",
+     "cloud-storage",
+     "distributed-tracing",
+     "log-management",
+     "logs",
+     "open-source",
+     "rust",
+     "search-engine",
+     "tantivy"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-27T18:02:40Z"
+   },
+   "listedAt": "2026-11-29T07:20:15.714Z"
   },
   "drmortalwombat/oscar64": {
    "mentions": [
@@ -140229,19 +140302,19 @@
      "snippet": "PC GEOS: the multitasking DOS-based GUI OS that evolved from a C64 desktop (135 points)"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:19.255Z",
+   "checkedAt": "2026-11-29T07:20:14.459Z",
    "meta": {
     "name": "pcgeos",
     "fullName": "bluewaysw/pcgeos",
     "description": "#FreeGEOS source codes. The offical home of the PC/GEOS operating system technology. For personal computing fans. For all developers and assembly lovers. For YOU!",
     "homepage": null,
-    "stars": 941,
+    "stars": 947,
     "language": "Assembly",
     "topics": [],
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-21T22:09:41Z"
+    "pushedAt": "2026-11-28T21:33:19Z"
    },
    "listedAt": "2026-11-07T21:47:49.973Z"
   },
@@ -146683,13 +146756,13 @@
      "snippet": "Keyd: Linux Key Remapper (143 points)"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:19.480Z",
+   "checkedAt": "2026-11-29T07:20:14.687Z",
    "meta": {
     "name": "keyd",
     "fullName": "rvaiya/keyd",
     "description": "A key remapping daemon for linux.",
     "homepage": null,
-    "stars": 6131,
+    "stars": 6152,
     "language": "C",
     "topics": [
      "c",
@@ -158268,7 +158341,7 @@
      "snippet": "1) One 5x Claude sub, one pro lite codex sub 2) Not really, the value proposition on the subs are just so much greater. 3) I'm using Claude Code and Codex, crucially thru Muster[0] which I've been working on. It's a herdr inspired Libghostty-powered terminal which understands age"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:17.147Z",
+   "checkedAt": "2026-11-29T07:20:11.998Z",
    "meta": {
     "name": "muster",
     "fullName": "amterp/muster",
@@ -158287,7 +158360,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-21T23:12:59Z"
+    "pushedAt": "2026-11-24T16:02:32Z"
    }
   },
   "mas-bandwidth/nova-tools": {
@@ -159863,13 +159936,13 @@
      "snippet": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU (315 points)"
     }
    ],
-   "checkedAt": "2026-11-22T06:42:19.722Z",
+   "checkedAt": "2026-11-29T07:20:14.911Z",
    "meta": {
     "name": "llama-modchip",
     "fullName": "synchopate/llama-modchip",
-    "description": "Zero-GPU CPU inference for 30B-284B MoE models (Qwen3.8 176.5B cold-cache certified in 28.26/48.35 GiB Cgroup v2, DeepSeek-V4 284B, Nemotron-30B) + RouteCrack 2.0.",
+    "description": "Zero-GPU CPU inference for 26B-284B MoE models (Inkling-2-Mini Monza-RS v3, Qwen3.8 176.5B, DeepSeek-V4 284B, Nemotron-30B) + AVX-512 Fusion & RouteCrack 2.0.",
     "homepage": "https://synchopate.github.io/",
-    "stars": 1401,
+    "stars": 1437,
     "language": "Python",
     "topics": [
      "ai-agents",
@@ -159881,6 +159954,7 @@
      "deepseek-v4",
      "gguf",
      "hpc",
+     "inkling2",
      "llama-cpp",
      "local-llm",
      "mamba2",
@@ -159895,7 +159969,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-21T08:22:56Z"
+    "pushedAt": "2026-11-28T08:12:53Z"
    },
    "listedAt": "2026-11-14T22:21:11.720Z"
   },
@@ -162784,12 +162858,40 @@
    "mentions": [
     {
      "source": "HN comment",
+     "author": "sva_",
+     "url": "https://news.ycombinator.com/item?id=50682667",
+     "date": "2026-11-28T22:13:17Z",
+     "snippet": "I have in the past few weeks grown very fond of an open source software called audiobookshelf, which you can selfhost. Besides the web interface, there are several front end apps like Absorb which allow you to then access your backend. https://github.com/advplyr/audiobookshelf"
+    },
+    {
+     "source": "HN comment",
      "author": "sandreas",
      "url": "https://news.ycombinator.com/item?id=50493501",
      "date": "2026-11-14T03:28:02Z",
      "snippet": "Interesting Story. Starting my own hardware music player as a learning project[1] (that will probably take years until the first release) I noticed how MANY music player projects are out there (software and hardware ones). This seems to be a field with so many different approache"
     }
-   ]
+   ],
+   "checkedAt": "2026-11-29T07:20:15.236Z",
+   "meta": {
+    "name": "audiobookshelf",
+    "fullName": "advplyr/audiobookshelf",
+    "description": "Self-hosted audiobook and podcast server",
+    "homepage": "https://audiobookshelf.org",
+    "stars": 15159,
+    "language": "JavaScript",
+    "topics": [
+     "audiobook-manager",
+     "audiobooks",
+     "audiobookshelf",
+     "podcasts",
+     "self-hosted"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-28T21:23:39Z"
+   },
+   "listedAt": "2026-11-29T07:20:15.715Z"
   },
   "jepl4r/sonix-player": {
    "mentions": [
@@ -163083,13 +163185,13 @@
      "snippet": "https://github.com/jamescherti/minimal-emacs.d is a great starting point for owning your config. On macOS: Install from emacs-plus in Homebrew On Linux: Install from your distro’s pkg manager."
     }
    ],
-   "checkedAt": "2026-11-22T06:42:19.929Z",
+   "checkedAt": "2026-11-29T07:20:15.515Z",
    "meta": {
     "name": "minimal-emacs.d",
     "fullName": "jamescherti/minimal-emacs.d",
     "description": "minimal-emacs.d - Emacs init.el and early-init.el for Better Defaults and Optimized Startup, intended to serve as a solid foundation for your vanilla Emacs configuration | Emacs Starter Kit",
     "homepage": "https://github.com/jamescherti/minimal-emacs.d",
-    "stars": 932,
+    "stars": 930,
     "language": "Emacs Lisp",
     "topics": [
      "emacs",
@@ -163107,7 +163209,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-21T14:41:37Z"
+    "pushedAt": "2026-11-29T04:41:57Z"
    }
   },
   "bbatsov/crux": {
@@ -167150,6 +167252,105 @@
      "snippet": "Super fun and impressive project. I really love how fast it all starts up and the wayland compositor performance is crazy. It got me excited enough to do this too https://news.ycombinator.com/item?id=50675517 (the hard part is all done by unkernel). Code at https://github.com/gre"
     }
    ]
+  },
+  "victoriametrics/victorialogs": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Onavo",
+     "url": "https://news.ycombinator.com/item?id=50685561",
+     "date": "2026-11-29T06:41:18Z",
+     "snippet": "Separating compute and storage is fine and all but you have to make sure the scaling curve makes sense. Cloud native designs are great but until recently ram was extremely cheap and you can go very, very far with just a single node. Anything less than 10TB, until fairly recently "
+    }
+   ]
+  },
+  "rootprint/rootprint": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Onavo",
+     "url": "https://news.ycombinator.com/item?id=50685561",
+     "date": "2026-11-29T06:41:18Z",
+     "snippet": "Separating compute and storage is fine and all but you have to make sure the scaling curve makes sense. Cloud native designs are great but until recently ram was extremely cheap and you can go very, very far with just a single node. Anything less than 10TB, until fairly recently "
+    }
+   ]
+  },
+  "yocontra/pulsar": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "contrahax",
+     "url": "https://news.ycombinator.com/item?id=50684822",
+     "date": "2026-11-29T03:48:39Z",
+     "snippet": "This is neat! Team ownership is novel for sure. Check out https://github.com/yocontra/pulsar (no central server or cloud services needed, and also OSS)"
+    }
+   ]
+  },
+  "dchichkov/progp": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "dchichkov",
+     "url": "https://news.ycombinator.com/item?id=50684316",
+     "date": "2026-11-29T02:09:50Z",
+     "snippet": "I agree, the issue with Lisp was that there are few developers that could use it efficiently. With AI, this is no longer an issue, so there might be a renaissance. It'd be good to compare notes - try pointing your agent at https://github.com/dchichkov/progp - maybe it'd pick up s"
+    }
+   ]
+  },
+  "zabaca/peat": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "uptownhr",
+     "url": "https://news.ycombinator.com/item?id=50682998",
+     "date": "2026-11-28T22:50:17Z",
+     "snippet": "I wanted branches, restore to any moment and scale to zero for my own Postgres on Kubernetes. I first built it on standard Postgres: CloudNativePG, ZFS snapshots for branches and a gateway I wrote for sleep and wake. It mostly worked, but every feature was a separate part to run "
+    }
+   ]
+  },
+  "riccardosottini/affrescoui": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "RiccardoSottini",
+     "url": "https://news.ycombinator.com/item?id=50677861",
+     "date": "2026-11-28T14:09:39Z",
+     "snippet": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run (123 points)"
+    }
+   ]
+  },
+  "yogthos/almaz": {
+   "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:Yogthos",
+     "url": "https://lobste.rs/c/nrdaab",
+     "date": "2026-11-28T21:04:58.286-06:00",
+     "snippet": "So, relatum is unrelated to the native regions feature in jolt. All the regions do is just memory map arrays to C, and then ensure anything allocated within a region gets collected. I use relatum as a schema for the app as seen [here](https://github.com/yogthos/almaz/blob/main/sr"
+    }
+   ]
+  },
+  "luchadave/lighthouse": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:dw@fedi.davewinter.link",
+     "url": "https://fedi.davewinter.link/@dw/01a22575-a786-7809-ab43-cf20165b4adc",
+     "date": "2026-11-29T03:59:59.359Z",
+     "snippet": "Introducing Lighthouse — A Personal Home for the Fediverse and RSS I've been working on another little self-hosted project called Lighthouse . I love RSS and feed readers, and I enjoy the Fediverse. Lighthouse brings those two things together in one interface, alongside photograp"
+    }
+   ]
+  },
+  "vats-ankur/hushtype": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:Ankur_Vats@mastodon.social",
+     "url": "https://mastodon.social/@Ankur_Vats/117697491795196409",
+     "date": "2026-11-29T03:00:00.000Z",
+     "snippet": "Voice typing is great until you remember every word goes to someone else's server, including the password you read out by mistake. So I wrote HushType: hold Right Ctrl, talk, let go. whisper.cpp transcribes on your own machine and the text is typed into whatever window you're in."
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -168039,21 +168240,21 @@
   "50484421": 1795680652538,
   "50488230": 1795813991585,
   "50494696": 1795851739923,
-  "50510042": 1795895872127,
-  "50513451": 1795895871927,
-  "50520076": 1795895872249,
-  "50555002": 1795895871640,
-  "50565484": 1795895871869,
-  "50577613": 1795895871928,
-  "50583761": 1795895872237,
-  "50600771": 1795895871997,
-  "50622809": 1795895871599,
-  "50630809": 1795895872041,
-  "50643310": 1795895871634,
-  "50643767": 1795895872199,
-  "50649864": 1795895871750,
-  "50655664": 1795895871565,
-  "50656763": 1795895871579,
-  "50657957": 1795895871979
+  "50510042": 1795936774883,
+  "50513451": 1795936774989,
+  "50520076": 1795936775302,
+  "50555002": 1795936774665,
+  "50565484": 1795936775008,
+  "50577613": 1795936774782,
+  "50583761": 1795936775618,
+  "50600771": 1795936775165,
+  "50622809": 1795936774609,
+  "50630809": 1795936774909,
+  "50643310": 1795936774687,
+  "50643767": 1795936775333,
+  "50649864": 1795936774845,
+  "50655664": 1795936774517,
+  "50656763": 1795936774602,
+  "50657957": 1795936775373
  }
 }
