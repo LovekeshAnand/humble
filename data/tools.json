@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T20:28:39.580Z",
+ "updatedAt": "2026-11-30T08:11:31.258Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -17816,6 +17816,13 @@
      "url": "https://news.ycombinator.com/item?id=50637220",
      "date": "2026-11-25T01:19:26Z",
      "snippet": "Matrix Multiplication is Θ(n^2.25) [pdf] (550 points)"
+    },
+    {
+     "source": "HN front page",
+     "author": "iamronaldo",
+     "url": "https://news.ycombinator.com/item?id=50632756",
+     "date": "2026-11-24T18:55:12Z",
+     "snippet": "OpenAI reveals they solved VP ≠ VNP before Anthropic (100 points)"
     },
     {
      "source": "HN front page",
@@ -44722,13 +44729,13 @@
      "snippet": "ArtCraft | Backend Engineer (Rust, MySQL) | Remote (Global) / Onsite (SF Bay Area and Atlanta, Georgia) | https://github.com/storytold/artcraft | https://getartcraft.com We’re experienced artists and engineers building source available controllable AI for artists, filmmakers, mus"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:34.143Z",
+   "checkedAt": "2026-11-30T08:11:27.986Z",
    "meta": {
     "name": "artcraft",
     "fullName": "storytold/artcraft",
     "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
     "homepage": "https://getartcraft.com",
-    "stars": 42025,
+    "stars": 42717,
     "language": "Rust",
     "topics": [
      "3d-graphics",
@@ -44740,7 +44747,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-20T21:20:38Z"
+    "pushedAt": "2026-11-28T20:59:00Z"
    },
    "listedAt": "2026-11-08T22:01:15.795Z"
   },
@@ -100423,13 +100430,35 @@
   "gam-team/got-your-back": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "kylehotchkiss",
+     "url": "https://news.ycombinator.com/item?id=50695145",
+     "date": "2026-11-30T02:45:37Z",
+     "snippet": "Protip: Got Your Back is a great tool to backup your entire Gmail archive to your hard drive. Its one thing to lose your account, its another to lose a decade+ of emails: https://github.com/GAM-team/got-your-back"
+    },
+    {
      "source": "Ask HN",
      "author": "rectalogic",
      "url": "https://news.ycombinator.com/item?id=42480887",
      "date": "2024-12-21T17:20:15.000Z",
      "snippet": "I use https://github.com/GAM-team/got-your-back for gmail"
     }
-   ]
+   ],
+   "checkedAt": "2026-11-30T08:11:28.226Z",
+   "meta": {
+    "name": "got-your-back",
+    "fullName": "GAM-team/got-your-back",
+    "description": "Got Your Back (GYB) is a command line tool for backing up your Gmail messages to your computer using Gmail's API over HTTPS.",
+    "homepage": "https://github.com/GAM-team/got-your-back/wiki",
+    "stars": 3172,
+    "language": "Python",
+    "topics": [],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-10T12:22:07Z"
+   },
+   "listedAt": "2026-11-30T08:11:31.257Z"
   },
   "prutya/next-self-hosted": {
    "mentions": [
@@ -109652,13 +109681,13 @@
      "snippet": "Show HN: I built a tiny LLM to demystify how language models work (915 points)"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:34.400Z",
+   "checkedAt": "2026-11-30T08:11:28.491Z",
    "meta": {
     "name": "guppylm",
     "fullName": "arman-bd/guppylm",
     "description": "A ~9M parameter LLM that talks like a small fish.",
     "homepage": null,
-    "stars": 4107,
+    "stars": 4112,
     "language": "Python",
     "topics": [],
     "license": null,
@@ -142326,13 +142355,13 @@
      "snippet": "Leantime: Open-Source Jira Alternative (181 points)"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:34.790Z",
+   "checkedAt": "2026-11-30T08:11:28.816Z",
    "meta": {
     "name": "leantime",
     "fullName": "Leantime/leantime",
     "description": "Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.",
     "homepage": "https://leantime.io",
-    "stars": 12137,
+    "stars": 12163,
     "language": "PHP",
     "topics": [
      "agile",
@@ -142359,7 +142388,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-23T06:26:14Z"
+    "pushedAt": "2026-11-25T16:47:54Z"
    },
    "listedAt": "2026-11-23T07:32:36.392Z"
   },
@@ -158200,7 +158229,7 @@
      "snippet": "Claude + Codex, both from work. Just those. https://github.com/oscscull/quarterdeck built my own harness. I had trouble with both claude and codex. In particular, managing multiple tasks in a kanban, syncing between my machines, making sure work is done on the right machine and c"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:35.020Z",
+   "checkedAt": "2026-11-30T08:11:29.078Z",
    "meta": {
     "name": "quarterdeck",
     "fullName": "oscscull/quarterdeck",
@@ -158212,7 +158241,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-19T15:59:36Z"
+    "pushedAt": "2026-11-25T06:33:31Z"
    }
   },
   "jonwiggins/optio": {
@@ -158727,13 +158756,13 @@
      "snippet": "The sort of work I pass through this system, it's mostly library work for multiplayer games. For example, my work on schema, my protobufs/flatbuffers language replacement for multiplayer games, parallelizes very nicely across 15 languages on the sprint system. https://github.com/"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:35.225Z",
+   "checkedAt": "2026-11-30T08:11:29.403Z",
    "meta": {
     "name": "schema",
     "fullName": "mas-bandwidth/schema",
-    "description": "A schema compiler that generates fast bit-packed serialization code from one definition, for C, C++, C#, Go, Rust, Java, JavaScript, Dart, Elixir, Lua, Luau and more. Game network packets, save files and cooked assets. A better alternative to Protocol Buffers and FlatBuffers.",
+    "description": "A schema compiler that generates fast bit-packed serialization code from one definition. A better, faster and more complete alternative to Protocol Buffers and FlatBuffers across all languages.",
     "homepage": null,
-    "stars": 51,
+    "stars": 53,
     "language": "Go",
     "topics": [
      "binary-serialization",
@@ -158760,7 +158789,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-23T05:42:34Z"
+    "pushedAt": "2026-11-28T05:12:56Z"
    },
    "listedAt": "2026-11-23T07:32:36.392Z"
   },
@@ -163468,7 +163497,7 @@
      "snippet": "Mine has Mullvad and AirVPN built in. It's specifically for Port forwarding for P2P downloads. Feel free to try it. You can specify particular APPs so that the entire PC doesn't have to go through the proxy. It also supports multiple layers and traffic splitting. https://github.c"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:35.520Z",
+   "checkedAt": "2026-11-30T08:11:29.693Z",
    "meta": {
     "name": "vpn-manager",
     "fullName": "DennySORA/vpn-manager",
@@ -163533,7 +163562,7 @@
      "snippet": "I use both Kindle to read my e-books and calibre to manage an e-library on my computer. I also actively use highlights and notes to save sections I'd like to return to later, so I needed a good tool to sync them. Couldn't find one and designed my own today. Feel free to use :) ht"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:35.770Z",
+   "checkedAt": "2026-11-30T08:11:29.982Z",
    "meta": {
     "name": "kindle-annotation-sync",
     "fullName": "Artieficr/kindle-annotation-sync",
@@ -163550,7 +163579,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-16T02:54:21Z"
+    "pushedAt": "2026-11-29T13:20:01Z"
    }
   },
   "artieficr/kindle-an": {
@@ -165237,7 +165266,7 @@
      "snippet": "... but, I'll take your bait again. This repo is from 9 months ago, well pre-Fable, and it shows the AIs ability to work with an existing code-base and implement something significant. Unfortunately, ganeti is a pretty dead-end project so this never got any traction, even I decid"
     }
    ],
-   "checkedAt": "2026-11-23T07:32:36.088Z",
+   "checkedAt": "2026-11-30T08:11:30.410Z",
    "meta": {
     "name": "ganeti",
     "fullName": "linsomniac/ganeti",
@@ -167517,13 +167546,34 @@
   "google-antigravity/antigravity-cli": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "sbinnee",
+     "url": "https://news.ycombinator.com/item?id=50694078",
+     "date": "2026-11-30T00:23:50Z",
+     "snippet": "Oh. When did they implement ACP? When they migrated to antigravity, they didn’t port ACP support from gemini cli and that led me to stop using it gemini models. When they just released the first antigravity cli on GitHub, I searched for ACP issue and there it was. The funny thing"
+    },
+    {
      "source": "HN front page",
      "author": "bloopernova",
      "url": "https://news.ycombinator.com/item?id=50686688",
      "date": "2026-11-29T10:46:31Z",
      "snippet": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token (524 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-11-30T08:11:30.729Z",
+   "meta": {
+    "name": "antigravity-cli",
+    "fullName": "google-antigravity/antigravity-cli",
+    "description": "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.",
+    "homepage": null,
+    "stars": 3308,
+    "language": null,
+    "topics": [],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-29T03:17:49Z"
+   }
   },
   "dwmkerr/hacker-laws": {
    "mentions": [
@@ -167533,6 +167583,39 @@
      "url": "https://news.ycombinator.com/item?id=50684792",
      "date": "2026-11-29T03:42:13Z",
      "snippet": "Hacker Laws (114 points)"
+    }
+   ]
+  },
+  "interplanetary-robot/mullinengine": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "dnautics",
+     "url": "https://news.ycombinator.com/item?id=50694733",
+     "date": "2026-11-30T01:51:29Z",
+     "snippet": "So I have actually done this as part of a team, and for 32-bit IEEE-fp and 32-bit posit(0), the FPGA layout for posit multiply was larger (due to the longer multiplier) but the FPGA layout for posit add was smaller (due to not having to handle corner cases like denormals, NaN). W"
+    }
+   ]
+  },
+  "ricardobeat/boomkat": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ricardobeat",
+     "url": "https://news.ycombinator.com/item?id=50694495",
+     "date": "2026-11-30T01:19:43Z",
+     "snippet": "Love the SL3 idea! The c3c compile times are so fast (usually <5s) that it doesn't bother me, but my other solution is to embed a tiny JS engine - also written in C3 [1]. I've been writing a 3D renderer and game engine in C3 and having a blast, hopefully it will gain popularity f"
+    }
+   ]
+  },
+  "zkpstandard/latticefrontier": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "nettlin",
+     "url": "https://news.ycombinator.com/item?id=50692564",
+     "date": "2026-11-29T21:46:02Z",
+     "snippet": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\" (287 points)"
     }
    ]
   }
@@ -168426,21 +168509,21 @@
   "50488230": 1795813991585,
   "50494696": 1795851739923,
   "50510042": 1795984075678,
-  "50513451": 1795984075775,
-  "50520076": 1795984076133,
-  "50555002": 1795984075597,
-  "50565484": 1795984076013,
-  "50577613": 1795984075972,
-  "50583761": 1795984076317,
-  "50600771": 1795984075908,
-  "50622809": 1795984075408,
-  "50630809": 1795984075893,
-  "50643310": 1795984075497,
-  "50643767": 1795984076081,
-  "50649864": 1795984075701,
-  "50655664": 1795984075358,
-  "50656763": 1795984075459,
-  "50657957": 1795984076132,
-  "50685061": 1795984075591
+  "50513451": 1796026253079,
+  "50520076": 1796026253673,
+  "50555002": 1796026252637,
+  "50565484": 1796026253574,
+  "50577613": 1796026253268,
+  "50583761": 1796026254037,
+  "50600771": 1796026253630,
+  "50622809": 1796026252421,
+  "50630809": 1796026252857,
+  "50643310": 1796026253005,
+  "50643767": 1796026253374,
+  "50649864": 1796026253038,
+  "50655664": 1796026252600,
+  "50656763": 1796026252369,
+  "50657957": 1796026253208,
+  "50685061": 1796026252437
  }
 }
