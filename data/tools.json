@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T08:11:31.258Z",
+ "updatedAt": "2026-12-01T01:56:11.915Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -969,6 +969,13 @@
   },
   "zen-labs-corp/hatamoto": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "zenincognito",
+     "url": "https://news.ycombinator.com/item?id=50709030",
+     "date": "2026-12-01T00:31:42Z",
+     "snippet": "It is clear why people are moving away from the WP ecosystem if stability depends on company hiring cycles. The plugin model creates fragile dependencies that break when staff leave. I have used wordpress for 20 years and got tired of maintaining plugins, dealing with shared host"
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=50313784",
@@ -8081,6 +8088,13 @@
   },
   "simhacker/willwrightshowforfood": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "DonHopkins",
+     "url": "https://news.ycombinator.com/item?id=50699845",
+     "date": "2026-11-30T13:53:37Z",
+     "snippet": "Thanks for getting it! It is a ton of fun, and this is just the first step. The Machine Room is a set of machines emulated in TypeScript in the browser. So far it has three: a PDP-7 with its Type 340 vector display and light pen (running Heinz Lemke's 1972 PIXIE/SYMELEC drawing p"
+    },
     {
      "source": "HN comment",
      "author": "DonHopkins",
@@ -16169,6 +16183,13 @@
   },
   "yt-dlp/yt-dlp": {
    "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:teun@kolektiva.social",
+     "url": "https://kolektiva.social/@teun/117706101034521242",
+     "date": "2026-11-30T15:29:27.000Z",
+     "snippet": "RE: https:// mastodon.social/@joeress/11767 9590026248243 yt-dlp is one of my favourite pieces of software, and apparently they also have a strict no-LLM policy? 🥹 ❤️ Seriously, stop downloading videos using shady websites and get yt-dlp now. It can download from YouTube and abo"
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=50022900",
@@ -24629,6 +24650,13 @@
   },
   "avinash-jetwani/jevmem": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "avinashjetwani",
+     "url": "https://news.ycombinator.com/item?id=50705694",
+     "date": "2026-11-30T20:22:17Z",
+     "snippet": "my team uses cursor and claude code, whenever we need to share a rule, this is how we do we use jevmem. I made this tool and it works such that i tell all coding rules on chat normally which jevmem then saves to a file uploaded on git. this solves one big problem : cursor reads ."
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49848443",
@@ -46197,6 +46225,13 @@
   },
   "valvesoftware/proton": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "coldpie",
+     "url": "https://news.ycombinator.com/item?id=50700630",
+     "date": "2026-11-30T14:57:19Z",
+     "snippet": "\"Support for USB devices\" is a massive problem space. In general, a lot of it is already working[1]. But you can run into really specific issues depending on how your OS presents the device to userspace, and your user's permissions to access the devices directly. If you have some"
+    },
     {
      "source": "Ask HN",
      "author": "fxtentacle",
@@ -71416,13 +71451,13 @@
      "snippet": "There is FSNotes. brew cask install fsnotes https://github.com/glushchenko/fsnotes"
     }
    ],
-   "checkedAt": "2026-11-23T23:51:35.073Z",
+   "checkedAt": "2026-12-01T01:56:10.002Z",
    "meta": {
     "name": "fsnotes",
     "fullName": "glushchenko/fsnotes",
     "description": "Fast Markdown note-taking app for Mac and iPhone",
     "homepage": "https://fsnot.es",
-    "stars": 7596,
+    "stars": 7618,
     "language": "Swift",
     "topics": [
      "ios",
@@ -71436,7 +71471,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-15T20:00:13Z"
+    "pushedAt": "2026-11-30T22:01:42Z"
    },
    "listedAt": "2026-11-23T23:51:36.210Z"
   },
@@ -107003,13 +107038,13 @@
      "snippet": "Show HN: Kage – Shadow any website to a single binary for offline viewing (712 points)"
     }
    ],
-   "checkedAt": "2026-11-23T23:51:35.329Z",
+   "checkedAt": "2026-12-01T01:56:10.303Z",
    "meta": {
     "name": "kage",
     "fullName": "tamnd/kage",
     "description": "Shadow any website for offline viewing, with the JavaScript stripped out",
     "homepage": "https://kage.tamnd.com",
-    "stars": 3555,
+    "stars": 3564,
     "language": "Go",
     "topics": [],
     "license": "MIT",
@@ -161722,7 +161757,7 @@
      "snippet": "This is really awesome and the next rabbit hole I want to check out. I'm on the defensive making software for me running AIs in the most secure way possible, and one main lack was the ability to fully guard against kernel attacks should a jailbreak happen. Its another layer I can"
     }
    ],
-   "checkedAt": "2026-11-23T23:51:35.615Z",
+   "checkedAt": "2026-12-01T01:56:10.543Z",
    "meta": {
     "name": "enclave",
     "fullName": "RALaBarge/enclave",
@@ -161734,7 +161769,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-15T22:33:08Z"
+    "pushedAt": "2026-11-29T20:11:12Z"
    }
   },
   "ddalcu/mlx-serve": {
@@ -163698,19 +163733,19 @@
      "snippet": "The goal was a light, fun, open, introductory flight sim. My kids wanted to try a loop, so I added flaps and added 25% more power to biplane. Just enough. Great list, I will add these in time. https://github.com/dai-studio/ex-baron License: BSD 2-Clause, feel free to submit PRs."
     }
    ],
-   "checkedAt": "2026-11-23T23:51:35.898Z",
+   "checkedAt": "2026-12-01T01:56:10.802Z",
    "meta": {
     "name": "ex-baron",
     "fullName": "dai-studio/ex-baron",
     "description": "",
     "homepage": null,
-    "stars": 16,
+    "stars": 17,
     "language": "TypeScript",
     "topics": [],
     "license": "BSD-2-Clause",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-22T00:35:20Z"
+    "pushedAt": "2026-11-30T03:15:51Z"
    }
   },
   "blueblazin/blockviz": {
@@ -165571,12 +165606,34 @@
    "mentions": [
     {
      "source": "HN front page",
+     "author": "Skrillor",
+     "url": "https://news.ycombinator.com/item?id=50707904",
+     "date": "2026-11-30T23:00:42Z",
+     "snippet": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf] (161 points)"
+    },
+    {
+     "source": "HN front page",
      "author": "mikeryan52",
      "url": "https://news.ycombinator.com/item?id=50620102",
      "date": "2026-11-23T22:09:10Z",
      "snippet": "VP ≠ VNP over Every Field (148 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-01T01:56:11.130Z",
+   "meta": {
+    "name": "formal-math",
+    "fullName": "anthropics/formal-math",
+    "description": "",
+    "homepage": null,
+    "stars": 1282,
+    "language": "Lean",
+    "topics": [],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-30T22:49:30Z"
+   },
+   "listedAt": "2026-12-01T01:56:11.915Z"
   },
   "mikuta0407/win4wine": {
    "mentions": [
@@ -167618,6 +167675,182 @@
      "snippet": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\" (287 points)"
     }
    ]
+  },
+  "openmoss/moss-image": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "vunderba",
+     "url": "https://news.ycombinator.com/item?id=50707510",
+     "date": "2026-11-30T22:28:49Z",
+     "snippet": "> Below them, both models did what image models do when they run out of instructions: they kept writing Just for clarification, it really speaks more to its training data, prompt style, fine-tuning to produce text, RLHF, etc. than to any inherent tendency of image models to keep "
+    }
+   ]
+  },
+  "niclas-ahden/joy": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "niclas-ahden",
+     "url": "https://news.ycombinator.com/item?id=50706172",
+     "date": "2026-11-30T20:52:26Z",
+     "snippet": "Glad you like it, I do too :) If it's any help, I've been writing \"serious business apps\" in Roc for the past two years, so you can already do quite a bit! I write mostly web apps and had to write my own web framework ( https://github.com/niclas-ahden/joy ) since it was such earl"
+    },
+    {
+     "source": "HN comment",
+     "author": "niclas-ahden",
+     "url": "https://news.ycombinator.com/item?id=50702992",
+     "date": "2026-11-30T17:34:48Z",
+     "snippet": "I've been using Roc for the past two years and it's been a blast! The compilation speed is great, hot-reloading gives you a really nice development experience, and the error-handling is sweet :) If you're into web apps and The Elm Architecture, then check out https://github.com/n"
+    }
+   ],
+   "checkedAt": "2026-12-01T01:56:11.681Z",
+   "meta": {
+    "name": "joy",
+    "fullName": "niclas-ahden/joy",
+    "description": "Full-stack web apps in Roc",
+    "homepage": "https://niclas-ahden.github.io/joy/",
+    "stars": 81,
+    "language": "Roc",
+    "topics": [],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-30T20:42:43Z"
+   },
+   "listedAt": "2026-12-01T01:56:11.915Z"
+  },
+  "grayrest/kite": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "grayrest",
+     "url": "https://news.ycombinator.com/item?id=50704838",
+     "date": "2026-11-30T19:30:51Z",
+     "snippet": "> Is the app open source? I'd love to tinker around that. It's open source [1] but not currently documented and therefore not \"really\" released. I've had several people ask me to just put it out without docs but not sure how useful it is to others. [1] https://github.com/grayrest"
+    }
+   ]
+  },
+  "devicedaw/device": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "devicedaw",
+     "url": "https://news.ycombinator.com/item?id=50704616",
+     "date": "2026-11-30T19:19:21Z",
+     "snippet": "I made Device, a free DAW I've been using to write and mix songs. Version 0.5 just went up, so there's a download for Mac, Windows and Linux. No subscription, no paid version, and the source is open. It's a normal linear studio. You record or drop in audio, write in the piano rol"
+    }
+   ]
+  },
+  "roc-lang/roc": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "1vuio0pswjnm7",
+     "url": "https://news.ycombinator.com/item?id=50704419",
+     "date": "2026-11-30T19:08:08Z",
+     "snippet": "Download: https://github.com/roc-lang/roc/releases/expanded_assets/0.1... I tried Linux x86_64 No glibc, I'm using musl https://github.com/roc-lang/roc/releases/download/0.1.0/roc-... 275.4M roc roc: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped"
+    }
+   ]
+  },
+  "rsms/llvmbox": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "1vuio0pswjnm7",
+     "url": "https://news.ycombinator.com/item?id=50704419",
+     "date": "2026-11-30T19:08:08Z",
+     "snippet": "Download: https://github.com/roc-lang/roc/releases/expanded_assets/0.1... I tried Linux x86_64 No glibc, I'm using musl https://github.com/roc-lang/roc/releases/download/0.1.0/roc-... 275.4M roc roc: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped"
+    }
+   ]
+  },
+  "pierre-borckmans/clove": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "lawrencegripper",
+     "url": "https://news.ycombinator.com/item?id=50701576",
+     "date": "2026-11-30T16:04:01Z",
+     "snippet": "Been using this recently and would recommend. That it handles `node_modules` over multiple worktrees and TUI for cleaning/tracking super seuful. https://github.com/pierre-borckmans/clove"
+    }
+   ]
+  },
+  "itafroma/zork-mdl": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "DonHopkins",
+     "url": "https://news.ycombinator.com/item?id=50699544",
+     "date": "2026-11-30T13:29:45Z",
+     "snippet": "https://news.ycombinator.com/item?id=15080221 DonHopkins on Aug 23, 2017 | parent | context | favorite | on: The Enduring Legacy of Zork “The MIT machines were a nerd magnet for kids who had access to the ARPANET,” Zork is how and why I got on the ARPANET as a nerdy kid. And I wa"
+    }
+   ]
+  },
+  "kubernetes/release": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Bender",
+     "url": "https://news.ycombinator.com/item?id=50699534",
+     "date": "2026-11-30T13:29:15Z",
+     "snippet": "That will impact quite a few domains. Try their slack instance slack.k8s.io in #release-management also try an email to release-managers@kubernetes.io Also file issues in [1] [1] - https://github.com/kubernetes/release/issues"
+    }
+   ]
+  },
+  "insanai/sibuna": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "vikrantrathore",
+     "url": "https://news.ycombinator.com/item?id=50697310",
+     "date": "2026-11-30T08:39:03Z",
+     "snippet": "Please take a look at my open source project https://github.com/insanai/sibuna , it does support post-quantum cryptography on your existing origin, so you have time to migrate. I wrote a small chapter on it how you can do it with sibuna: https://insanai.github.io/sibuna/book/post"
+    }
+   ]
+  },
+  "quixiai/nvdriver": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "rreyes1979",
+     "url": "https://news.ycombinator.com/item?id=50698903",
+     "date": "2026-11-30T12:24:47Z",
+     "snippet": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs (799 points)"
+    }
+   ]
+  },
+  "nfzerox/iosonipodnano": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "msephton",
+     "url": "https://news.ycombinator.com/item?id=50678290",
+     "date": "2026-11-28T14:54:24Z",
+     "snippet": "iOS on iPod Nano (156 points)"
+    }
+   ]
+  },
+  "zerodevx/static-sitemap-cli": {
+   "mentions": [
+    {
+     "source": "Stack Exchange",
+     "author": "se:Destroy666",
+     "url": "https://superuser.com/a/1941915",
+     "date": "2026-11-30T08:09:00.000Z",
+     "snippet": "You could also use a tool like static-sitemap-cli to scan for files, assuming this is a necessity: sscli -b https://yoururl.com -d dir_with_html_files Otherwise there are also tons of CLI and other kind of tools that can crawl the website, as long as it's hosted somewhere and all"
+    }
+   ]
+  },
+  "barbeau/gpstest": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:ErikJonker@mastodon.social",
+     "url": "https://mastodon.social/@ErikJonker/117707436261584288",
+     "date": "2026-11-30T21:09:01.000Z",
+     "snippet": "Great app, no ads, opensource, works perfect. github.com/barbeau/gpstest # satellite # GPSTest # foss # opensource"
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -168510,20 +168743,21 @@
   "50494696": 1795851739923,
   "50510042": 1795984075678,
   "50513451": 1796026253079,
-  "50520076": 1796026253673,
-  "50555002": 1796026252637,
-  "50565484": 1796026253574,
-  "50577613": 1796026253268,
-  "50583761": 1796026254037,
-  "50600771": 1796026253630,
-  "50622809": 1796026252421,
-  "50630809": 1796026252857,
-  "50643310": 1796026253005,
-  "50643767": 1796026253374,
-  "50649864": 1796026253038,
-  "50655664": 1796026252600,
-  "50656763": 1796026252369,
-  "50657957": 1796026253208,
-  "50685061": 1796026252437
+  "50520076": 1796090138719,
+  "50555002": 1796090138350,
+  "50565484": 1796090138934,
+  "50577613": 1796090138829,
+  "50583761": 1796090139538,
+  "50600771": 1796090139462,
+  "50622809": 1796090138094,
+  "50630809": 1796090139250,
+  "50643310": 1796090138393,
+  "50643767": 1796090139264,
+  "50649864": 1796090138505,
+  "50655664": 1796090138290,
+  "50656763": 1796090138288,
+  "50657957": 1796090139051,
+  "50685061": 1796090138268,
+  "50697631": 1796090138314
  }
 }
