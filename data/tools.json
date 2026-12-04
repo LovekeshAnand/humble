@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T07:55:04.385Z",
+ "updatedAt": "2026-12-04T20:46:22.290Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -29633,7 +29633,8 @@
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49716579",
      "date": "2026-09-15T18:18:09Z",
-     "snippet": "I’ve been building TopoStack, a free browser tool that turns real-world terrain into layered laser-cut maps and flat topographic engravings. Pick a place, customize your design, preview it, and export SVG files for your laser software. It’s a solo, spare-time project, built with "
+     "snippet": "I’ve been building TopoStack, a free browser tool that turns real-world terrain into layered laser-cut maps and flat topographic engravings. Pick a place, customize your design, preview it, and export SVG files for your laser software. It’s a solo, spare-time project, built with ",
+     "author": "loidolt"
     }
    ],
    "checkedAt": "2026-12-04T07:54:04.755Z",
@@ -61971,6 +61972,13 @@
   "v2fly/v2ray-core": {
    "mentions": [
     {
+     "source": "Stack Exchange",
+     "author": "se:kev",
+     "url": "https://superuser.com/a/1941980",
+     "date": "2026-12-03T05:56:15.000Z",
+     "snippet": "ncrack doesn't support socks5 proxy, you can convert socks5 to http via v2ray $ v2ray run -config=socks2http.yaml $ curl -x http://127.0.0.1:3128 ipinfo.io # socks2http.yaml log: loglevel: warning inbounds: - tag: http-in listen: 0.0.0.0 port: 3128 protocol: http settings: {} out"
+    },
+    {
      "source": "Ask HN",
      "author": "Shank",
      "url": "https://news.ycombinator.com/item?id=45062348",
@@ -70198,20 +70206,8 @@
      "snippet": "You have to design your process for writing code to handle more code than you could ever read. To do this you also have to accept that you will not be able to hand manage all of your agents and all of your projects. The key thing is to figure out how to manage your time better an"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:43.313Z",
-   "meta": {
-    "name": "maximizepm",
-    "fullName": "mhalstrom/maximizepm",
-    "description": "",
-    "homepage": "https://maximizepm.com",
-    "stars": 10,
-    "language": "Python",
-    "topics": [],
-    "license": "Apache-2.0",
-    "archived": false,
-    "fork": false,
-    "pushedAt": "2026-11-25T01:41:01Z"
-   }
+   "checkedAt": "2026-12-04T20:46:14.211Z",
+   "meta": null
   },
   "jchsoft/mcp4mail": {
    "mentions": [
@@ -75698,13 +75694,13 @@
      "snippet": "Genuine question: why not just have your own e-mail server with a bit of automation thrown in, something simple like https://github.com/docker-mailserver/docker-mailserver I can understand something like SendGrid or PostMark for the more complex use cases or larger platforms, but"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:43.844Z",
+   "checkedAt": "2026-12-04T20:46:15.283Z",
    "meta": {
     "name": "docker-mailserver",
     "fullName": "docker-mailserver/docker-mailserver",
     "description": "Production-ready fullstack but simple mail server running inside a container.",
     "homepage": "https://docker-mailserver.github.io/docker-mailserver/latest/",
-    "stars": 19783,
+    "stars": 19797,
     "language": "Shell",
     "topics": [
      "container",
@@ -75717,7 +75713,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-26T15:17:01Z"
+    "pushedAt": "2026-12-03T15:27:57Z"
    },
    "listedAt": "2026-11-12T23:36:13.435Z"
   },
@@ -85375,7 +85371,7 @@
      "snippet": "I made a tool that creates sandboxes (docker, podman, orbstack, seatbelt, tart, containerd, kata, firecracker) and then sets up an agent (claude, codex, gemini, aider, opencode) inside it with max permissiveness (no prompts to call sed, etc). It creates its own copy of your workd"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:44.088Z",
+   "checkedAt": "2026-12-04T20:46:14.655Z",
    "meta": {
     "name": "yoloai",
     "fullName": "kstenerud/yoloai",
@@ -85522,13 +85518,13 @@
      "snippet": "I made a sandbox to productively work with agents while restricting files they can read and write: https://github.com/wrr/drop"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:44.321Z",
+   "checkedAt": "2026-12-04T20:46:15.574Z",
    "meta": {
     "name": "drop",
     "fullName": "wrr/drop",
     "description": "Linux sandboxing that doesn't get in your way",
     "homepage": "https://droprun.sh",
-    "stars": 410,
+    "stars": 411,
     "language": "Go",
     "topics": [
      "gvisor",
@@ -85540,7 +85536,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-26T19:32:21Z"
+    "pushedAt": "2026-12-04T12:59:08Z"
    },
    "listedAt": "2026-11-05T19:56:10.811Z"
   },
@@ -96856,13 +96852,13 @@
      "snippet": "* https://github.com/excalidraw/excalidraw * https://github.com/calcom/cal.com * https://github.com/supabase/supabase * https://github.com/appwrite/appwrite * https://github.com/n8n-io/n8n * https://github.com/appsmithorg/appsmith * https://github.com/directus/directus * https://"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:43.559Z",
+   "checkedAt": "2026-12-04T20:46:14.977Z",
    "meta": {
     "name": "n8n",
     "fullName": "n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "homepage": "https://n8n.io",
-    "stars": 212373,
+    "stars": 213126,
     "language": "TypeScript",
     "topics": [
      "ai",
@@ -96889,7 +96885,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T08:21:50Z"
+    "pushedAt": "2026-12-04T20:28:41Z"
    }
   },
   "directus/directus": {
@@ -105682,13 +105678,13 @@
      "snippet": "Show HN: Yap – OSS on-device voice dictation for macOS with no model to download (104 points)"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:44.609Z",
+   "checkedAt": "2026-12-04T20:46:15.949Z",
    "meta": {
     "name": "yap",
     "fullName": "FrigadeHQ/yap",
     "description": "Free, open source voice dictation for macOS. On-device transcription with Apple's Speech framework. No cloud/no API keys/no account.",
     "homepage": "https://frigade.com/yap",
-    "stars": 483,
+    "stars": 485,
     "language": "Swift",
     "topics": [
      "accessibility",
@@ -112076,13 +112072,13 @@
      "snippet": "AI uBlock Blacklist (295 points)"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:44.889Z",
+   "checkedAt": "2026-12-04T20:46:16.245Z",
    "meta": {
     "name": "ai-ublock-blacklist",
     "fullName": "alvi-se/ai-ublock-blacklist",
     "description": "Block AI slop sites with uBlock Origin and uBlacklist",
     "homepage": "https://subscribe.adblockplus.org/?location=https%3A%2F%2Fraw%2Egithubusercontent%2Ecom%2Falvi%2Dse%2Fai%2Dublock%2Dblacklist%2Fmaster%2Flist%2Etxt&title=AI%20Content%20Farms",
-    "stars": 730,
+    "stars": 733,
     "language": "Adblock Filter List",
     "topics": [
      "ai",
@@ -137698,13 +137694,13 @@
      "snippet": "Show HN: TinyWasm – A tiny WebAssembly Runtime written in Rust (172 points)"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:45.169Z",
+   "checkedAt": "2026-12-04T20:46:16.550Z",
    "meta": {
     "name": "tinywasm",
     "fullName": "explodingcamera/tinywasm",
     "description": "A tiny WebAssembly runtime written in safe Rust",
     "homepage": "https://tinywasm.dev",
-    "stars": 600,
+    "stars": 602,
     "language": "Rust",
     "topics": [
      "embedded",
@@ -137715,7 +137711,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-25T20:37:27Z"
+    "pushedAt": "2026-12-03T20:17:41Z"
    },
    "listedAt": "2026-11-12T23:36:13.437Z"
   },
@@ -145195,13 +145191,13 @@
      "snippet": "Chicago95 – Windows 95 Theme for Linux (358 points)"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:45.495Z",
+   "checkedAt": "2026-12-04T20:46:16.893Z",
    "meta": {
     "name": "Chicago95",
     "fullName": "grassmunk/Chicago95",
     "description": "A rendition of everyone's favorite 1995 Microsoft operating system for Linux. ",
     "homepage": null,
-    "stars": 6030,
+    "stars": 6040,
     "language": "HTML",
     "topics": [
      "gtk3-theme",
@@ -146514,7 +146510,7 @@
      "snippet": "Research papers on ML in Compilers (105 points)"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:45.720Z",
+   "checkedAt": "2026-12-04T20:46:17.168Z",
    "meta": {
     "name": "awesome-machine-learning-in-compilers",
     "fullName": "zwang4/awesome-machine-learning-in-compilers",
@@ -155672,13 +155668,13 @@
      "snippet": "Tether is a useful tool for keeping an iPhone, but switching off MacOS. The main features I use it for are: - Clipboard access between devices - Notifications/replies to Messages -General notifications Works over a combo of bluetooth and wifi. It's not as neat as the MacOS / iOS "
     }
    ],
-   "checkedAt": "2026-11-27T08:22:45.985Z",
+   "checkedAt": "2026-12-04T20:46:17.481Z",
    "meta": {
     "name": "tether",
     "fullName": "zackb/tether",
     "description": "Linux + iPhone Continuity / iMessage / SMS",
     "homepage": null,
-    "stars": 1569,
+    "stars": 1582,
     "language": "C++",
     "topics": [
      "imessage",
@@ -155689,7 +155685,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T04:41:08Z"
+    "pushedAt": "2026-12-04T20:33:20Z"
    },
    "listedAt": "2026-11-06T06:37:52.535Z"
   },
@@ -156575,27 +156571,53 @@
     "pushedAt": "2026-12-03T02:10:50Z"
    }
   },
-  "ashvolt/agents": {
-   "mentions": [
-    {
-     "source": "Ask HN",
-     "author": "pragashvenkat",
-     "url": "https://news.ycombinator.com/item?id=50339436",
-     "date": "2026-11-02T16:36:56.000Z",
-     "snippet": "Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: Yes Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP Résumé/CV: https://ashvolt.github.io/resume/ Ema"
-    }
-   ]
-  },
   "ashvolt/civo_ui_sdk": {
    "mentions": [
     {
      "source": "Ask HN",
      "author": "pragashvenkat",
+     "url": "https://news.ycombinator.com/item?id=50764691",
+     "date": "2026-12-04T18:19:06.000Z",
+     "snippet": "Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: No Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP Résumé/CV: https://ashvolt.github.io/resume/ Emai"
+    },
+    {
+     "source": "Ask HN",
+     "author": "pragashvenkat",
      "url": "https://news.ycombinator.com/item?id=50339436",
      "date": "2026-11-02T16:36:56.000Z",
      "snippet": "Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: Yes Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP Résumé/CV: https://ashvolt.github.io/resume/ Ema"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-04T20:46:18.482Z",
+   "meta": {
+    "name": "civo_ui_sdk",
+    "fullName": "ashvolt/civo_ui_sdk",
+    "description": "Generative UI SDK for Civo relaxAI: schema-validated, streamed, sovereign by default. One <gen-ui> Web Component renders it in plain HTML, Angular, Vue or React, in your own design system (Bootstrap, Shoelace, MUI, Angular Material, Element Plus). Runs on local open-weight models too.",
+    "homepage": "https://youtu.be/77KEdBJBsKs",
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [
+     "ai-lab",
+     "ai-labs",
+     "angular",
+     "design-systems",
+     "generative-ui",
+     "llm",
+     "portfolio",
+     "react",
+     "relaxai",
+     "sovereign-ai",
+     "streaming",
+     "structured-output",
+     "typescript",
+     "vue",
+     "web-components"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-04T03:44:40Z"
+   }
   },
   "chainwright/open-counter": {
    "mentions": [
@@ -157383,7 +157405,7 @@
      "snippet": "Location: Vijayawada, India Remote: Yes (worldwide, comfortable with EU / US-East overlap) Willing to relocate: Yes Technologies: Python, FastAPI, LangGraph, Docker (Sandboxing), Threading/Queue Concurrency, SQLite (WAL), MQL5, React GitHub: https://github.com/sriramvarun0636 Res"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:46.237Z",
+   "checkedAt": "2026-12-04T20:46:18.818Z",
    "meta": {
     "name": "HydraPrime",
     "fullName": "sriramvarun0636/HydraPrime",
@@ -157422,7 +157444,7 @@
      "snippet": "Location: Lafayette, CO, USA Remote: Yes Willing to relocate: No Technologies: Ruby, Ruby on Rails, PostgreSQL, Redis, Sidekiq, Java, AWS, GCP, Docker, Kubernetes, CI/CD, REST APIs, distributed systems Résumé/CV: [ https://github.com/dmccarty/backend-engineer-resume/blob/mai... G"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:46.542Z",
+   "checkedAt": "2026-12-04T20:46:19.164Z",
    "meta": {
     "name": "backend-engineer-resume",
     "fullName": "dmccarty/backend-engineer-resume",
@@ -157979,13 +158001,13 @@
      "snippet": "One can use LightCraft . It is gratis and dual-licensed under MIT or Apache-2.0, at your option. It has a portable version. It is designed to be a free replacement for Adobe Lightroom. It works on Windows, Linux and macOS."
     }
    ],
-   "checkedAt": "2026-11-27T08:22:46.800Z",
+   "checkedAt": "2026-12-04T20:46:19.471Z",
    "meta": {
     "name": "lightcraft",
     "fullName": "storytold/lightcraft",
     "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
     "homepage": "https://getartcraft.com/apps/lightcraft",
-    "stars": 16465,
+    "stars": 16714,
     "language": "Rust",
     "topics": [
      "art",
@@ -157998,7 +158020,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T02:55:51Z"
+    "pushedAt": "2026-12-04T20:37:59Z"
    },
    "listedAt": "2026-11-20T07:09:28.948Z"
   },
@@ -158610,13 +158632,34 @@
   "dawngend/andy-router": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "dawngend",
+     "url": "https://news.ycombinator.com/item?id=50761567",
+     "date": "2026-12-04T14:48:43Z",
+     "snippet": "Location: Quezon City, Philippines Remote: Yes Willing to relocate: Yes Technologies: Python, SQL, FastAPI, Pydantic, PostgreSQL, SQLite, pandas, scikit-learn, PyTorch, Docker, GCP, Next.js, LLM APIs, RAG Portfolio: https://dawn-andrei-pamesa.vercel.app Email: andreipamesa20@gmai"
+    },
+    {
      "source": "Ask HN",
      "author": "dawngend",
      "url": "https://news.ycombinator.com/item?id=50365372",
      "date": "2026-11-04T13:40:24.000Z",
      "snippet": "Location: Quezon City, Philippines Remote: Yes. Full-time on US Eastern hours (9 AM to 5 PM ET) Willing to relocate: Yes Technologies: Python, SQL, FastAPI, Pydantic, PostgreSQL, SQLite, pandas, scikit-learn, PyTorch, sentence-transformers, RAG with ChromaDB, LLM APIs (Groq, NVID"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-04T20:46:19.753Z",
+   "meta": {
+    "name": "andy-router",
+    "fullName": "Dawngend/andy-router",
+    "description": "Routes coding tasks to Codex, Claude or Gemini, builds on a branch, gets a cross-family review, and merges only when safe.",
+    "homepage": null,
+    "stars": 0,
+    "language": "Python",
+    "topics": [],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-10-27T07:46:05Z"
+   }
   },
   "gallpeters/qgis-studio-themes": {
    "mentions": [
@@ -159245,19 +159288,19 @@
      "snippet": "If you’re looking for an open-source alternative, I’m the creator of woltspace [0], which is a way of coordinating your wolts (coding agents) by letting them talk to each other and giving them a lodge on your machine. I built it for myself as a dev who loves tmux and vim and who "
     }
    ],
-   "checkedAt": "2026-11-27T08:22:47.047Z",
+   "checkedAt": "2026-12-04T20:46:20.087Z",
    "meta": {
     "name": "woltspace",
     "fullName": "jerpint/woltspace",
     "description": "gnaw, build, repeat 🦫",
     "homepage": "https://woltspace.com",
-    "stars": 33,
+    "stars": 36,
     "language": "Python",
     "topics": [],
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-21T03:46:25Z"
+    "pushedAt": "2026-12-04T09:46:49Z"
    },
    "listedAt": "2026-11-05T19:56:10.812Z"
   },
@@ -159493,7 +159536,7 @@
      "snippet": "You'll like this too then https://github.com/mas-bandwidth/fixed3d -- port of box3d to fixed point :) https://github.com/mas-bandwidth/fixed -- fixed point math library"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:47.310Z",
+   "checkedAt": "2026-12-04T20:46:20.382Z",
    "meta": {
     "name": "fixed",
     "fullName": "mas-bandwidth/fixed",
@@ -159505,7 +159548,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-08T02:34:59Z"
+    "pushedAt": "2026-12-04T03:38:10Z"
    }
   },
   "m6r-ai/humbug": {
@@ -159766,13 +159809,13 @@
      "snippet": "Hey HN!! completey opensource - AutoCua, has ability to control phone while controlling computer browser, coding at same time. That give me thought how about i use AutoCua to fight a Clash Royale, clash of clan, chess all three game at same time in different device and give me go"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:47.614Z",
+   "checkedAt": "2026-12-04T20:46:20.704Z",
    "meta": {
     "name": "AutoCua",
     "fullName": "ComputerUseAgent/AutoCua",
     "description": "Automate with computer use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the screen, clicks, types, browses and writes the code too. One agent, every computer.",
     "homepage": "https://computeruse.uk",
-    "stars": 1327,
+    "stars": 1576,
     "language": "Rust",
     "topics": [
      "browser-use",
@@ -159799,7 +159842,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-26T11:59:12Z"
+    "pushedAt": "2026-12-03T16:20:46Z"
    },
    "listedAt": "2026-11-06T06:37:52.535Z"
   },
@@ -161026,11 +161069,35 @@
     {
      "source": "HN comment",
      "author": "johncch",
+     "url": "https://news.ycombinator.com/item?id=50766474",
+     "date": "2026-12-04T20:36:54Z",
+     "snippet": "I just wrapped up dtg ( https://github.com/johncch/dtg ), a color tool for design systems. The core idea here is if I store the way colors are generated together with the tokens, it makes color tokens easy to update and maintain. It's mostly feature complete, and I use it all the"
+    },
+    {
+     "source": "HN comment",
+     "author": "johncch",
      "url": "https://news.ycombinator.com/item?id=50429050",
      "date": "2026-11-09T18:00:20Z",
      "snippet": "I’ve been slowly chipping away at my open-source agent library, Axle. I know it’s small fry compared to the other players, but I’ve been working on it for more than two years. It’s got some nifty ideas and I’m really proud of it. Some highlights: - Axle is TypeScript-native. - It"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-04T20:46:20.998Z",
+   "meta": {
+    "name": "axle",
+    "fullName": "johncch/axle",
+    "description": "An open-source TypeScript runtime for building and running agents.",
+    "homepage": "https://axle.fifthrevision.com",
+    "stars": 9,
+    "language": "TypeScript",
+    "topics": [
+     "ai",
+     "llm"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-19T02:10:45Z"
+   }
   },
   "jyp/boon": {
    "mentions": [
@@ -163386,7 +163453,7 @@
      "snippet": "Location: India (currently travelling within India; IST, UTC+5:30) Remote: Yes – remote only. Happy to shift my hours for solid overlap with US or EU teams. Willing to relocate: No Technologies: React, TypeScript, Python, Kotlin/Spring Boot, GraphQL, FastAPI, Snowflake, C++; MCP "
     }
    ],
-   "checkedAt": "2026-11-27T08:22:47.874Z",
+   "checkedAt": "2026-12-04T20:46:21.288Z",
    "meta": {
     "name": "quantboard",
     "fullName": "ishanichugh/quantboard",
@@ -163404,7 +163471,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-09-01T17:31:49Z"
+    "pushedAt": "2026-12-02T17:07:00Z"
    }
   },
   "sskg2602/chronorag-g": {
@@ -167570,19 +167637,27 @@
      "snippet": "For the barrier between natural and formal language, see Elenxis. https://github.com/kbr-/elenxis It still plugs in LLM as a module, and LLM can be misaligned, so there is no guarantee that the spec will be 100% reflecting the user's intent. (I do know how to solve this, and I wi"
     }
    ],
-   "checkedAt": "2026-11-27T08:22:48.135Z",
+   "checkedAt": "2026-12-04T20:46:21.577Z",
    "meta": {
     "name": "elenxis",
     "fullName": "kbr-/elenxis",
-    "description": "Lean tools for writing and querying specifications: a requirements ledger, its audit, gap finding and a synthetic test",
+    "description": "Proof-backed adversarial specification engineering for humans and AI agents. Challenge contracts, establish realizability, expose ambiguities, and preserve approved intent.",
     "homepage": null,
-    "stars": 1,
+    "stars": 11,
     "language": "Lean",
-    "topics": [],
-    "license": null,
+    "topics": [
+     "ai-agents",
+     "formal-methods",
+     "formal-verification",
+     "lean4",
+     "mutation-testing",
+     "requirements-engineering",
+     "specification"
+    ],
+    "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-24T17:15:07Z"
+    "pushedAt": "2026-12-04T13:30:24Z"
    }
   },
   "jgbrwn/woogles-tv": {
@@ -170614,14 +170689,10 @@
     {
      "source": "Fosstodon",
      "author": "mastodon:visualfusion@mastodon.social",
-     "url": "https://mastodon.social/@visualfusion/117722914631795283",
-     "date": "2026-12-03T14:45:22.000Z",
-     "snippet": "Built a native unfolding two-column layout for the iPhone Duo in Swift 6 and SwiftUI. FeedKeeper is a tracking-free reader for RSS, Atom, JSON, Mastodon, YouTube, and podcasts. Chronological reading by default, with optional daily newspaper editions. Use FeedKeeper Cloud (German "
-    }
-   ]
-  },
-  "visualfusion/feedke": {
-   "mentions": [
+     "url": "https://mastodon.social/@visualfusion/117727547759114456",
+     "date": "2026-12-04T10:23:38.000Z",
+     "snippet": "Want to self-host RSS, podcasts, and YouTube feeds without PostgreSQL or PHP? FeedKeeper Core is open source (MIT). One Node.js container + SQLite FTS5 via Docker Compose: - Built-in Readability full-text cleanup - PWA web reader with Passkeys - Native SwiftUI apps (iPhone, iPad,"
+    },
     {
      "source": "Fosstodon",
      "author": "mastodon:visualfusion@mastodon.social",
@@ -170629,7 +170700,62 @@
      "date": "2026-12-03T14:45:22.000Z",
      "snippet": "Built a native unfolding two-column layout for the iPhone Duo in Swift 6 and SwiftUI. FeedKeeper is a tracking-free reader for RSS, Atom, JSON, Mastodon, YouTube, and podcasts. Chronological reading by default, with optional daily newspaper editions. Use FeedKeeper Cloud (German "
     }
-   ]
+   ],
+   "checkedAt": "2026-12-04T20:46:21.875Z",
+   "meta": {
+    "name": "feedkeeper",
+    "fullName": "visualfusion/feedkeeper",
+    "description": "Self-hosted, multi-user RSS, Atom & JSON Feed manager for news, podcasts, and YouTube channels — with a persistent audio player, inline video, full-text search, and a remote MCP server.",
+    "homepage": "https://feedkeeper.cloud",
+    "stars": 14,
+    "language": "TypeScript",
+    "topics": [
+     "atom",
+     "claude",
+     "docker",
+     "feed-reader",
+     "google-alerts",
+     "ipad-app",
+     "iphone-app",
+     "json",
+     "mac-app",
+     "mcp",
+     "mcp-server",
+     "model-context-protocol",
+     "nodejs",
+     "opml",
+     "podcast",
+     "rss",
+     "rss-reader",
+     "self-hosted",
+     "selfhosted",
+     "youtube"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-04T16:30:05Z"
+   }
+  },
+  "visualfusion/feedke": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:visualfusion@mastodon.social",
+     "url": "https://mastodon.social/@visualfusion/117727547759114456",
+     "date": "2026-12-04T10:23:38.000Z",
+     "snippet": "Want to self-host RSS, podcasts, and YouTube feeds without PostgreSQL or PHP? FeedKeeper Core is open source (MIT). One Node.js container + SQLite FTS5 via Docker Compose: - Built-in Readability full-text cleanup - PWA web reader with Passkeys - Native SwiftUI apps (iPhone, iPad,"
+    },
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:visualfusion@mastodon.social",
+     "url": "https://mastodon.social/@visualfusion/117722914631795283",
+     "date": "2026-12-03T14:45:22.000Z",
+     "snippet": "Built a native unfolding two-column layout for the iPhone Duo in Swift 6 and SwiftUI. FeedKeeper is a tracking-free reader for RSS, Atom, JSON, Mastodon, YouTube, and podcasts. Chronological reading by default, with optional daily newspaper editions. Use FeedKeeper Cloud (German "
+    }
+   ],
+   "checkedAt": "2026-12-04T20:46:22.033Z",
+   "meta": null
   },
   "ace-music/ace-step-1.5": {
    "mentions": [
@@ -170658,6 +170784,321 @@
    },
    "checkedAt": "2026-12-04T07:54:28.963Z",
    "listedAt": "2026-12-04T07:55:04.385Z"
+  },
+  "johncch/dtg": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "johncch",
+     "url": "https://news.ycombinator.com/item?id=50766474",
+     "date": "2026-12-04T20:36:54Z",
+     "snippet": "I just wrapped up dtg ( https://github.com/johncch/dtg ), a color tool for design systems. The core idea here is if I store the way colors are generated together with the tokens, it makes color tokens easy to update and maintain. It's mostly feature complete, and I use it all the"
+    }
+   ]
+  },
+  "egoist/gorex": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Dobbs",
+     "url": "https://news.ycombinator.com/item?id=50763634",
+     "date": "2026-12-04T17:09:17Z",
+     "snippet": "There already exists an alternative client implementation in go[1]. So I don't think you are locked in. 1: https://github.com/egoist/gorex"
+    }
+   ]
+  },
+  "giltotherescue/slashbooks": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "giltotherescue",
+     "url": "https://news.ycombinator.com/item?id=50762282",
+     "date": "2026-12-04T15:38:45Z",
+     "snippet": "This is how I do it too. The agent is great at hunting down why the numbers are off. But I want plain code to do the checking, so the agent can't just make the numbers fit. I built a free, open-source tool for this called Slashbooks. Your books stay in files on your own computer."
+    }
+   ]
+  },
+  "drwetter/testssl.sh": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Bender",
+     "url": "https://news.ycombinator.com/item?id=50761421",
+     "date": "2026-12-04T14:39:44Z",
+     "snippet": "And if your site is not reachable from the internet one can test internally with testssl.sh [1] Also useful if a site blocks Qualys or if one wanted to script creating HTML or JSON reports on many sites. Here is a function I use for sites that block simple bots. function ts() { M"
+    }
+   ]
+  },
+  "nickjj/plutus": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "nickjj",
+     "url": "https://news.ycombinator.com/item?id=50760836",
+     "date": "2026-12-04T14:00:08Z",
+     "snippet": "This isn't covered in detail on that page (but it's mentioned), but I do plain text accounting with https://github.com/nickjj/plutus . It's a single file Python script that lets you fully manage how you track income and expenses on the command line as well as generate reports fro"
+    }
+   ]
+  },
+  "gmodena/nix-flatpak": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Vinnl",
+     "url": "https://news.ycombinator.com/item?id=50760596",
+     "date": "2026-12-04T13:42:32Z",
+     "snippet": "I switched from Silverblue to NixOS, but kept the habit of using Flatpaks for most of the GUI apps I use, using https://github.com/gmodena/nix-flatpak"
+    }
+   ]
+  },
+  "fotisk07/sou": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "fotis_kp",
+     "url": "https://news.ycombinator.com/item?id=50760475",
+     "date": "2026-12-04T13:31:20Z",
+     "snippet": "I discovered beancount a couple of years ago and really like the concept of plain text accounting. I wanted to do a first real rust project so I wrote my own software for doing double entry accounting called Sou: https://github.com/fotisk07/sou I have been using it for a while to"
+    }
+   ]
+  },
+  "zedr/tinycols": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "zedr",
+     "url": "https://news.ycombinator.com/item?id=50760332",
+     "date": "2026-12-04T13:17:50Z",
+     "snippet": "https://github.com/zedr/tinycols A jewel matching game for the terminal. I had so much fun working on the algorithms late at night and on an airplane. Working in C on such a simple project without any external assistance, except `man` and a few of my favourite C manuals, warms my"
+    }
+   ]
+  },
+  "oliver-zehentleitner/maity": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ozehentleitner",
+     "url": "https://news.ycombinator.com/item?id=50759682",
+     "date": "2026-12-04T12:04:34Z",
+     "snippet": "Good question, this was actualy the biggest problem! The why is stored in 3 places: 1. In the repository. We use Keep the Why: every decision that is not obvious will become an entry in context/ with the reason next to the code - https://github.com/oliver-zehentleitner/maity/tree"
+    }
+   ]
+  },
+  "spar/dpad": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "spar1",
+     "url": "https://news.ycombinator.com/item?id=50759273",
+     "date": "2026-12-04T11:13:23Z",
+     "snippet": "I am building dpad. a tui for managing your docker and podman instances. https://github.com/spar/dpad It was tiring to keep switching between \"docker ps/stats/logs\". This tui allows you to manager all your containers , compose projects from the terminal. Would you use it? Any fea"
+    }
+   ]
+  },
+  "robinvdvleuten/beancount": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "robinvdvleuten",
+     "url": "https://news.ycombinator.com/item?id=50759236",
+     "date": "2026-12-04T11:07:46Z",
+     "snippet": "I've been using plain text accounting for years! But always struggled to get my bank statements imported correctly while using the Python beancount libary, so I built my own based on Go :) https://github.com/robinvdvleuten/beancount"
+    }
+   ]
+  },
+  "tkgally/je-dict-1": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "tkgally",
+     "url": "https://news.ycombinator.com/item?id=47284393",
+     "date": "2026-03-07T04:08:44.000Z",
+     "snippet": "Very similar here. I am 68. While I have never developed software professionally, in the four decades I have been using computers I have often written scripts and done other simple programming for my own purposes. When I was in my thirties and forties especially, I would often ge"
+    }
+   ]
+  },
+  "anupshinde/goeph": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "anupshinde",
+     "url": "https://news.ycombinator.com/item?id=47284759",
+     "date": "2026-03-07T05:25:52.000Z",
+     "snippet": "Glad to see this. I was tired of seeing posts that are on the extremes - \"death of software by AI\" vs \"AI can't do this and that\". I took a break from software, and over the last few years, it just felt repetitive, like I was solving or attempting to solve the same kinds of probl"
+    }
+   ]
+  },
+  "ayourtch/netpoke": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "ay",
+     "url": "https://news.ycombinator.com/item?id=47291914",
+     "date": "2026-03-07T22:09:03.000Z",
+     "snippet": "I dont have big ideas. Some of the more interesting ones that I ended up using but can’t share: a streaming radio for my MP3 collection (runs behind the vpn); a lightweight and self contained webrtc conference server for talking with my family; a process-level virtualization base"
+    }
+   ]
+  },
+  "ayourtch/fish-audio-experiment": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "ay",
+     "url": "https://news.ycombinator.com/item?id=47291914",
+     "date": "2026-03-07T22:09:03.000Z",
+     "snippet": "I dont have big ideas. Some of the more interesting ones that I ended up using but can’t share: a streaming radio for my MP3 collection (runs behind the vpn); a lightweight and self contained webrtc conference server for talking with my family; a process-level virtualization base"
+    }
+   ]
+  },
+  "ayourtch-llm/kindness": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "ay",
+     "url": "https://news.ycombinator.com/item?id=47291914",
+     "date": "2026-03-07T22:09:03.000Z",
+     "snippet": "I dont have big ideas. Some of the more interesting ones that I ended up using but can’t share: a streaming radio for my MP3 collection (runs behind the vpn); a lightweight and self contained webrtc conference server for talking with my family; a process-level virtualization base"
+    }
+   ]
+  },
+  "ayourtch-llm/apchat": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "ay",
+     "url": "https://news.ycombinator.com/item?id=47291914",
+     "date": "2026-03-07T22:09:03.000Z",
+     "snippet": "I dont have big ideas. Some of the more interesting ones that I ended up using but can’t share: a streaming radio for my MP3 collection (runs behind the vpn); a lightweight and self contained webrtc conference server for talking with my family; a process-level virtualization base"
+    }
+   ]
+  },
+  "ayourtch/oside": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "ay",
+     "url": "https://news.ycombinator.com/item?id=47291914",
+     "date": "2026-03-07T22:09:03.000Z",
+     "snippet": "I dont have big ideas. Some of the more interesting ones that I ended up using but can’t share: a streaming radio for my MP3 collection (runs behind the vpn); a lightweight and self contained webrtc conference server for talking with my family; a process-level virtualization base"
+    }
+   ]
+  },
+  "ayourtch/hashmem": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "ay",
+     "url": "https://news.ycombinator.com/item?id=47291914",
+     "date": "2026-03-07T22:09:03.000Z",
+     "snippet": "I dont have big ideas. Some of the more interesting ones that I ended up using but can’t share: a streaming radio for my MP3 collection (runs behind the vpn); a lightweight and self contained webrtc conference server for talking with my family; a process-level virtualization base"
+    }
+   ]
+  },
+  "weavon/weavon": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "deyvium",
+     "url": "https://news.ycombinator.com/item?id=50762625",
+     "date": "2026-12-04T16:03:19Z",
+     "snippet": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX (150 points)"
+    }
+   ]
+  },
+  "memtest86plus/memtest86plus": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "FiderHi",
+     "url": "https://news.ycombinator.com/item?id=50756380",
+     "date": "2026-12-04T04:17:06Z",
+     "snippet": "Memtest86+ v9.10 adds NUMA support for multi-socket servers (143 points)"
+    }
+   ]
+  },
+  "nebusec/artexpot": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "_____k",
+     "url": "https://news.ycombinator.com/item?id=50752625",
+     "date": "2026-12-03T21:20:34Z",
+     "snippet": "Honeypots that hack the hacking agent back (144 points)"
+    }
+   ]
+  },
+  "nmap/ncrack": {
+   "mentions": [
+    {
+     "source": "Stack Exchange",
+     "author": "se:kev",
+     "url": "https://superuser.com/a/1941980",
+     "date": "2026-12-03T05:56:15.000Z",
+     "snippet": "ncrack doesn't support socks5 proxy, you can convert socks5 to http via v2ray $ v2ray run -config=socks2http.yaml $ curl -x http://127.0.0.1:3128 ipinfo.io # socks2http.yaml log: loglevel: warning inbounds: - tag: http-in listen: 0.0.0.0 port: 3128 protocol: http settings: {} out"
+    }
+   ]
+  },
+  "pubky/pkdns": {
+   "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:chriswarbo",
+     "url": "https://lobste.rs/c/iqjfcm",
+     "date": "2026-12-04T06:30:57.729-06:00",
+     "snippet": "Upgrading all my NixOS machines to 26.11\r\n\r\nSo far I've switched my Framework laptop. Still to go:\r\n\r\n- Chromebook\r\n- Pinephone (ARM)\r\n- File server (RiscV)\r\n- WSL (work machine)\r\n\r\nIt's quite a heterogeneous mix, so I expect a bunch of pain (it could be worse: [my nix-config rep"
+    }
+   ]
+  },
+  "ashvolt/artwork-preflight-agent": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "pragashvenkat",
+     "url": "https://news.ycombinator.com/item?id=50764691",
+     "date": "2026-12-04T18:19:06.000Z",
+     "snippet": "Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: No Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP Résumé/CV: https://ashvolt.github.io/resume/ Emai"
+    },
+    {
+     "source": "Ask HN",
+     "author": "pragashvenkat",
+     "url": "https://news.ycombinator.com/item?id=50339436",
+     "date": "2026-11-02T16:36:56.000Z",
+     "snippet": "Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: Yes Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP Résumé/CV: https://ashvolt.github.io/resume/ Ema"
+    }
+   ],
+   "meta": {
+    "name": "artwork-preflight-agent",
+    "fullName": "ashvolt/artwork-preflight-agent",
+    "description": "Automated print-readiness checking for custom print orders: measures artwork against the ordered product on CPU in ~1s, clears clean files, explains the fix, escalates the rest. 78.7% auto-approved, 0 wrong clearances in 500. Demo video + live app.",
+    "homepage": "https://artwork-preflight.streamlit.app/",
+    "stars": 0,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "ai-lab",
+     "anthropic-claude",
+     "computer-vision",
+     "document-automation",
+     "evaluation",
+     "fastapi",
+     "image-processing",
+     "mcp-server",
+     "model-context-protocol",
+     "opencv",
+     "portfolio",
+     "portfolio-featured",
+     "preflight",
+     "print-production",
+     "python",
+     "quality-control",
+     "streamlit"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-10-06T15:50:54Z"
+   },
+   "checkedAt": "2026-12-04T20:46:18.106Z"
   }
  },
  "hnThreads": {
@@ -171362,6 +171803,7 @@
   "47215569": 1796370742798,
   "47218604": 1793608046594,
   "47282620": 1795244508922,
+  "47282777": 1796417132981,
   "47300329": 1795767731659,
   "47340754": 1793608019018,
   "47368874": 1793608018468,
@@ -171556,21 +171998,22 @@
   "50555002": 1796281652395,
   "50565484": 1796370742746,
   "50577613": 1796370743147,
-  "50583761": 1796370743513,
-  "50600771": 1796370743365,
+  "50583761": 1796417133459,
+  "50600771": 1796417132859,
   "50622809": 1796370742089,
-  "50630809": 1796370743338,
-  "50633601": 1796370743247,
-  "50643310": 1796370742384,
-  "50643767": 1796370743481,
-  "50649864": 1796177725967,
+  "50630809": 1796417133153,
+  "50633601": 1796417132832,
+  "50643310": 1796417132192,
+  "50643767": 1796417133225,
+  "50649864": 1796417132770,
   "50655664": 1796370741965,
-  "50656763": 1796370742139,
-  "50657957": 1796370743218,
-  "50685061": 1796370742995,
-  "50697631": 1796370743065,
-  "50716605": 1796370742554,
-  "50716606": 1796370742065,
-  "50734479": 1796370742722
+  "50656763": 1796417132336,
+  "50657957": 1796417132935,
+  "50685061": 1796417132279,
+  "50697631": 1796417132308,
+  "50716605": 1796417132614,
+  "50716606": 1796417132003,
+  "50734479": 1796417132414,
+  "50750281": 1796417133175
  }
 }
