@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:39:38.697Z",
+ "updatedAt": "2026-12-05T20:25:53.838Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -18088,6 +18088,13 @@
   },
   "openssh/openssh-portable": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "throw0101d",
+     "url": "https://news.ycombinator.com/item?id=50772977",
+     "date": "2026-12-05T12:51:07Z",
+     "snippet": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\" (444 points)"
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49984478",
@@ -46633,6 +46640,13 @@
     {
      "source": "Ask HN",
      "author": "sparkk",
+     "url": "https://news.ycombinator.com/item?id=50775841",
+     "date": "2026-12-05T17:41:47.000Z",
+     "snippet": "Location: Indore, India Remote: Yes Willing to relocate: No Technologies: Node.js, TypeScript, Express, PostgreSQL, Redis, BullMQ, Prisma, React, Next.js, Docker Résumé/CV: https://docs.google.com/document/d/1lLPLbR4Le71Ju1C-OaEeZRKz... Email: priyansh.workspace@gmail.com I built"
+    },
+    {
+     "source": "Ask HN",
+     "author": "sparkk",
      "url": "https://news.ycombinator.com/item?id=50406164",
      "date": "2026-11-07T17:12:01.000Z",
      "snippet": "Location: Indore, India Remote: Yes Willing to relocate: No Technologies: Node.js, TypeScript, Express, PostgreSQL, Redis, BullMQ, Prisma, React, Next.js, Docker Résumé/CV: https://docs.google.com/document/d/1krhgbMRy0DypO3o2X-_jZvks... Email: priyansh.workspace@gmail.com I built"
@@ -57802,19 +57816,19 @@
      "snippet": "Pop OS, combined with \"Toshy\" for using Mac keyboard shortcuts. I find this is a really comprehensive translation of Mac shortcuts, even cmd+shift+{} works for moving between tabs. I use my Keychron keyboard in Mac mode retaining all the same muscle memory. https://github.com/Red"
     }
    ],
-   "checkedAt": "2026-11-28T07:42:50.053Z",
+   "checkedAt": "2026-12-05T20:25:51.338Z",
    "meta": {
     "name": "Toshy",
     "fullName": "RedBearAK/Toshy",
     "description": "Keymapper config to make Linux keyboard shortcuts work like a 'Tosh! And more. (A Kinto alternative.)",
     "homepage": "https://toshy.app",
-    "stars": 1339,
+    "stars": 1350,
     "language": "Python",
     "topics": [],
     "license": "GPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-14T12:57:07Z"
+    "pushedAt": "2026-12-01T23:14:34Z"
    },
    "listedAt": "2026-11-07T05:55:09.999Z"
   },
@@ -100780,13 +100794,13 @@
      "snippet": "You might find this interesting: https://github.com/donnemartin/haxor-news"
     }
    ],
-   "checkedAt": "2026-11-28T07:42:50.309Z",
+   "checkedAt": "2026-12-05T20:25:51.615Z",
    "meta": {
     "name": "haxor-news",
     "fullName": "donnemartin/haxor-news",
     "description": "Browse Hacker News like a haxor: A Hacker News command line interface (CLI).",
     "homepage": null,
-    "stars": 4091,
+    "stars": 4090,
     "language": "Python",
     "topics": [
      "cli",
@@ -115916,13 +115930,13 @@
      "snippet": "Myna: Monospace typeface designed for symbol-heavy programming languages (407 points)"
     }
    ],
-   "checkedAt": "2026-11-28T19:58:28.362Z",
+   "checkedAt": "2026-12-05T20:25:51.784Z",
    "meta": {
     "name": "Myna",
     "fullName": "sayyadirfanali/Myna",
     "description": "monospace typeface designed for symbol-rich programming",
     "homepage": null,
-    "stars": 1656,
+    "stars": 1671,
     "language": "Python",
     "topics": [],
     "license": "OFL-1.1",
@@ -116929,13 +116943,13 @@
      "snippet": "Show HN: Pyscn – Python code quality analyzer for vibe coders (136 points)"
     }
    ],
-   "checkedAt": "2026-11-28T19:58:28.572Z",
+   "checkedAt": "2026-12-05T20:25:52.036Z",
    "meta": {
     "name": "pyscn",
     "fullName": "ludo-technologies/pyscn",
     "description": "Code quality analysis for Python in the age of AI coding.",
     "homepage": "https://docs.codescan.dev/",
-    "stars": 1121,
+    "stars": 1125,
     "language": "Go",
     "topics": [
      "architecture-analysis",
@@ -116949,7 +116963,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-26T11:40:56Z"
+    "pushedAt": "2026-12-02T13:03:21Z"
    },
    "listedAt": "2026-11-21T19:11:46.227Z"
   },
@@ -118991,7 +119005,7 @@
      "snippet": "Harmony: OpenAI's response format for its open-weight model series (374 points)"
     }
    ],
-   "checkedAt": "2026-11-28T07:42:50.568Z",
+   "checkedAt": "2026-12-05T20:25:52.292Z",
    "meta": {
     "name": "harmony",
     "fullName": "openai/harmony",
@@ -155101,19 +155115,19 @@
      "snippet": "Babun I'm surprised nobody mentioned Babun, \"a windows shell you will love\". It's a preconfigured Cygwin that \"just works\", generally quite awesome out of the box. For a long time I used Git Bash (prettified with Console2), but I felt it quite lacking. I wanted more, but I was qu"
     }
    ],
-   "checkedAt": "2026-11-28T07:42:50.783Z",
+   "checkedAt": "2026-12-05T20:25:52.517Z",
    "meta": {
     "name": "mintty",
     "fullName": "mintty/mintty",
     "description": "The Cygwin Terminal – terminal emulator for Cygwin, MSYS, and WSL",
     "homepage": "http://mintty.github.io/",
-    "stars": 1803,
+    "stars": 1802,
     "language": "C",
     "topics": [],
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-28T00:30:47Z"
+    "pushedAt": "2026-11-28T23:10:30Z"
    }
   },
   "babun/babun": {
@@ -159188,13 +159202,13 @@
      "snippet": "I'm juggling multiple claude ultra subs, multiple codex $500 a month subs, antigravity for argon, plus API rate deepseek 4.1 flash, mercury 3, and abliterated large v2 for red teaming. I work across multiple models and harnesses using a really simple redis-backed message bus call"
     }
    ],
-   "checkedAt": "2026-11-28T07:42:51.044Z",
+   "checkedAt": "2026-12-05T20:25:52.806Z",
    "meta": {
     "name": "nova-sprint",
     "fullName": "mas-bandwidth/nova-sprint",
     "description": "Coordinate AI sprints across different models, harnesses and machines.",
     "homepage": "https://github.com/mas-bandwidth/nova-sprint/blob/main/docs/README.md",
-    "stars": 23,
+    "stars": 24,
     "language": "Go",
     "topics": [
      "ai-coding",
@@ -159220,7 +159234,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T20:17:26Z"
+    "pushedAt": "2026-12-04T17:48:05Z"
    },
    "listedAt": "2026-11-07T05:55:10.002Z"
   },
@@ -165804,7 +165818,7 @@
      "snippet": "most tweets you see were written in the last day. most great tweets happened in the past! free extension here: https://github.com/polymathematics/motmot"
     }
    ],
-   "checkedAt": "2026-11-28T19:58:28.787Z",
+   "checkedAt": "2026-12-05T20:25:53.055Z",
    "meta": {
     "name": "motmot",
     "fullName": "polymathematics/motmot",
@@ -167502,30 +167516,34 @@
      "snippet": "Bare Metal Qwen (136 points)"
     }
    ],
-   "checkedAt": "2026-11-28T19:58:28.996Z",
+   "checkedAt": "2026-12-05T20:25:53.291Z",
    "meta": {
     "name": "llm.asm",
     "fullName": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
     "homepage": null,
-    "stars": 2799,
+    "stars": 6039,
     "language": "Assembly",
     "topics": [
      "assembly",
      "avx2",
      "bare-metal",
+     "gpu",
      "llm",
      "machine-learning",
      "nasm",
+     "nvidia",
      "osdev",
      "qwen",
+     "rtx3090",
+     "sass",
      "transformer",
      "x86-64"
     ],
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-28T18:24:45Z"
+    "pushedAt": "2026-12-05T06:29:04Z"
    },
    "listedAt": "2026-11-28T19:58:29.256Z"
   },
@@ -168728,11 +168746,49 @@
     {
      "source": "HN comment",
      "author": "posterity",
+     "url": "https://news.ycombinator.com/item?id=50777004",
+     "date": "2026-12-05T19:32:14Z",
+     "snippet": "\"I've tried posting on Reddit only to get flamed/blocked.\" That is exactly my experience when posting anything top-level on Reddit, and on HN things tend to slide into oblivion as well. I flapped around for about a year before landing on finding people already complaining in onli"
+    },
+    {
+     "source": "HN comment",
+     "author": "posterity",
      "url": "https://news.ycombinator.com/item?id=50721266",
      "date": "2026-12-01T21:29:43Z",
      "snippet": "I have felt the distribution pain deeply as well. What moved the needle for me early was crawling online communities for people who are experiencing the problem I solve actively and offering them value. Outside of communities, I also run workflows that are triggered by different "
     }
-   ]
+   ],
+   "checkedAt": "2026-12-05T20:25:53.512Z",
+   "meta": {
+    "name": "openmagpie",
+    "fullName": "obris-dev/openmagpie",
+    "description": "Open-source, self-hostable social listening.",
+    "homepage": "https://www.openmagpie.ai",
+    "stars": 119,
+    "language": "Python",
+    "topics": [
+     "django",
+     "hacker-news",
+     "llm",
+     "monitoring",
+     "nextjs",
+     "ollama",
+     "open-source",
+     "openai-api",
+     "reddit",
+     "rss",
+     "self-hosted",
+     "social-listening",
+     "social-media-monitoring",
+     "twitter",
+     "vllm",
+     "youtube"
+    ],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-05T19:19:48Z"
+   }
   },
   "obris-dev/openbower": {
    "mentions": [
@@ -171291,6 +171347,182 @@
      "snippet": "I built legalPrivacy: believable background browsing, search and DNS noise in a real Firefox, so traffic analysis tells less about you. GPLv3, Python, Linux/pip/Docker. I'm a prototype developer, not a maintainer — try it for yourself, tell me what's missing, contribute or take i"
     }
    ]
+  },
+  "zernoshka/dicephrase": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "zernoshka",
+     "url": "https://news.ycombinator.com/item?id=50776962",
+     "date": "2026-12-05T19:28:29Z",
+     "snippet": "I agree, and I also recommend using the EFF large wordlist to generate a passphrase. I created an offline, CLI-based Rust utility that generates a passphrase (with your system's cryptographically secure number generator and the EFF large wordlist) of your desired length, copies i"
+    }
+   ]
+  },
+  "openemr/openemr": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "AlotOfReading",
+     "url": "https://news.ycombinator.com/item?id=50776197",
+     "date": "2026-12-05T18:16:20Z",
+     "snippet": "Both of those are free for open source projects! And OpenEMR has been using Semgrep since it was added by claude at the beginning of the year [0]. [0] https://github.com/openemr/openemr/commits/master/semgrep.ya..."
+    }
+   ]
+  },
+  "birep/bb865b2799d3f86d55fde62d7911afbb": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "taylorfinley",
+     "url": "https://news.ycombinator.com/item?id=50776149",
+     "date": "2026-12-05T18:11:34Z",
+     "snippet": "Hi, film school dropout software engineer here. This is really amazing stuff! I use cinematography metaphors in my \"LLM UI Smells\" gist [0] that I have previously shared on other great projects I've seen here on hn that suffer from some of the more irksome superficial LLM smells."
+    }
+   ]
+  },
+  "birep/bb865b2799d3f86d55fde62d7911af": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "taylorfinley",
+     "url": "https://news.ycombinator.com/item?id=50776149",
+     "date": "2026-12-05T18:11:34Z",
+     "snippet": "Hi, film school dropout software engineer here. This is really amazing stuff! I use cinematography metaphors in my \"LLM UI Smells\" gist [0] that I have previously shared on other great projects I've seen here on hn that suffer from some of the more irksome superficial LLM smells."
+    }
+   ]
+  },
+  "embarkstudios/cargo-deny": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "cmrdporcupine",
+     "url": "https://news.ycombinator.com/item?id=50774745",
+     "date": "2026-12-05T15:54:26Z",
+     "snippet": "Yep, this is the NPM/Node disease that spread to Rust early in its history and it's really problematic. Very strong impulse to just pull in as many crates as you can to do little bits that should just be stdlib etc. (And additionally is crates.io is a wilderness of unmoderated de"
+    }
+   ]
+  },
+  "minbzk/nl-wallet": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "teekert",
+     "url": "https://news.ycombinator.com/item?id=50772311",
+     "date": "2026-12-05T11:12:13Z",
+     "snippet": "We have an issue on GH to open our national wallet app (the Netherlands) to alternative OSs: https://github.com/MinBZK/nl-wallet/issues/34"
+    }
+   ]
+  },
+  "mkfeuhrer/skill-audit": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "mkfeuhrer",
+     "url": "https://news.ycombinator.com/item?id=50771860",
+     "date": "2026-12-05T09:44:23Z",
+     "snippet": "Try out audit skill on your workspace and projects: https://github.com/mkfeuhrer/skill-audit/"
+    }
+   ]
+  },
+  "alanshortz/oddsky": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ashortz26",
+     "url": "https://news.ycombinator.com/item?id=50748929",
+     "date": "2026-12-03T17:09:22Z",
+     "snippet": "Author here. I’m a software engineer and, at best, a passionate amateur astronomer. The star turned up in a search run with Oddsky, an open-source project I started in October. The analysis here was done with Claude agents using Oddsky, the open-source tooling I developed to help"
+    }
+   ]
+  },
+  "eslint/eslint": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "ksec",
+     "url": "https://news.ycombinator.com/item?id=50773224",
+     "date": "2026-12-05T13:19:55Z",
+     "snippet": "Why not rewrite ESLint in Rust? (171 points)"
+    }
+   ]
+  },
+  "briansmith/ring": {
+   "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:valdemar",
+     "url": "https://lobste.rs/c/nvhml1",
+     "date": "2026-12-05T08:00:31.773-06:00",
+     "snippet": "You can probably keep an eye on https://github.com/briansmith/ring/issues/2891\r\n\r\nThough the alternative https://github.com/ctz/graviola/ does support PQC, at least ML-KEM-768."
+    }
+   ]
+  },
+  "ctz/graviola": {
+   "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:valdemar",
+     "url": "https://lobste.rs/c/nvhml1",
+     "date": "2026-12-05T08:00:31.773-06:00",
+     "snippet": "You can probably keep an eye on https://github.com/briansmith/ring/issues/2891\r\n\r\nThough the alternative https://github.com/ctz/graviola/ does support PQC, at least ML-KEM-768."
+    }
+   ]
+  },
+  "mjcruickshank/cheyenne": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:ErikJonker@mastodon.social",
+     "url": "https://mastodon.social/@ErikJonker/117733747277497581",
+     "date": "2026-12-05T12:40:15.000Z",
+     "snippet": "This is a great application for all people who like OSINT. https:// github.com/MJCruickshank/cheye nne # OSINT # FOSS # Cheyenne # Geopolitics # Satellite"
+    }
+   ]
+  },
+  "mjcruickshank/cheye": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:ErikJonker@mastodon.social",
+     "url": "https://mastodon.social/@ErikJonker/117733747277497581",
+     "date": "2026-12-05T12:40:15.000Z",
+     "snippet": "This is a great application for all people who like OSINT. https:// github.com/MJCruickshank/cheye nne # OSINT # FOSS # Cheyenne # Geopolitics # Satellite"
+    }
+   ]
+  },
+  "momenbasel/phosphor": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:dreamchipper@bildung.social",
+     "url": "https://bildung.social/@dreamchipper/117733472294958741",
+     "date": "2026-12-05T11:30:19.000Z",
+     "snippet": "Bisher habe ich die kostenplfichtige # Software # iMazing genutzt um die Telefone der Familie komplett lokal (auch via # WLAN ) zu sichern. iMazing hat (oh welch’ Wunder!) auf ein # Abo umgestellt. Aber: Ich will kein überteuertes Abo! Daher teste ich begeistert 🤩 # Phosphor 📲 "
+    }
+   ]
+  },
+  "kieranlittle667/shanty": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:klittle667@tweesecake.social",
+     "url": "https://tweesecake.social/@klittle667/117734010459078457",
+     "date": "2026-12-05T13:47:11.000Z",
+     "snippet": "I've been running Navidrome for a while now and I absolutely love it. The web interface is OK and some of the third-party apps are reasonably accessible, but quite a few rely on bloated web interfaces. So, I built Shanty! It's my first project using Claude and my first experience"
+    }
+   ]
+  },
+  "kieranlittle667/sha": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:klittle667@tweesecake.social",
+     "url": "https://tweesecake.social/@klittle667/117734010459078457",
+     "date": "2026-12-05T13:47:11.000Z",
+     "snippet": "I've been running Navidrome for a while now and I absolutely love it. The web interface is OK and some of the third-party apps are reasonably accessible, but quite a few rely on bloated web interfaces. So, I built Shanty! It's my first project using Claude and my first experience"
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -172192,21 +172424,21 @@
   "50565484": 1796370742746,
   "50577613": 1796370743147,
   "50583761": 1796456343842,
-  "50600771": 1796456343535,
+  "50600771": 1796502322645,
   "50622809": 1796370742089,
-  "50630809": 1796456343760,
-  "50633601": 1796456343491,
-  "50643310": 1796456343005,
-  "50643767": 1796456343671,
-  "50649864": 1796456343147,
-  "50655664": 1796370741965,
-  "50656763": 1796456342969,
-  "50657957": 1796456343538,
-  "50685061": 1796456342867,
-  "50697631": 1796456343066,
-  "50716605": 1796456342870,
-  "50716606": 1796456342901,
-  "50734479": 1796456343366,
-  "50750281": 1796456343710
+  "50630809": 1796502322901,
+  "50633601": 1796502322646,
+  "50643310": 1796502322315,
+  "50643767": 1796502322759,
+  "50649864": 1796502322487,
+  "50655664": 1796502322222,
+  "50656763": 1796502322358,
+  "50657957": 1796502322618,
+  "50685061": 1796502322178,
+  "50697631": 1796502322679,
+  "50716605": 1796502322297,
+  "50716606": 1796502322213,
+  "50734479": 1796502322411,
+  "50750281": 1796502322819
  }
 }
