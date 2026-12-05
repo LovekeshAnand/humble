@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T20:46:22.290Z",
+ "updatedAt": "2026-12-05T07:39:38.697Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -3835,6 +3835,13 @@
   },
   "amterp/kan": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "amterp",
+     "url": "https://news.ycombinator.com/item?id=50769105",
+     "date": "2026-12-05T01:13:34Z",
+     "snippet": "Couple of projects I'm excited about. One is a programming language Rad [0] which aims to be the best possible tool for writing CLI scripts. It's completely replaced all bash scripting for me. The other is Kan [1] which is a CLI and offline, locally served Kanban board which stor"
+    },
     {
      "source": "HN comment",
      "author": "amterp",
@@ -17765,6 +17772,13 @@
   },
   "openai/math": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "xhevahir",
+     "url": "https://news.ycombinator.com/item?id=50769342",
+     "date": "2026-12-05T01:56:13Z",
+     "snippet": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf] (171 points)"
+    },
     {
      "source": "HN front page",
      "author": "acossta",
@@ -44815,13 +44829,13 @@
      "snippet": "PayPal still works on GrapheneOS. It's because PayPal shipped an update with incorrect anti-tampering code incompatible with secure app spawning. It can be worked around with the per-app secure app spawning toggle until they fix it. Starling Bank app still works on GrapheneOS too"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:55.890Z",
+   "checkedAt": "2026-12-05T07:39:35.475Z",
    "meta": {
     "name": "banking-apps-compat-report",
     "fullName": "PrivSec-dev/banking-apps-compat-report",
     "description": "Report and track banking app compatibility with GrapheneOS, including which workarounds may be required.",
     "homepage": "https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/",
-    "stars": 379,
+    "stars": 382,
     "language": null,
     "topics": [
      "android",
@@ -62272,13 +62286,43 @@
   "rorygallagher2024/glasshouse": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "nutcasey",
+     "url": "https://news.ycombinator.com/item?id=50766614",
+     "date": "2026-12-04T20:46:57Z",
+     "snippet": "For LG users, Glasshouse Home is a fantastic alternative. It even has a custom dashboard that's constantly being updated. I'm really impressed by this: https://github.com/rorygallagher2024/glasshouse"
+    },
+    {
      "source": "Ask HN",
      "author": "MegaDeKay",
      "url": "https://news.ycombinator.com/item?id=50332515",
      "date": "2026-11-02T02:43:43.000Z",
      "snippet": "- Buy an LG OLED TV. They're as gorgeous as they are notorious. I just got a 77\" LG C6 and it is crazy good. - Root it [0]. - Install Glasshouse [1] and disable all telemetry. YOU now own the glass. Now you can chromecast to the TV, use Adfree YouTube, access IP TV, etc etc etc. "
     }
-   ]
+   ],
+   "checkedAt": "2026-12-05T07:39:35.754Z",
+   "meta": {
+    "name": "glasshouse",
+    "fullName": "rorygallagher2024/glasshouse",
+    "description": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.",
+    "homepage": "https://rorygallagher2024.github.io/glasshouse/",
+    "stars": 2506,
+    "language": "JavaScript",
+    "topics": [
+     "adblock",
+     "adblocker",
+     "home-assistant",
+     "lgtv",
+     "mqtt",
+     "smart-tv",
+     "webos"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-04T16:30:41Z"
+   },
+   "listedAt": "2026-12-05T07:39:38.696Z"
   },
   "simbasjungles/free-my-tv": {
    "mentions": [
@@ -74141,7 +74185,7 @@
      "snippet": "Lemme give another. I was formerly quite anti-AI but bought a cheap Claude plan just to play around with it a bit. First thing I built with it was this - https://github.com/tylereaves/onscreen-piano , in about an hour and maybe 10 prompt cycles. It replaced, for my specific use c"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:56.162Z",
+   "checkedAt": "2026-12-05T07:39:36.042Z",
    "meta": {
     "name": "onscreen-piano",
     "fullName": "tylereaves/onscreen-piano",
@@ -87815,7 +87859,7 @@
      "snippet": "I have always been interested in computers, building my own, playing pc games, etc. However, I never learned to program. LLMs have given me the ability to bring things to life that would have otherwise been impossible. I have a lot of pent-up software I have wanted for a long tim"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:56.378Z",
+   "checkedAt": "2026-12-05T07:39:36.291Z",
    "meta": {
     "name": "MewgenicsBreedingManager",
     "fullName": "frankieg33/MewgenicsBreedingManager",
@@ -103859,7 +103903,7 @@
      "snippet": "Emitting metadata early makes building/checking Rust up to twice as fast (157 points)"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:56.646Z",
+   "checkedAt": "2026-12-05T07:39:36.573Z",
    "meta": {
     "name": "headstart",
     "fullName": "PowderworksCode/headstart",
@@ -106014,13 +106058,13 @@
      "snippet": "Reynard: A real Firefox web browser for iOS 13 or later (170 points)"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:56.884Z",
+   "checkedAt": "2026-12-05T07:39:36.839Z",
    "meta": {
     "name": "reynard-browser",
     "fullName": "minh-ton/reynard-browser",
     "description": "A Gecko-based web browser for iOS 13+.",
     "homepage": null,
-    "stars": 2030,
+    "stars": 2072,
     "language": "Swift",
     "topics": [
      "gecko",
@@ -106031,7 +106075,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T13:12:21Z"
+    "pushedAt": "2026-12-04T17:07:20Z"
    },
    "listedAt": "2026-11-20T20:11:09.884Z"
   },
@@ -109443,13 +109487,13 @@
      "snippet": "Show HN: Agent Vault – Open-source credential proxy and vault for agents (156 points)"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:55.616Z",
+   "checkedAt": "2026-12-05T07:39:35.156Z",
    "meta": {
     "name": "agent-vault",
     "fullName": "Infisical/agent-vault",
     "description": "A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.",
     "homepage": "https://docs.agent-vault.dev",
-    "stars": 2527,
+    "stars": 2597,
     "language": "Go",
     "topics": [
      "agents",
@@ -109459,7 +109503,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-22T01:52:47Z"
+    "pushedAt": "2026-12-02T17:37:21Z"
    }
   },
   "calcom/cal.diy": {
@@ -119582,13 +119626,43 @@
   "deathbyteacup/fluentbird": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "kriskrunch",
+     "url": "https://news.ycombinator.com/item?id=50769764",
+     "date": "2026-12-05T03:02:25Z",
+     "snippet": "Timely to find this here. I just started using Thunderbird to take over the \"Send as...\" feature that Gmail is basically dropping. Point is, Thunderbird is functional but it's stock interface is hideous. Styled in 2001? Also it uses nearly 1GB of RAM on my system... wut. Shout ou"
+    },
+    {
      "source": "HN front page",
      "author": "skipnup",
      "url": "https://news.ycombinator.com/item?id=44549413",
      "date": "2025-07-13T11:07:53Z",
      "snippet": "Thunderbird: Fluent Windows 11 Design (217 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-05T07:39:37.142Z",
+   "meta": {
+    "name": "fluentbird",
+    "fullName": "Deathbyteacup/fluentbird",
+    "description": "FluentBird is a userChrome.css theme for Mozilla Thunderbird, that implemenets Windows 11 Fluent Design and Mica transparency materials.",
+    "homepage": null,
+    "stars": 734,
+    "language": "CSS",
+    "topics": [
+     "css",
+     "css-theme",
+     "thunderbird",
+     "thunderbird-css",
+     "thunderbird-theme",
+     "thunderbird-ui",
+     "userchrome"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-27T18:19:12Z"
+   },
+   "listedAt": "2026-12-05T07:39:38.697Z"
   },
   "katanemo/archgw": {
    "mentions": [
@@ -123629,13 +123703,13 @@
      "snippet": "Docs – Open source alternative to Notion or Outline (1952 points)"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:57.135Z",
+   "checkedAt": "2026-12-05T07:39:37.372Z",
    "meta": {
     "name": "docs",
     "fullName": "suitenumerique/docs",
     "description": "Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your data. Built to scale with Django and React.",
-    "homepage": "https://docs.la-suite.eu/",
-    "stars": 17018,
+    "homepage": "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/",
+    "stars": 17023,
     "language": "TypeScript",
     "topics": [
      "blocknotejs",
@@ -123658,7 +123732,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T17:05:07Z"
+    "pushedAt": "2026-12-04T17:21:24Z"
    },
    "listedAt": "2026-11-27T21:13:58.088Z"
   },
@@ -163322,13 +163396,13 @@
      "snippet": "More info at https://github.com/bsgcl/SmartTubeLocal/blob/master/FAQ.md . One thing to note is, that this is developed and maintained by a single person. And according to the README https://github.com/bsgcl/SmartTubeLocal: > This repository is maintained offline for private use, "
     }
    ],
-   "checkedAt": "2026-11-27T21:13:57.347Z",
+   "checkedAt": "2026-12-05T07:39:37.615Z",
    "meta": {
     "name": "SmartTubeLocal",
     "fullName": "bsgcl/SmartTubeLocal",
     "description": "SmartTube with local profiles, no Google sign-in and offline playback from your local YouTube archive.",
     "homepage": null,
-    "stars": 2,
+    "stars": 3,
     "language": "Java",
     "topics": [],
     "license": "MIT",
@@ -165588,7 +165662,7 @@
      "snippet": "It sat there for about half an hour working out the problem, step by step, before asking me for the preferred solution. At one point, it was trying to decompile the .APK, so I interrupted it and reminded it that Kodi was open source - it was welcome to clone from GitHub. The only"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:57.627Z",
+   "checkedAt": "2026-12-05T07:39:37.950Z",
    "meta": {
     "name": ".claude",
     "fullName": "EspoTek/.claude",
@@ -167538,7 +167612,7 @@
      "snippet": "Thanks for making an official MCP server! I do also maintain an OSS one that you can self-host which does more :) I may need to update the feature matrix if you've added more things to the official one. https://github.com/radiosilence/fastmail-cli"
     }
    ],
-   "checkedAt": "2026-11-27T21:13:57.894Z",
+   "checkedAt": "2026-12-05T07:39:38.210Z",
    "meta": {
     "name": "fastmail-cli",
     "fullName": "radiosilence/fastmail-cli",
@@ -167550,7 +167624,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T15:28:05Z"
+    "pushedAt": "2026-12-05T07:35:02Z"
    },
    "listedAt": "2026-11-27T21:13:58.089Z"
   },
@@ -169661,11 +169735,41 @@
     {
      "source": "HN comment",
      "author": "amterp",
+     "url": "https://news.ycombinator.com/item?id=50769105",
+     "date": "2026-12-05T01:13:34Z",
+     "snippet": "Couple of projects I'm excited about. One is a programming language Rad [0] which aims to be the best possible tool for writing CLI scripts. It's completely replaced all bash scripting for me. The other is Kan [1] which is a CLI and offline, locally served Kanban board which stor"
+    },
+    {
+     "source": "HN comment",
+     "author": "amterp",
      "url": "https://news.ycombinator.com/item?id=50736805",
      "date": "2026-12-02T21:48:53Z",
      "snippet": "> You cannot teach AI a new programming language with prompts Incorrect. I built my own programming language [0] and agents just look up the docs and write it with great success. It helps to have static linting/analysis of course, but they always do just fine writing Rad despite "
     }
-   ]
+   ],
+   "checkedAt": "2026-12-05T07:39:38.471Z",
+   "meta": {
+    "name": "rad",
+    "fullName": "amterp/rad",
+    "description": "Modern CLI scripts made easy.",
+    "homepage": "https://amterp.dev/rad/",
+    "stars": 306,
+    "language": "Go",
+    "topics": [
+     "bash",
+     "bash-scripting",
+     "cli",
+     "golang",
+     "language",
+     "programming-language",
+     "scripting"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-06T22:32:47Z"
+   },
+   "listedAt": "2026-12-05T07:39:38.697Z"
   },
   "en/code-security": {
    "mentions": [
@@ -171099,6 +171203,94 @@
     "pushedAt": "2026-10-06T15:50:54Z"
    },
    "checkedAt": "2026-12-04T20:46:18.106Z"
+  },
+  "medformatik/liquidbird": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "kriskrunch",
+     "url": "https://news.ycombinator.com/item?id=50769764",
+     "date": "2026-12-05T03:02:25Z",
+     "snippet": "Timely to find this here. I just started using Thunderbird to take over the \"Send as...\" feature that Gmail is basically dropping. Point is, Thunderbird is functional but it's stock interface is hideous. Styled in 2001? Also it uses nearly 1GB of RAM on my system... wut. Shout ou"
+    }
+   ]
+  },
+  "sts-apotheosis/apotheosis": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "laqq3",
+     "url": "https://news.ycombinator.com/item?id=50766865",
+     "date": "2026-12-04T21:06:39Z",
+     "snippet": "I spent the last half-year or so, on and off, training an network to play Slay the Spire/Ironclad at the highest level. It was a great test bed to learn more about deep reinforcement learning; the report is a brief overview of the setup (mostly for future me, so I don't forget). "
+    }
+   ]
+  },
+  "vedant-shah/clawd-hq": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "vedantshah2001",
+     "url": "https://news.ycombinator.com/item?id=50758033",
+     "date": "2026-12-04T08:30:26Z",
+     "snippet": "so i’ve been building something for this over the last few days. What i noticed is that claude code’s main chat interface starts doing slightly longer tasks, it’s blocked , if i need to change something, i need to stop the thread and give it the changes. I can’t ask it to do thin"
+    }
+   ]
+  },
+  "ashvolt/agents": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "pragashvenkat",
+     "url": "https://news.ycombinator.com/item?id=50764691",
+     "date": "2026-12-04T18:19:06.000Z",
+     "snippet": "Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: No Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP Résumé/CV: https://ashvolt.github.io/resume/ Emai"
+    }
+   ]
+  },
+  "seandjones/rag-pipeline": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "sdj565s",
+     "url": "https://news.ycombinator.com/item?id=50767704",
+     "date": "2026-12-04T22:17:45.000Z",
+     "snippet": "Location: Denver, CO Remote: Yes (preferred). Hybrid in Denver is fine. Willing to relocate: Yes, for the right role (Hybrid or remote preferred) Technologies: Python, Django, FastAPI, TypeScript, Angular, Vue, React/Next.js, Stimulus, PostgreSQL, AWS (ECS, S3, CloudFront), Docke"
+    }
+   ]
+  },
+  "needlestack/lest-c64": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "cyril-crutches",
+     "url": "https://news.ycombinator.com/item?id=50765708",
+     "date": "2026-12-04T19:33:25Z",
+     "snippet": "C64 3D first person game written in assembly by an LLM (114 points)"
+    }
+   ]
+  },
+  "asonpeikoff/legalprivacy": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:peikoff@mastodon.social",
+     "url": "https://mastodon.social/@peikoff/117730940521708390",
+     "date": "2026-12-05T00:46:27.000Z",
+     "snippet": "I built legalPrivacy: believable background browsing, search and DNS noise in a real Firefox, so traffic analysis tells less about you. GPLv3, Python, Linux/pip/Docker. I'm a prototype developer, not a maintainer — try it for yourself, tell me what's missing, contribute or take i"
+    }
+   ]
+  },
+  "asonpeikoff/legalpr": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:peikoff@mastodon.social",
+     "url": "https://mastodon.social/@peikoff/117730940521708390",
+     "date": "2026-12-05T00:46:27.000Z",
+     "snippet": "I built legalPrivacy: believable background browsing, search and DNS noise in a real Firefox, so traffic analysis tells less about you. GPLv3, Python, Linux/pip/Docker. I'm a prototype developer, not a maintainer — try it for yourself, tell me what's missing, contribute or take i"
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -171891,6 +172083,7 @@
   "48888025": 1793608019218,
   "48920698": 1793608047662,
   "48922717": 1793608019117,
+  "48945241": 1796456343424,
   "48949551": 1793608071036,
   "48972858": 1793608039847,
   "49019663": 1795120273439,
@@ -171998,22 +172191,22 @@
   "50555002": 1796281652395,
   "50565484": 1796370742746,
   "50577613": 1796370743147,
-  "50583761": 1796417133459,
-  "50600771": 1796417132859,
+  "50583761": 1796456343842,
+  "50600771": 1796456343535,
   "50622809": 1796370742089,
-  "50630809": 1796417133153,
-  "50633601": 1796417132832,
-  "50643310": 1796417132192,
-  "50643767": 1796417133225,
-  "50649864": 1796417132770,
+  "50630809": 1796456343760,
+  "50633601": 1796456343491,
+  "50643310": 1796456343005,
+  "50643767": 1796456343671,
+  "50649864": 1796456343147,
   "50655664": 1796370741965,
-  "50656763": 1796417132336,
-  "50657957": 1796417132935,
-  "50685061": 1796417132279,
-  "50697631": 1796417132308,
-  "50716605": 1796417132614,
-  "50716606": 1796417132003,
-  "50734479": 1796417132414,
-  "50750281": 1796417133175
+  "50656763": 1796456342969,
+  "50657957": 1796456343538,
+  "50685061": 1796456342867,
+  "50697631": 1796456343066,
+  "50716605": 1796456342870,
+  "50716606": 1796456342901,
+  "50734479": 1796456343366,
+  "50750281": 1796456343710
  }
 }
