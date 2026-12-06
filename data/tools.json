@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:26:44.351Z",
+ "updatedAt": "2026-12-06T20:27:44.736Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -3317,6 +3317,13 @@
   },
   "niko1221/strata": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "alexhans",
+     "url": "https://news.ycombinator.com/item?id=50783974",
+     "date": "2026-12-06T14:16:02Z",
+     "snippet": "I've been using local models for a while and for me the point has always been about measuring what \"good enough\" means in your context and determining what type of control do you need for: data privacy, cost, resiliency, etc. If you build your own benchmark/integration test/eval "
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=50262022",
@@ -18088,6 +18095,13 @@
   },
   "openssh/openssh-portable": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "weeha",
+     "url": "https://news.ycombinator.com/item?id=50781297",
+     "date": "2026-12-06T05:37:18Z",
+     "snippet": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 (384 points)"
+    },
     {
      "source": "HN front page",
      "author": "throw0101d",
@@ -57531,6 +57545,13 @@
   },
   "obra/superpowers": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "NinjaTrance",
+     "url": "https://news.ycombinator.com/item?id=50784696",
+     "date": "2026-12-06T15:44:31Z",
+     "snippet": "> Since 3 months I use Claude Opus 5.5 but review the C++/CUDA output I strongly recommend the plugin `obra/superpowers` for the strong testing and code review capabilities: https://github.com/obra/superpowers"
+    },
     {
      "source": "HN comment",
      "author": "dimator",
@@ -117915,13 +117936,50 @@
   "mentra-community/mentraos": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "eknkc",
+     "url": "https://news.ycombinator.com/item?id=50782148",
+     "date": "2026-12-06T08:46:41Z",
+     "snippet": "You can check out MentraOS: https://github.com/Mentra-Community/MentraOS It has an open source implementation of G2 protocol."
+    },
+    {
      "source": "HN front page",
      "author": "arbayi",
      "url": "https://news.ycombinator.com/item?id=45140381",
      "date": "2025-09-05T16:25:48Z",
      "snippet": "MentraOS – open-source Smart glasses OS (206 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-06T20:27:44.021Z",
+   "meta": {
+    "name": "MentraOS",
+    "fullName": "Mentra-Community/MentraOS",
+    "description": "MentraOS is the leading smart glasses OS. See live captions, stream your view, talk to AI, and capture photos hands-free on compatible glasses.",
+    "homepage": "https://Mentraglass.com",
+    "stars": 2481,
+    "language": "TypeScript",
+    "topics": [
+     "activelook",
+     "conversational-ai",
+     "even-realities",
+     "even-realities-g1",
+     "mentra",
+     "mentra-live",
+     "rayneo",
+     "smart-glasses",
+     "smartglasses",
+     "vuzix",
+     "vuzix-shield",
+     "vuzix-ultralite",
+     "wearable",
+     "wearables"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-06T20:27:41Z"
+   },
+   "listedAt": "2026-12-06T20:27:44.735Z"
   },
   "microsoft/basic-m6502": {
    "mentions": [
@@ -158325,11 +158383,40 @@
     {
      "source": "Ask HN",
      "author": "naman_411",
+     "url": "https://news.ycombinator.com/item?id=50781749",
+     "date": "2026-12-06T07:24:04.000Z",
+     "snippet": "Location: India (IST) Remote: Yes Willing to relocate: Bengaluru, for the right role Technologies: Python, TypeScript, FastAPI, LangGraph, Next.js, Postgres/pgvector, Qdrant, Redis, Docker, MCP Résumé/CV: https://namangupta.dev GitHub: https://github.com/namanxdev Email: naman@na"
+    },
+    {
+     "source": "Ask HN",
+     "author": "naman_411",
      "url": "https://news.ycombinator.com/item?id=50349254",
      "date": "2026-11-03T07:52:40.000Z",
      "snippet": "Location: Bhopal, India (IST, UTC+5:30) Remote: Yes. Can overlap 4+ hours with EU or US East. Willing to relocate: Yes, within India (Bengaluru, Hyderabad, Mumbai) Technologies: Python, TypeScript, FastAPI, LangGraph, LangChain, Google ADK, MCP, Qdrant, pgvector, Postgres, Redis,"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-06T20:27:44.215Z",
+   "meta": {
+    "name": "faultline",
+    "fullName": "namanxdev/faultline",
+    "description": "Eval and RL environment for MCP tool-using agents under API drift. Final-state SQLite grading, pass^k, reward-hack gates. verifiers, Inspect and Harbor ports.",
+    "homepage": null,
+    "stars": 0,
+    "language": "Python",
+    "topics": [
+     "agent-evaluation",
+     "benchmark",
+     "inspect-ai",
+     "llm-evals",
+     "mcp",
+     "reinforcement-learning",
+     "verifiers"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-07T10:33:54Z"
+   }
   },
   "hamzarehmandeveloper/claude-account": {
    "mentions": [
@@ -171405,13 +171492,22 @@
   "birep/bb865b2799d3f86d55fde62d7911afbb": {
    "mentions": [
     {
+     "source": "HN front page",
+     "author": "supermatt",
+     "url": "https://news.ycombinator.com/item?id=50783703",
+     "date": "2026-12-06T13:36:11Z",
+     "snippet": "LLM UI Smells and How to Avoid Them (454 points)"
+    },
+    {
      "source": "HN comment",
      "author": "taylorfinley",
      "url": "https://news.ycombinator.com/item?id=50776149",
      "date": "2026-12-05T18:11:34Z",
      "snippet": "Hi, film school dropout software engineer here. This is really amazing stuff! I use cinematography metaphors in my \"LLM UI Smells\" gist [0] that I have previously shared on other great projects I've seen here on hn that suffer from some of the more irksome superficial LLM smells."
     }
-   ]
+   ],
+   "checkedAt": "2026-12-06T20:27:44.362Z",
+   "meta": null
   },
   "birep/bb865b2799d3f86d55fde62d7911af": {
    "mentions": [
@@ -171696,6 +171792,138 @@
      "url": "https://exquisite.social/@webonaire/117736221701923162",
      "date": "2026-12-05T23:09:31.000Z",
      "snippet": "Free Software Advent - Day 5 Aegis Authenticator: Two factor authentication app. I use it for the security and the backup. If you've ever lost access to your 2FA codes, you know what a problem this is. Aegis can do automatic backups, so you don't have to remember to back up when "
+    }
+   ]
+  },
+  "varveio/varve": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "sagiba",
+     "url": "https://news.ycombinator.com/item?id=50784816",
+     "date": "2026-12-06T15:57:06Z",
+     "snippet": "Hi HN! I’m Sagi Bashari, the founder of Varve. Before, I was the CTO of MyHeritage for 15 years, where I led the development of the technology that matches across 43+ billion family trees and historical records. Storage is the messiest place in an organization. We typically organ"
+    }
+   ]
+  },
+  "trycarlos/carlos": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "brazukadev",
+     "url": "https://news.ycombinator.com/item?id=50783875",
+     "date": "2026-12-06T14:03:02Z",
+     "snippet": "> I think it's a pity that I cannot contribute my ports back to PostmarketOS (Nura) due to their AI policy. Would you contribute to another project? I'm building a distro based on postmarketOS/Alpine and would love to have your phone added to the supported models https://github.c"
+    }
+   ]
+  },
+  "ghaerr/microwindows": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "peter_d_sherman",
+     "url": "https://news.ycombinator.com/item?id=50783747",
+     "date": "2026-12-06T13:42:43Z",
+     "snippet": ">Linux 7.3 on a stock 4 MB Macintosh Plus >The Nugget Advanced Desktop System (NADS) is a custom ultra-light desktop environment built on Nano-X (Microwindows) with a window manager and file manager written for the Plus. The fact that Nano-X runs on a 4 MB ancient computer (that'"
+    }
+   ]
+  },
+  "dropbox/witchcraft": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "jacobgorm",
+     "url": "https://news.ycombinator.com/item?id=50783118",
+     "date": "2026-12-06T11:50:25Z",
+     "snippet": "For the past six or so months I have been using pickbrain, a rust tool I built and open-sourced at Dropbox, to equip my agents with global session memory, in a setup similar to what the blog post describes, but with the addition of semantic search on top of lexical FTS. I have fo"
+    }
+   ]
+  },
+  "sug0/git-signify": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "networked",
+     "url": "https://news.ycombinator.com/item?id=50782623",
+     "date": "2026-12-06T10:10:59Z",
+     "snippet": "This looks great. I wish Git natively supported Minisign. There is git-signify ( https://github.com/sug0/git-signify ) and git-minisign ( https://codeberg.org/SkyFox42/git-minisign ), but it isn't the same. GitHub/GitLab/Gitea/Forejo/Tangled aren't going to support their signatur"
+    }
+   ]
+  },
+  "danieldornhardt/the-documentation-pyramid": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "danman114",
+     "url": "https://news.ycombinator.com/item?id=50782014",
+     "date": "2026-12-06T08:22:12Z",
+     "snippet": "Hi guys! Just in time (aka 8 hours late) to plug this lil' piece of in-repo documentation structuring guideline for agents: https://github.com/DanielDornhardt/the-documentation-pyramid Basically, it's a hierarchical markdown pyramid with an index file the agents can use to traver"
+    }
+   ]
+  },
+  "cookiengineer/x25519": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "cookiengineer",
+     "url": "https://news.ycombinator.com/item?id=50781916",
+     "date": "2026-12-06T07:58:13Z",
+     "snippet": "Okay, there's a lot to unfold here, and I didn't want to drift deeper into the NSA tinfoil conspiracy route of the discussion, which I still think is somewhat legitimate at its core due to me assuming that experts at cryptography at the NSA _must_ be aware of implementation probl"
+    }
+   ]
+  },
+  "shyam-sn/codeatlas-agent": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "shyam_sn",
+     "url": "https://news.ycombinator.com/item?id=50784752",
+     "date": "2026-12-06T15:51:05.000Z",
+     "snippet": "Location: Bengaluru, India Remote: Yes Willing to relocate: No Technologies: Python, PyTorch, LightGBM, vLLM, RAG, LLM agents, LLM evaluation (benchmarks, LLM-as-judge calibration), FAISS, LanceDB, FastAPI, C++, CUDA, OpenROAD Résumé/CV: https://drive.google.com/file/d/10kKs47QQ2"
+    }
+   ]
+  },
+  "baidu/unlimited-svg": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "tingletech",
+     "url": "https://news.ycombinator.com/item?id=50717499",
+     "date": "2026-12-01T16:59:41Z",
+     "snippet": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything (130 points)"
+    }
+   ]
+  },
+  "seniormatt/kinoklip": {
+   "mentions": [
+    {
+     "source": "Lemmy",
+     "author": "lemmy:https://lemmy.ml/u/eugenia",
+     "url": "https://lemmy.ml/comment/29563371",
+     "date": "2026-12-06T17:21:08.532309Z",
+     "snippet": "I do have a lot more recommendations than what people gave you here. So first and foremost, do try kdenlive/shotcut for video, and Ardour/LMMS for music (the lmms alpha nightly version from their site, it's stable - for VST3 support use Carla). Then there's Natron for compositing"
+    }
+   ]
+  },
+  "lavanyadeepak/todolist": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:lavanyadeepak@mastodon.social",
+     "url": "https://mastodon.social/@lavanyadeepak/117739715789552288",
+     "date": "2026-12-06T13:58:07.000Z",
+     "snippet": "Licensed under Apache-2.0. ⭐ Try it out, raise issues, suggest improvements, or submit a PR. 🔗 https:// github.com/lavanyadeepak/todol ist # OpenSource # NodeJS # SQLite # SelfHosted # Productivity # TaskManagement # WebDevelopment"
+    }
+   ]
+  },
+  "lavanyadeepak/todol": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:lavanyadeepak@mastodon.social",
+     "url": "https://mastodon.social/@lavanyadeepak/117739715789552288",
+     "date": "2026-12-06T13:58:07.000Z",
+     "snippet": "Licensed under Apache-2.0. ⭐ Try it out, raise issues, suggest improvements, or submit a PR. 🔗 https:// github.com/lavanyadeepak/todol ist # OpenSource # NodeJS # SQLite # SelfHosted # Productivity # TaskManagement # WebDevelopment"
     }
    ]
   }
@@ -172600,22 +172828,22 @@
   "50565484": 1796370742746,
   "50577613": 1796370743147,
   "50583761": 1796456343842,
-  "50600771": 1796541965935,
+  "50600771": 1796588830915,
   "50622809": 1796370742089,
-  "50630809": 1796541965732,
-  "50633601": 1796541966067,
+  "50630809": 1796588830643,
+  "50633601": 1796588830917,
   "50643310": 1796541965457,
-  "50643767": 1796541966312,
-  "50649864": 1796541965631,
-  "50655664": 1796541965247,
+  "50643767": 1796588831049,
+  "50649864": 1796588830715,
+  "50655664": 1796588830393,
   "50656763": 1796541965345,
-  "50657957": 1796541965946,
-  "50685061": 1796541965338,
-  "50697631": 1796541965449,
-  "50716605": 1796541965241,
-  "50716606": 1796541965521,
-  "50734479": 1796541965863,
-  "50750281": 1796541966070,
-  "50773852": 1796541965628
+  "50657957": 1796588830963,
+  "50685061": 1796588830444,
+  "50697631": 1796588830601,
+  "50716605": 1796588830831,
+  "50716606": 1796588830457,
+  "50734479": 1796588831029,
+  "50750281": 1796588831066,
+  "50773852": 1796588830835
  }
 }
