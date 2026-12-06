@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T20:25:53.838Z",
+ "updatedAt": "2026-12-06T07:26:44.351Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -42246,7 +42246,7 @@
      "author": "nik_ca"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:12.196Z",
+   "checkedAt": "2026-12-06T07:26:40.400Z",
    "meta": {
     "name": "xmpp-web",
     "fullName": "nioc/xmpp-web",
@@ -45842,7 +45842,7 @@
      "snippet": "Location: Munich, Germany Remote: Yes Willing to relocate: Yes Technologies: Rust, Typescript/JavaScript, C#/.NET, MongoDb, PostgresDb, Kafka, MQTT, React, React Native, RabbitMQ, Similarity Search, Vector Databases, CRDT, AWS, Azure, Pulumi, Terraform Résumé/CV: https://github.c"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:12.450Z",
+   "checkedAt": "2026-12-06T07:26:40.704Z",
    "meta": {
     "name": "Resume",
     "fullName": "ahmad2smile/Resume",
@@ -51617,7 +51617,7 @@
      "snippet": "A soccer tracking app for who is playing and who isn't and what positions.[^1] A weight tracking application.[^2] A time tracker for how many hours my daughter was driving.[^3] An app to help my wife randomly pick meals for the upcoming week.[^4] Logic (CLI) to organize finances "
     }
    ],
-   "checkedAt": "2026-11-29T07:20:12.688Z",
+   "checkedAt": "2026-12-06T07:26:40.941Z",
    "meta": {
     "name": "Soccer",
     "fullName": "jon49/Soccer",
@@ -51629,7 +51629,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-29T00:03:46Z"
+    "pushedAt": "2026-12-06T05:58:24Z"
    }
   },
   "jon49/weighttracker": {
@@ -51649,7 +51649,7 @@
      "snippet": "A soccer tracking app for who is playing and who isn't and what positions.[^1] A weight tracking application.[^2] A time tracker for how many hours my daughter was driving.[^3] An app to help my wife randomly pick meals for the upcoming week.[^4] Logic (CLI) to organize finances "
     }
    ],
-   "checkedAt": "2026-11-29T07:20:12.901Z",
+   "checkedAt": "2026-12-06T07:26:41.219Z",
    "meta": {
     "name": "WeightTracker",
     "fullName": "jon49/WeightTracker",
@@ -51661,7 +51661,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T08:01:44Z"
+    "pushedAt": "2026-11-30T05:24:35Z"
    }
   },
   "jon49/drive-time-tracking": {
@@ -58766,7 +58766,7 @@
      "snippet": "Set up a family chat, with a built-in helper agent? https://github.com/pkulak/barnaby-home"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:13.146Z",
+   "checkedAt": "2026-12-06T07:26:41.489Z",
    "meta": {
     "name": "barnaby-home",
     "fullName": "pkulak/barnaby-home",
@@ -87730,19 +87730,19 @@
      "snippet": "The Ubuntu DDoS drove me to build a new apt-cacher with two goals: be able to supply typical packages when the upstream is unavailable and be more reliable than the existing apt-cacher/apt-cacher-ng. It's looking like I'll be doing a 1.0 release next week (it's been in beta for ~"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:13.414Z",
+   "checkedAt": "2026-12-06T07:26:41.768Z",
    "meta": {
     "name": "apt-cacher-ultra",
     "fullName": "linsomniac/apt-cacher-ultra",
     "description": "An improved apt caching proxy with the goal of surviving upstream outages.",
     "homepage": null,
-    "stars": 33,
+    "stars": 35,
     "language": "Go",
     "topics": [],
     "license": "CC0-1.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-29T05:35:41Z"
+    "pushedAt": "2026-12-03T02:45:57Z"
    },
    "listedAt": "2026-11-22T06:42:20.117Z"
   },
@@ -106327,13 +106327,13 @@
      "snippet": "Show HN: Clawk – Give coding agents a disposable Linux VM, not your laptop (226 points)"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:13.681Z",
+   "checkedAt": "2026-12-06T07:26:42.107Z",
    "meta": {
     "name": "clawk",
     "fullName": "clawkwork/clawk",
     "description": "Give coding agents a disposable Linux VM, not your laptop",
     "homepage": null,
-    "stars": 1052,
+    "stars": 1059,
     "language": "Go",
     "topics": [
      "agent-sandbox",
@@ -112312,13 +112312,13 @@
      "snippet": "Pocketbase lost its funding from FLOSS fund (125 points)"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:13.936Z",
+   "checkedAt": "2026-12-06T07:26:42.361Z",
    "meta": {
     "name": "pocketbase",
     "fullName": "pocketbase/pocketbase",
     "description": "Open Source realtime backend in 1 file",
     "homepage": "https://pocketbase.io",
-    "stars": 61601,
+    "stars": 61634,
     "language": "Go",
     "topics": [
      "authentication",
@@ -137053,13 +137053,45 @@
   "beemdevelopment/aegis": {
    "mentions": [
     {
+     "source": "Fosstodon",
+     "author": "mastodon:webonaire@exquisite.social",
+     "url": "https://exquisite.social/@webonaire/117736221701923162",
+     "date": "2026-12-05T23:09:31.000Z",
+     "snippet": "Free Software Advent - Day 5 Aegis Authenticator: Two factor authentication app. I use it for the security and the backup. If you've ever lost access to your 2FA codes, you know what a problem this is. Aegis can do automatic backups, so you don't have to remember to back up when "
+    },
+    {
      "source": "HN front page",
      "author": "microflash",
      "url": "https://news.ycombinator.com/item?id=39808921",
      "date": "2024-03-24T18:00:40Z",
      "snippet": "Aegis v3.0 – a free, secure and open source 2FA app for Android (358 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-06T07:26:42.621Z",
+   "meta": {
+    "name": "Aegis",
+    "fullName": "beemdevelopment/Aegis",
+    "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
+    "homepage": "https://getaegis.app",
+    "stars": 13717,
+    "language": "Java",
+    "topics": [
+     "2fa",
+     "android",
+     "authenticator",
+     "encryption",
+     "fingerprint",
+     "hotp",
+     "otp",
+     "secure",
+     "totp"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-27T12:25:54Z"
+   },
+   "listedAt": "2026-12-06T07:26:44.350Z"
   },
   "janmojzis/tinyssh": {
    "mentions": [
@@ -139752,13 +139784,13 @@
      "snippet": "Show HN: Quickwit – OSS Alternative to Elasticsearch, Splunk, Datadog (145 points)"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:14.204Z",
+   "checkedAt": "2026-12-06T07:26:42.845Z",
    "meta": {
     "name": "quickwit",
     "fullName": "quickwit-oss/quickwit",
     "description": "Cloud-native OSS search engine for observability",
     "homepage": "https://quickwit.io",
-    "stars": 11823,
+    "stars": 11838,
     "language": "Rust",
     "topics": [
      "big-data",
@@ -139775,7 +139807,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T18:02:40Z"
+    "pushedAt": "2026-12-04T21:13:21Z"
    },
    "listedAt": "2026-11-29T07:20:15.714Z"
   },
@@ -140815,19 +140847,19 @@
      "snippet": "PC GEOS: the multitasking DOS-based GUI OS that evolved from a C64 desktop (135 points)"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:14.459Z",
+   "checkedAt": "2026-12-06T07:26:43.111Z",
    "meta": {
     "name": "pcgeos",
     "fullName": "bluewaysw/pcgeos",
     "description": "#FreeGEOS source codes. The offical home of the PC/GEOS operating system technology. For personal computing fans. For all developers and assembly lovers. For YOU!",
     "homepage": null,
-    "stars": 947,
+    "stars": 949,
     "language": "Assembly",
     "topics": [],
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-28T21:33:19Z"
+    "pushedAt": "2026-12-05T22:15:25Z"
    },
    "listedAt": "2026-11-07T21:47:49.973Z"
   },
@@ -147269,13 +147301,13 @@
      "snippet": "Keyd: Linux Key Remapper (143 points)"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:14.687Z",
+   "checkedAt": "2026-12-06T07:26:43.360Z",
    "meta": {
     "name": "keyd",
     "fullName": "rvaiya/keyd",
     "description": "A key remapping daemon for linux.",
     "homepage": null,
-    "stars": 6152,
+    "stars": 6173,
     "language": "C",
     "topics": [
      "c",
@@ -159152,13 +159184,13 @@
      "snippet": "1) One 5x Claude sub, one pro lite codex sub 2) Not really, the value proposition on the subs are just so much greater. 3) I'm using Claude Code and Codex, crucially thru Muster[0] which I've been working on. It's a herdr inspired Libghostty-powered terminal which understands age"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:11.998Z",
+   "checkedAt": "2026-12-06T07:26:40.141Z",
    "meta": {
     "name": "muster",
     "fullName": "amterp/muster",
     "description": "Native macOS workspace for AI coding agents: real splits, agent state at a glance, local and SSH agents in one window, on sessions that outlive the app.",
     "homepage": "https://github.com/amterp/muster",
-    "stars": 2,
+    "stars": 3,
     "language": "Rust",
     "topics": [
      "ai-agents",
@@ -159171,7 +159203,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-24T16:02:32Z"
+    "pushedAt": "2026-12-06T01:44:39Z"
    }
   },
   "mas-bandwidth/nova-tools": {
@@ -160798,13 +160830,13 @@
      "snippet": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU (315 points)"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:14.911Z",
+   "checkedAt": "2026-12-06T07:26:43.623Z",
    "meta": {
     "name": "llama-modchip",
     "fullName": "synchopate/llama-modchip",
     "description": "Zero-GPU CPU inference for 26B-284B MoE models (Inkling-2-Mini Monza-RS v3, Qwen3.8 176.5B, DeepSeek-V4 284B, Nemotron-30B) + AVX-512 Fusion & RouteCrack 2.0.",
     "homepage": "https://synchopate.github.io/",
-    "stars": 1437,
+    "stars": 1465,
     "language": "Python",
     "topics": [
      "ai-agents",
@@ -160831,7 +160863,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-28T08:12:53Z"
+    "pushedAt": "2026-12-04T19:54:55Z"
    },
    "listedAt": "2026-11-14T22:21:11.720Z"
   },
@@ -163810,13 +163842,13 @@
      "snippet": "Interesting Story. Starting my own hardware music player as a learning project[1] (that will probably take years until the first release) I noticed how MANY music player projects are out there (software and hardware ones). This seems to be a field with so many different approache"
     }
    ],
-   "checkedAt": "2026-11-29T07:20:15.236Z",
+   "checkedAt": "2026-12-06T07:26:43.859Z",
    "meta": {
     "name": "audiobookshelf",
     "fullName": "advplyr/audiobookshelf",
     "description": "Self-hosted audiobook and podcast server",
     "homepage": "https://audiobookshelf.org",
-    "stars": 15159,
+    "stars": 15212,
     "language": "JavaScript",
     "topics": [
      "audiobook-manager",
@@ -163828,7 +163860,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-28T21:23:39Z"
+    "pushedAt": "2026-12-06T00:41:17Z"
    },
    "listedAt": "2026-11-29T07:20:15.715Z"
   },
@@ -164145,13 +164177,13 @@
      "snippet": "https://github.com/jamescherti/minimal-emacs.d is a great starting point for owning your config. On macOS: Install from emacs-plus in Homebrew On Linux: Install from your distro’s pkg manager."
     }
    ],
-   "checkedAt": "2026-11-29T07:20:15.515Z",
+   "checkedAt": "2026-12-06T07:26:44.125Z",
    "meta": {
     "name": "minimal-emacs.d",
     "fullName": "jamescherti/minimal-emacs.d",
     "description": "minimal-emacs.d - Emacs init.el and early-init.el for Better Defaults and Optimized Startup, intended to serve as a solid foundation for your vanilla Emacs configuration | Emacs Starter Kit",
     "homepage": "https://github.com/jamescherti/minimal-emacs.d",
-    "stars": 930,
+    "stars": 933,
     "language": "Emacs Lisp",
     "topics": [
      "emacs",
@@ -164169,7 +164201,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-29T04:41:57Z"
+    "pushedAt": "2026-12-05T17:56:01Z"
    }
   },
   "bbatsov/crux": {
@@ -171523,6 +171555,149 @@
      "snippet": "I've been running Navidrome for a while now and I absolutely love it. The web interface is OK and some of the third-party apps are reasonably accessible, but quite a few rely on bloated web interfaces. So, I built Shanty! It's my first project using Claude and my first experience"
     }
    ]
+  },
+  "cartography-cncf/cartography": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "alexchantavy",
+     "url": "https://news.ycombinator.com/item?id=50781592",
+     "date": "2026-12-06T06:47:41Z",
+     "snippet": "> If you're primarily using major cloud vendors like AWS, GCP, Azure; is there much to be concerned about? They ship the new options, but you still have to make infra changes. > Coming from a Claude POV, is there any sort of skill or something similar to help identify current sys"
+    }
+   ]
+  },
+  "sf-stav/velogb10": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "colingauvin",
+     "url": "https://news.ycombinator.com/item?id=50780144",
+     "date": "2026-12-06T02:02:35Z",
+     "snippet": "It's not exactly crippled, it's more that very few people are developing truly optimized custom engines for it because plenty of CUDA stuff \"already works\". You should be able to get 50-60 tokens per second prose on a single node: https://github.com/sf-stav/veloGB10/blob/main/doc"
+    }
+   ]
+  },
+  "chowder/2ead734d60d84d4d15034fcce81aaaf9": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "nichos",
+     "url": "https://news.ycombinator.com/item?id=50779788",
+     "date": "2026-12-06T01:05:40Z",
+     "snippet": "I had the same issue with my employer, I found out that you can extract the key from Microsoft Authenticator to use a standard app (Aegis, etc). When prompted for the code in outlook, etc, you say \"try a different method\" and entered the code. https://gist.github.com/chowder/2ead"
+    }
+   ]
+  },
+  "chowder/2ead734d60d84d4d15034fcce81a": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "nichos",
+     "url": "https://news.ycombinator.com/item?id=50779788",
+     "date": "2026-12-06T01:05:40Z",
+     "snippet": "I had the same issue with my employer, I found out that you can extract the key from Microsoft Authenticator to use a standard app (Aegis, etc). When prompted for the code in outlook, etc, you say \"try a different method\" and entered the code. https://gist.github.com/chowder/2ead"
+    }
+   ]
+  },
+  "jcrabapple/rss-universe": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "nelsonfigueroa",
+     "url": "https://news.ycombinator.com/item?id=50779220",
+     "date": "2026-12-05T23:41:12Z",
+     "snippet": "I am a huge fan of RSS and the indie/small web! I created a GitHub issue with some links to potentially add to the search & discovery section. I've discovered a lot of great blogs through these links: https://github.com/jcrabapple/rss-universe/issues/54"
+    }
+   ]
+  },
+  "microsoft/freehand": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "dcl",
+     "url": "https://news.ycombinator.com/item?id=50779005",
+     "date": "2026-12-05T23:17:04Z",
+     "snippet": "A member of a Microsoft FDE team recommended MS Freehand harness to me the other day, https://github.com/microsoft/FreeHand I've been using it for some tasks at home with DeepSeek Flash and I think I prefer it to OpenCode."
+    }
+   ]
+  },
+  "cloveric/claude-drawing-skill": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "vunderba",
+     "url": "https://news.ycombinator.com/item?id=50778675",
+     "date": "2026-12-05T22:39:42Z",
+     "snippet": "Been seeing quite a few of these pop up lately (LLM-driven graphics), including an entire skill set released a few months ago that you might find interesting. It allows you to paint images in styles ranging from watercolor to Art Deco [1]. I think a more interesting test would be"
+    }
+   ]
+  },
+  "devoidfury/hotdog": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "devoidfury",
+     "url": "https://news.ycombinator.com/item?id=50778045",
+     "date": "2026-12-05T21:31:23Z",
+     "snippet": "Some of us are making our own harnesses, if you're into different sorts of approaches then I would check out the smaller / indie ones instead of the labs released harnesses. Mine* is a little different, particularly on the developer UX end -- there's no `curl ... | sh` which alwa"
+    }
+   ]
+  },
+  "ahyatt/llm-buddy": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "kot-behemoth",
+     "url": "https://news.ycombinator.com/item?id=48493223",
+     "date": "2026-06-11T17:14:57.000Z",
+     "snippet": "I recently found llm-buddy ( https://github.com/ahyatt/llm-buddy ) which might be a good fit. Llm-buddy is an “Emacs package that watches your recent buffer edits and asks an LLM to review them. When it finds something worth pointing out, it can add a short inline note in the rel"
+    }
+   ]
+  },
+  "actionretro/nugget-linux": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "hochmartinez",
+     "url": "https://news.ycombinator.com/item?id=50779630",
+     "date": "2026-12-06T00:37:45Z",
+     "snippet": "Linux 7.3 on a stock 4 MB Macintosh Plus (111 points)"
+    }
+   ]
+  },
+  "openai/mcpfs": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "tosh",
+     "url": "https://news.ycombinator.com/item?id=50773105",
+     "date": "2026-12-05T13:06:08Z",
+     "snippet": "OpenAI mcpfs: MCP Filesystem Tools (126 points)"
+    }
+   ]
+  },
+  "rsxenthusiast/mediahandler": {
+   "mentions": [
+    {
+     "source": "Lemmy",
+     "author": "lemmy:https://lemmy.world/u/Joelk111",
+     "url": "https://lemmy.world/comment/27215477",
+     "date": "2026-12-05T22:46:13.415646Z",
+     "snippet": "Another vote for DaVinci Resolve, unless you insist on it being open source. It works great on Debian based distros, I run it on Kubuntu. Here's the script I use to transcode AAC audio to WAV before editing, as that's an annoying limitation of the Linux version. https://github.co"
+    }
+   ]
+  },
+  "beemdevelopment/aeg": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:webonaire@exquisite.social",
+     "url": "https://exquisite.social/@webonaire/117736221701923162",
+     "date": "2026-12-05T23:09:31.000Z",
+     "snippet": "Free Software Advent - Day 5 Aegis Authenticator: Two factor authentication app. I use it for the security and the backup. If you've ever lost access to your 2FA codes, you know what a problem this is. Aegis can do automatic backups, so you don't have to remember to back up when "
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -172287,6 +172462,7 @@
   "48449187": 1793608065776,
   "48450261": 1795895871740,
   "48466488": 1793608039681,
+  "48492118": 1796541965869,
   "48528029": 1793608070784,
   "48542100": 1793608060658,
   "48554309": 1793608019088,
@@ -172424,21 +172600,22 @@
   "50565484": 1796370742746,
   "50577613": 1796370743147,
   "50583761": 1796456343842,
-  "50600771": 1796502322645,
+  "50600771": 1796541965935,
   "50622809": 1796370742089,
-  "50630809": 1796502322901,
-  "50633601": 1796502322646,
-  "50643310": 1796502322315,
-  "50643767": 1796502322759,
-  "50649864": 1796502322487,
-  "50655664": 1796502322222,
-  "50656763": 1796502322358,
-  "50657957": 1796502322618,
-  "50685061": 1796502322178,
-  "50697631": 1796502322679,
-  "50716605": 1796502322297,
-  "50716606": 1796502322213,
-  "50734479": 1796502322411,
-  "50750281": 1796502322819
+  "50630809": 1796541965732,
+  "50633601": 1796541966067,
+  "50643310": 1796541965457,
+  "50643767": 1796541966312,
+  "50649864": 1796541965631,
+  "50655664": 1796541965247,
+  "50656763": 1796541965345,
+  "50657957": 1796541965946,
+  "50685061": 1796541965338,
+  "50697631": 1796541965449,
+  "50716605": 1796541965241,
+  "50716606": 1796541965521,
+  "50734479": 1796541965863,
+  "50750281": 1796541966070,
+  "50773852": 1796541965628
  }
 }
