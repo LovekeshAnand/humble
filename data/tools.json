@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T20:27:44.736Z",
+ "updatedAt": "2026-12-07T08:00:29.863Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -42137,19 +42137,19 @@
      "author": "aleda145"
     }
    ],
-   "checkedAt": "2026-11-29T20:28:38.227Z",
+   "checkedAt": "2026-12-07T08:00:28.314Z",
    "meta": {
     "name": "kavla",
     "fullName": "aleda145/kavla",
     "description": "Data canvas for exploratory analysis",
     "homepage": "https://kavla.dev/",
-    "stars": 47,
+    "stars": 48,
     "language": "TypeScript",
     "topics": [],
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-29T08:31:38Z"
+    "pushedAt": "2026-12-06T15:36:58Z"
    },
    "listedAt": "2026-11-22T19:33:54.213Z"
   },
@@ -56373,6 +56373,13 @@
   },
   "google-gemini/gemini-cli": {
    "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "mrpmohibur",
+     "url": "https://news.ycombinator.com/item?id=50789875",
+     "date": "2026-12-07T01:28:40.000Z",
+     "snippet": "Full-Stack React Native Developer (Node.js) I implemented interactive Tab completion in Google's Gemini CLI. In shell mode ( https://github.com/google-gemini/gemini-cli/pull/20082 ) Location: Bangladesh (UTC+6, shift hours for US/EU overlap) Remote: Yes (full-time or contract, wo"
+    },
     {
      "source": "Ask HN",
      "author": "kimjune01",
@@ -92376,13 +92383,13 @@
      "snippet": "> Which model(s) are you running (e.g., Ollama, LM Studio, or others) and which open-source coding assistant/integration (for example, a VS Code plugin) you’re using? Open-source coding assistant: VT Code (my own coding agent -- github.com/vinhnx/vtcode) Model: gpt-oss-120b remot"
     }
    ],
-   "checkedAt": "2026-11-29T20:28:38.476Z",
+   "checkedAt": "2026-12-07T08:00:28.612Z",
    "meta": {
     "name": "VTCode",
     "fullName": "vinhnx/VTCode",
-    "description": "VT Code is an open-source coding agent for everyone",
+    "description": "VT Code is an open-source agent harness.",
     "homepage": "https://vinhnx.github.io/VTCode/",
-    "stars": 920,
+    "stars": 928,
     "language": "Rust",
     "topics": [
      "acp",
@@ -92399,7 +92406,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-29T07:36:53Z"
+    "pushedAt": "2026-12-07T05:34:12Z"
    },
    "listedAt": "2026-11-08T13:19:53.608Z"
   },
@@ -103829,13 +103836,13 @@
      "snippet": "ESP32-C3 Adblock (195 points)"
     }
    ],
-   "checkedAt": "2026-11-29T20:28:38.734Z",
+   "checkedAt": "2026-12-07T08:00:28.922Z",
    "meta": {
     "name": "esp32-c3-adblock",
     "fullName": "M-Abozaid/esp32-c3-adblock",
     "description": "Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share",
     "homepage": null,
-    "stars": 3687,
+    "stars": 3721,
     "language": "C++",
     "topics": [
      "adblocker",
@@ -104614,13 +104621,13 @@
      "snippet": "Fermat's Last Theorem in Lean 4 (146 points)"
     }
    ],
-   "checkedAt": "2026-11-29T20:28:38.991Z",
+   "checkedAt": "2026-12-07T08:00:29.239Z",
    "meta": {
     "name": "fermats-last-theorem",
     "fullName": "anthropics/fermats-last-theorem",
     "description": "",
     "homepage": null,
-    "stars": 1340,
+    "stars": 1344,
     "language": "Lean",
     "topics": [],
     "license": "Apache-2.0",
@@ -159874,7 +159881,7 @@
      "snippet": "1-2) Claude $20/mo (planner) Codex $20/mo (reviewer) Deepseek $1-3/day workhorse. 4) A standard /implement skill creates separate agents for different parts of the workflow. It uses Claude for planning, codex for reviewing, and deepseek for doing and orchestrating. https://github"
     }
    ],
-   "checkedAt": "2026-11-29T20:28:39.227Z",
+   "checkedAt": "2026-12-07T08:00:29.520Z",
    "meta": {
     "name": "pi-quota-dispatcher",
     "fullName": "gregwebs/pi-quota-dispatcher",
@@ -171926,6 +171933,138 @@
      "snippet": "Licensed under Apache-2.0. ⭐ Try it out, raise issues, suggest improvements, or submit a PR. 🔗 https:// github.com/lavanyadeepak/todol ist # OpenSource # NodeJS # SQLite # SelfHosted # Productivity # TaskManagement # WebDevelopment"
     }
    ]
+  },
+  "dllu/viboceros": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "dllu",
+     "url": "https://news.ycombinator.com/item?id=50792123",
+     "date": "2026-12-07T07:09:15Z",
+     "snippet": "Rhino is great but it does a different thing than Solidworks. Rhino is primarily focused on making surfaces, and it is incredibly powerful at making freeform surfaces in a way that Solidworks and other CAD programs can't handle. But Rhino doesn't have a lot of the constraint solv"
+    }
+   ]
+  },
+  "nvidia-omniverse/usd-brep": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "dllu",
+     "url": "https://news.ycombinator.com/item?id=50792123",
+     "date": "2026-12-07T07:09:15Z",
+     "snippet": "Rhino is great but it does a different thing than Solidworks. Rhino is primarily focused on making surfaces, and it is incredibly powerful at making freeform surfaces in a way that Solidworks and other CAD programs can't handle. But Rhino doesn't have a lot of the constraint solv"
+    }
+   ]
+  },
+  "michaelmure/go-bijou": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "michaelmure",
+     "url": "https://news.ycombinator.com/item?id=50790157",
+     "date": "2026-12-07T02:08:54Z",
+     "snippet": "You could try https://github.com/MichaelMure/go-bijou too"
+    }
+   ]
+  },
+  "vindcom-hq/ellmgate": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "techservices",
+     "url": "https://news.ycombinator.com/item?id=50789233",
+     "date": "2026-12-07T00:00:12Z",
+     "snippet": "Hi All, I would like to introduce you to a new product we have been developing for some time. Ellmgate started with a problem every security engineer knows, AI agents with access to system tools turning up in the workplace without approval with access to internal documents, syste"
+    }
+   ]
+  },
+  "tarpetos/mimvox": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "htrueman_dev",
+     "url": "https://news.ycombinator.com/item?id=50788435",
+     "date": "2026-12-06T22:19:01.000Z",
+     "snippet": "Location: Prague, Czech Republic Remote: Yes Willing to relocate: Yes, with visa support Technologies: Python, SQL, Airflow, PySpark, AWS (S3), PostgreSQL, FastAPI, asyncio, Docker, Linux, Claude Code / AI coding agents Résumé/CV: https://drive.google.com/file/d/1TprWj0D-QydRBwWm"
+    }
+   ]
+  },
+  "minhduy6868/peer_task_client": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "cocoloto997",
+     "url": "https://news.ycombinator.com/item?id=50789857",
+     "date": "2026-12-07T01:25:52.000Z",
+     "snippet": "Location: Da Nang, Vietnam (UTC+7) Remote: Yes (Worldwide — comfortable with APAC, EU, and US overlap) Willing to relocate: Open for the right full-time opportunity (especially Japan or Singapore) Technologies: Flutter, Dart, React Native, Kotlin, TypeScript, React, Next.js, Vue."
+    }
+   ]
+  },
+  "hanzalah45/laravel-stripe-event-guard": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "hanzalahseikhai",
+     "url": "https://news.ycombinator.com/item?id=50790768",
+     "date": "2026-12-07T03:44:55.000Z",
+     "snippet": "Location: UTC+5. Overlap with UK and EU days and US East mornings. Remote: Yes. Full time, contract or part time. Willing to relocate: Yes, for the right role with visa support. Technologies: Stripe (Billing, Connect, webhooks), PayPal, Braintree, Laravel, PHP, Node.js, Next.js, "
+    }
+   ]
+  },
+  "matu6968/open-mt7601u-fw": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "mateusz6768",
+     "url": "https://news.ycombinator.com/item?id=50788025",
+     "date": "2026-12-06T21:33:36Z",
+     "snippet": "Open source firmware for MediaTek MT7601U USB WiFi cards (163 points)"
+    }
+   ]
+  },
+  "benkrasnow/two_photon_mesoscope": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "tobr",
+     "url": "https://news.ycombinator.com/item?id=50727227",
+     "date": "2026-12-02T10:05:16Z",
+     "snippet": "Two-Photon Mesoscope (101 points)"
+    }
+   ]
+  },
+  "mate-desktop/.github": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:MsDropbear42@infosec.space",
+     "url": "https://infosec.space/@MsDropbear42/117741390356283285",
+     "date": "2026-12-06T21:03:59.000Z",
+     "snippet": "# AskFedi i have been pondering & investigating the possibility of escaping the sad linux slopbot invasion, by possibly jumping to some other platform. options included haiku, openindiana, freebsd, openbsd, netbsd, ghostbsd... some of those are already rejected, whilst others loo"
+    }
+   ]
+  },
+  "mate-desktop/.githu": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:MsDropbear42@infosec.space",
+     "url": "https://infosec.space/@MsDropbear42/117741390356283285",
+     "date": "2026-12-06T21:03:59.000Z",
+     "snippet": "# AskFedi i have been pondering & investigating the possibility of escaping the sad linux slopbot invasion, by possibly jumping to some other platform. options included haiku, openindiana, freebsd, openbsd, netbsd, ghostbsd... some of those are already rejected, whilst others loo"
+    }
+   ]
+  },
+  "linuxmint/cinnamon": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:MsDropbear42@infosec.space",
+     "url": "https://infosec.space/@MsDropbear42/117741390356283285",
+     "date": "2026-12-06T21:03:59.000Z",
+     "snippet": "# AskFedi i have been pondering & investigating the possibility of escaping the sad linux slopbot invasion, by possibly jumping to some other platform. options included haiku, openindiana, freebsd, openbsd, netbsd, ghostbsd... some of those are already rejected, whilst others loo"
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -172829,21 +172968,21 @@
   "50577613": 1796370743147,
   "50583761": 1796456343842,
   "50600771": 1796588830915,
-  "50622809": 1796370742089,
-  "50630809": 1796588830643,
-  "50633601": 1796588830917,
-  "50643310": 1796541965457,
-  "50643767": 1796588831049,
-  "50649864": 1796588830715,
-  "50655664": 1796588830393,
-  "50656763": 1796541965345,
-  "50657957": 1796588830963,
-  "50685061": 1796588830444,
-  "50697631": 1796588830601,
-  "50716605": 1796588830831,
-  "50716606": 1796588830457,
-  "50734479": 1796588831029,
-  "50750281": 1796588831066,
-  "50773852": 1796588830835
+  "50622809": 1796630396981,
+  "50630809": 1796630397566,
+  "50633601": 1796630397426,
+  "50643310": 1796630396964,
+  "50643767": 1796630397665,
+  "50649864": 1796630397245,
+  "50655664": 1796630396817,
+  "50656763": 1796630396979,
+  "50657957": 1796630397349,
+  "50685061": 1796630397137,
+  "50697631": 1796630397534,
+  "50716605": 1796630397184,
+  "50716606": 1796630396993,
+  "50734479": 1796630397268,
+  "50750281": 1796630397589,
+  "50773852": 1796630397365
  }
 }
