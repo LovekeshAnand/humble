@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T01:56:49.885Z",
+ "updatedAt": "2026-12-08T18:16:23.258Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -3440,6 +3440,13 @@
   },
   "omlahore/removemacai": {
    "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "onyx47",
+     "url": "https://news.ycombinator.com/item?id=50805046",
+     "date": "2026-12-08T06:46:33.000Z",
+     "snippet": "Location: Mumbai, India Remote: Yes Willing to relocate: Yes, anywhere Technologies: Go, Python, TypeScript, Node.js, PostgreSQL, Kubernetes, AWS, Docker, Swift Résumé/CV: https://omlahore.github.io Email: omlahorey@gmail.com I'm a backend engineer with 3 years of experience, cur"
+    },
     {
      "source": "Ask HN",
      "author": "onyx47",
@@ -172559,6 +172566,215 @@
      "snippet": "Welp, # MiniFlux now explicitly allows # LLM contributions https:// github.com/miniflux/v2/blob/cc 472d64430b7139bd24260f21dba29e99f1ab2a/CONTRIBUTING.md?plain=1#L104 # NoAI # SelfHost # SelfHosting # RSS # privacy"
     }
    ]
+  },
+  "scottlamb/69c5b19562966f28f980cb8b4126b181": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "scottlamb",
+     "url": "https://news.ycombinator.com/item?id=50811205",
+     "date": "2026-12-08T17:19:35Z",
+     "snippet": "I asked it to generate a diagram of cars doing a zipper merge (on gemini.google.com, using Hydrogen, and as I clicked through something about Nano Banana 3, I assume it handed off the image generation to the new model). The diagram actually made sense! Previous models produced sc"
+    }
+   ]
+  },
+  "scottlamb/69c5b19562966f28f980cb8b41": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "scottlamb",
+     "url": "https://news.ycombinator.com/item?id=50811205",
+     "date": "2026-12-08T17:19:35Z",
+     "snippet": "I asked it to generate a diagram of cars doing a zipper merge (on gemini.google.com, using Hydrogen, and as I clicked through something about Nano Banana 3, I assume it handed off the image generation to the new model). The diagram actually made sense! Previous models produced sc"
+    }
+   ]
+  },
+  "filosottile/passage": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "throawayonthe",
+     "url": "https://news.ycombinator.com/item?id=50810087",
+     "date": "2026-12-08T16:03:29Z",
+     "snippet": "> but instead have a script that decrypts a password file in memory, greps for the argument to the script and shows the corresponding password, ready to copy/paste isn't that what a password manager is? some do the whole cloud sync of the encrypted vault, but there's also offline"
+    }
+   ]
+  },
+  "driverdan/tacn-scanner": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "driverdan",
+     "url": "https://news.ycombinator.com/item?id=50810019",
+     "date": "2026-12-08T15:58:54Z",
+     "snippet": "I recommend setting up your own scanner, it's not hard or expensive. I'm using a Pi 4B + SDRPlay RSP1B SDR. If you only want to record a few channels a cheaper SDR (eg RTL-SDR) works fine. I require more bandwidth than a single RTL can supply. There are multiple open source proje"
+    }
+   ]
+  },
+  "adafruit/adafruit_floppy": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "djmips",
+     "url": "https://news.ycombinator.com/item?id=50809173",
+     "date": "2026-12-08T14:57:45Z",
+     "snippet": "To DIY you could try https://github.com/adafruit/Adafruit_Floppy It documents connecting a Disk II mechanism using a raspberry Pi PICO (cheap). Then you could roll your own recovery software - I mean OP just used AI..."
+    }
+   ]
+  },
+  "friimantech/prompt-to-vr": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Friiman_Tech",
+     "url": "https://news.ycombinator.com/item?id=50808151",
+     "date": "2026-12-08T13:42:25Z",
+     "snippet": "Hey everyone, I built something called a Prompt to VR Engine that takes a text prompt and turns it into a VR game. I want to be clear, though, that this is not like the other Prompt to VR claims you will find out there. Almost every Prompt to VR system I've seen just has AI write"
+    }
+   ]
+  },
+  "caesarnine/wisp": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "binalpatel",
+     "url": "https://news.ycombinator.com/item?id=50808023",
+     "date": "2026-12-08T13:32:00Z",
+     "snippet": "Source here: https://github.com/caesarnine/wisp Came across Iroh recently and fell in love, tried to solve a problem I had (letting agents between different harnesses and servers communicate and work together) and I’m really liking it so far."
+    }
+   ]
+  },
+  "shayanabbas1/dbdelve": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "blactuary",
+     "url": "https://news.ycombinator.com/item?id=50807293",
+     "date": "2026-12-08T12:22:35Z",
+     "snippet": "I've been using this for a few weeks, it's new and in ongoing development, but pretty full-featured. Very lightweight and fast, uses Rust GPUI https://github.com/ShayanAbbas1/dbdelve"
+    }
+   ]
+  },
+  "jakeatx/llamampere": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "nulld3v",
+     "url": "https://news.ycombinator.com/item?id=50806319",
+     "date": "2026-12-08T10:06:00Z",
+     "snippet": "For your hardware, https://github.com/JakeATX/llamAmpere runs well and the README has a nice table of what performance you can expect out of different models on different hardware. Unfortunately, the table has not been updated with Qwen4 numbers yet. I have since switched to http"
+    }
+   ]
+  },
+  "bpx03/qengine": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "nulld3v",
+     "url": "https://news.ycombinator.com/item?id=50806319",
+     "date": "2026-12-08T10:06:00Z",
+     "snippet": "For your hardware, https://github.com/JakeATX/llamAmpere runs well and the README has a nice table of what performance you can expect out of different models on different hardware. Unfortunately, the table has not been updated with Qwen4 numbers yet. I have since switched to http"
+    }
+   ]
+  },
+  "joy9001/arno": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "joym01",
+     "url": "https://news.ycombinator.com/item?id=50803024",
+     "date": "2026-12-08T01:12:00.000Z",
+     "snippet": "Location: Kolkata, India (IST, UTC+5:30) Remote: Yes (open to EU/CET and US overlap) Willing to relocate: Bengaluru, India (immediate) Technologies: Go, Python (FastAPI, Pydantic AI, LangGraph), PostgreSQL, Redis, C#/.NET, TypeScript (Next.js, React), Docker Résumé/CV: Available "
+    }
+   ]
+  },
+  "starship/starship": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "itzArka1407",
+     "url": "https://news.ycombinator.com/item?id=50808321",
+     "date": "2026-12-08T13:56:19.000Z",
+     "snippet": "Location: Kolkata, India Remote: Yes (remote only) Willing to relocate: No Technologies: Rust (Tokio, Axum, atomics/lock-free), C++, Python, Typescript, PostgreSQL, ScyllaDB, ffmpeg, WebRTC, WASM Email: arkaprovodas2004.pkt+hn@gmail.com GitHub: github.com/itzArka1407 Final-year B"
+    }
+   ]
+  },
+  "jeanhuguesderaigniac/red-delicious": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "jhderaigniac",
+     "url": "https://news.ycombinator.com/item?id=50810108",
+     "date": "2026-12-08T16:04:55.000Z",
+     "snippet": "Location: France Remote: Yes Willing to relocate: No Technologies: Go, Java, Haskell, Python, Flutter/Dart, PostgreSQL, SQLite, Docker, Kubernetes, GCP, macOS/AppKit, compilers Résumé/CV: https://www.linkedin.com/in/jean-hugues-de-raigniac/?locale=... Email: reddelicious.reliably"
+    }
+   ]
+  },
+  "samueleaton/33a849f4b5d21f2eddf8d85652dbf07e": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "devmunchies",
+     "url": "https://news.ycombinator.com/item?id=50805366",
+     "date": "2026-12-08T07:40:21.000Z",
+     "snippet": "Here you go: https://gist.github.com/samueleaton/33a849f4b5d21f2eddf8d856... Some excerpts of conductor below. the complexity-police can be extreme in cuts so it is important for the conductor to know to not take it as law. It will usually agree with a lot of it in a tie-breaker "
+    }
+   ]
+  },
+  "samueleaton/33a849f4b5d21f2eddf8d856": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "devmunchies",
+     "url": "https://news.ycombinator.com/item?id=50805366",
+     "date": "2026-12-08T07:40:21.000Z",
+     "snippet": "Here you go: https://gist.github.com/samueleaton/33a849f4b5d21f2eddf8d856... Some excerpts of conductor below. the complexity-police can be extreme in cuts so it is important for the conductor to know to not take it as law. It will usually agree with a lot of it in a tie-breaker "
+    }
+   ]
+  },
+  "blocher/dailyoffice2019": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "yuck39",
+     "url": "https://news.ycombinator.com/item?id=50810378",
+     "date": "2026-12-08T16:22:55.000Z",
+     "snippet": "Curious was this inspired at all by the dailyoffice2019 [1] project? It is an excellent open source project (seemingly vibecoded) that has greatly reduced the friction with interacting with the book of common prayer for many at our parish. I understand that the Missal is very dif"
+    }
+   ]
+  },
+  "nathanford/type.js": {
+   "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:vvh",
+     "url": "https://lobste.rs/s/ebz8at",
+     "date": "2015-03-18T14:52:51.000-05:00",
+     "snippet": "Type.js – remedying CSS’s typographic oversights"
+    }
+   ]
+  },
+  "mashape/httpsnippet": {
+   "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:anonfunction",
+     "url": "https://lobste.rs/s/icjgvm",
+     "date": "2015-03-18T16:44:41.000-05:00",
+     "snippet": "HTTP request snippet generator for many languages."
+    }
+   ]
+  },
+  "osogdata/theta": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:Gina",
+     "url": "https://fosstodon.org/@Gina/117751606924460846",
+     "date": "2026-12-08T16:22:11.832Z",
+     "snippet": "Yesterday Denmark launched Theta, an alternative to Facebook. 🇩🇰 I&#39;m all for open alternatives, but for 3.3 million euro, couldn&#39;t they have used and improved a federated platform like # Friendica ? https:// om.theta.dk/en/ https:// github.com/osogdata/theta # denmark #"
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -173464,22 +173680,25 @@
   "50600771": 1796588830915,
   "50622809": 1796694966561,
   "50630809": 1796694967928,
-  "50633601": 1796694967258,
+  "50633601": 1796753734144,
   "50643310": 1796694966600,
-  "50643767": 1796694967477,
+  "50643767": 1796753732726,
   "50649864": 1796694966979,
   "50655664": 1796694966435,
   "50656763": 1796694966474,
-  "50657957": 1796694967206,
-  "50685061": 1796694966553,
-  "50697631": 1796694967526,
-  "50716605": 1796694966733,
-  "50716606": 1796694966550,
-  "50734479": 1796694966694,
-  "50750281": 1796694967417,
-  "50773852": 1796694967039,
-  "50796504": 1796694967557,
-  "50797973": 1796694966917,
-  "50798828": 1796694967328
+  "50657957": 1796753732188,
+  "50685061": 1796753731293,
+  "50697631": 1796753732268,
+  "50716605": 1796753731394,
+  "50716606": 1796753731134,
+  "50734479": 1796753731182,
+  "50750281": 1796753732504,
+  "50773852": 1796753731676,
+  "50796504": 1796753732286,
+  "50797973": 1796753731502,
+  "50798828": 1796753731400,
+  "50805617": 1796753732007,
+  "50808369": 1796753731023,
+  "50808749": 1796753731506
  }
 }
