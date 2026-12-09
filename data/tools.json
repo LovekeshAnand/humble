@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T03:49:30.641Z",
+ "updatedAt": "2026-12-09T20:50:08.541Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -14116,6 +14116,13 @@
   "rust-lang/rust": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "yencabulator",
+     "url": "https://news.ycombinator.com/item?id=50826212",
+     "date": "2026-12-09T18:10:21Z",
+     "snippet": "> being able to write your specifications in_your_code is a better way of expressing intent and empowering the developer. > Especially if the specs are as easy to read as they are in [...] As a complete outsider, I've been looking at formal methods from the viewpoint of a pragmat"
+    },
+    {
      "source": "HN front page",
      "author": "thesuperbigfrog",
      "url": "https://news.ycombinator.com/item?id=50471793",
@@ -20784,6 +20791,13 @@
   "ggml-org/llama.cpp": {
    "mentions": [
     {
+     "source": "Stack Exchange",
+     "author": "se:Geremia",
+     "url": "https://softwarerecs.stackexchange.com/a/95863",
+     "date": "2026-11-29T21:34:42.000Z",
+     "snippet": "Run llama.cpp to serve a model you can run locally, like a 4-bit quantized coder such as qwen2.5-coder-7b-q4_k_m.gguf : llama-server -m qwen2.5-coder-7b-q4_k_m.gguf --port 8012 -ngl 99 -c 4096 Check which model can fit on your GPU with the GPU VRAM Calculator . in conjunction wit"
+    },
+    {
      "source": "HN comment",
      "author": "petu",
      "url": "https://news.ycombinator.com/item?id=50375517",
@@ -22471,6 +22485,13 @@
   },
   "openai/codex": {
    "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:eeue56",
+     "url": "https://lobste.rs/c/53dpag",
+     "date": "2026-12-09T12:31:28.994-06:00",
+     "snippet": "Love this post, thank you Evan for putting into words something I've been thinking about a lot lately. \r\n\r\nI'd go even further: if we're going to be using non-deterministic ways to generate code, why do we generate code in unsafe languages? Why don't we move to generating ASTs, v"
+    },
     {
      "source": "HN comment",
      "author": "justauserid",
@@ -26901,6 +26922,13 @@
      "url": "https://news.ycombinator.com/item?id=41243147",
      "date": "2024-08-14T06:21:26Z",
      "snippet": "Vaultwarden: Unofficial Bitwarden compatible server written in Rust (153 points)"
+    },
+    {
+     "source": "Ask HN",
+     "author": "Kikawala",
+     "url": "https://news.ycombinator.com/item?id=40850358",
+     "date": "2024-07-01T20:35:49.000Z",
+     "snippet": "Vaultwarden [0]. Bitwarden compatible server written in Rust [0] https://github.com/dani-garcia/vaultwarden"
     },
     {
      "source": "HN front page",
@@ -34207,6 +34235,13 @@
   },
   "netbirdio/netbird": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "verobytes",
+     "url": "https://news.ycombinator.com/item?id=50827860",
+     "date": "2026-12-09T19:53:38Z",
+     "snippet": "NetBird | Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Technical Product Owner | Berlin, Germany | HYBRID or REMOTE (Europe) | Full-time | https://netbird.io/careers NetBird replaces old VPNS: devices find each "
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=46524755",
@@ -42682,8 +42717,34 @@
      "url": "https://news.ycombinator.com/item?id=48063646",
      "date": "2026-05-08T14:20:21Z",
      "snippet": "The alternative could be to self host. https://github.com/instructure/canvas-lms/wiki/Production-St... Or maybe consider not following the herd, and use a much simpler but sufficient system that can be self hosted, if available."
+    },
+    {
+     "source": "Ask HN",
+     "author": "anjiro",
+     "url": "https://news.ycombinator.com/item?id=40849990",
+     "date": "2024-07-01T20:00:27.000Z",
+     "snippet": "Canvas is an open-source learning management system used at universities: https://github.com/instructure/canvas-lms"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:03.347Z",
+   "meta": {
+    "name": "canvas-lms",
+    "fullName": "instructure/canvas-lms",
+    "description": "The open LMS by Instructure, Inc.",
+    "homepage": "https://github.com/instructure/canvas-lms/wiki",
+    "stars": 6945,
+    "language": "Ruby",
+    "topics": [
+     "canvas-lms",
+     "gerrit-mirror",
+     "instructure"
+    ],
+    "license": "AGPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-10T13:44:26Z"
+   },
+   "listedAt": "2026-12-09T20:50:08.538Z"
   },
   "deepnote/deepnote": {
    "mentions": [
@@ -42884,7 +42945,8 @@
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=47747939",
      "date": "2026-04-13T05:25:58Z",
-     "snippet": "I'm building Tela ( https://github.com/paulmooreparks/tela ), a self-hosted relay that tunnels TCP services through encrypted WireGuard connections. The key difference from Tailscale and similar tools is that it requires no TUN adapter, no root access, and no admin privileges on "
+     "snippet": "I'm building Tela ( https://github.com/paulmooreparks/tela ), a self-hosted relay that tunnels TCP services through encrypted WireGuard connections. The key difference from Tailscale and similar tools is that it requires no TUN adapter, no root access, and no admin privileges on ",
+     "author": "paulmooreparks"
     },
     {
      "source": "Ask HN",
@@ -55912,6 +55974,13 @@
   "stevenblack/hosts": {
    "mentions": [
     {
+     "source": "Lobsters",
+     "author": "lobsters:bediger4000",
+     "url": "https://lobste.rs/c/tdyrlg",
+     "date": "2026-12-09T12:49:12.444-06:00",
+     "snippet": "I don't see a lot of browser personal infosec. Here's what I do, not a recommendation but a bogie.\r\n\r\n1. Run Firefox on Linux\r\n2. Add Port Authority, uBlock Origin, and NoScript extensions. I will grant that NoScript is a big dang hassle. I'm always temporarily allowing some cred"
+    },
+    {
      "source": "HN front page",
      "author": "feross",
      "url": "https://news.ycombinator.com/item?id=36293026",
@@ -66954,12 +67023,45 @@
    "mentions": [
     {
      "source": "Ask HN",
+     "author": "codegeek",
+     "url": "https://news.ycombinator.com/item?id=40849756",
+     "date": "2024-07-01T19:41:19.000Z",
+     "snippet": "I like Bitwarden [0]. Backend in .NET. [0] https://github.com/bitwarden/server"
+    },
+    {
+     "source": "Ask HN",
      "author": "neonsunset",
      "url": "https://news.ycombinator.com/item?id=36375373",
      "date": "2023-06-17T22:32:57.000Z",
      "snippet": "[C#] Bitwarden server repository is probably one of the cleanest (non-novel) solution architectures I have seen so far. I always point people to it as learning material for structuring the code. It is not the most minimalistic but I feel like it strikes very good balance and does"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:03.722Z",
+   "meta": {
+    "name": "server",
+    "fullName": "bitwarden/server",
+    "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
+    "homepage": "https://bitwarden.com",
+    "stars": 20815,
+    "language": "C#",
+    "topics": [
+     "api",
+     "aspnet",
+     "aspnetcore",
+     "bitwarden",
+     "csharp",
+     "docker",
+     "dotnet",
+     "dotnet-core",
+     "signalr",
+     "sql",
+     "sql-server"
+    ],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-09T20:17:11Z"
+   }
   },
   "ctlee/stellar": {
    "mentions": [
@@ -81840,13 +81942,13 @@
      "snippet": "1. Mostly self-promotional articles to lead towards my ebooks. But I'm proud of my 'customizing pandoc' and 'what next in Python' posts. 2. I am averaging about 1 post per 2 months :( 3. GitHub, because it is free and I can use markdown. Currently using a jekyll theme, but I'm pl"
     }
    ],
-   "checkedAt": "2026-12-02T02:19:36.292Z",
+   "checkedAt": "2026-12-09T20:50:04.086Z",
    "meta": {
     "name": "zola",
     "fullName": "getzola/zola",
     "description": "A fast static site generator in a single binary with everything built-in. https://www.getzola.org",
     "homepage": "https://www.getzola.org",
-    "stars": 17631,
+    "stars": 17658,
     "language": "Rust",
     "topics": [
      "blog-engine",
@@ -81864,7 +81966,7 @@
     "license": "EUPL-1.2",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-01T08:39:32Z"
+    "pushedAt": "2026-12-07T21:16:23Z"
    },
    "listedAt": "2026-11-02T12:43:52.631Z"
   },
@@ -83738,7 +83840,7 @@
      "snippet": "Wearable computer (on-body Linux) with audial calendar reminders and \"normal\" hand-strapped \"desktop\" https://github.com/andrey-utkin/wearable-computer/wiki TODO list and personal project tracker - like TaskWarrior but SQL-accessible https://github.com/andrey-utkin/taskdb/wiki sq"
     }
    ],
-   "checkedAt": "2026-12-02T02:19:36.536Z",
+   "checkedAt": "2026-12-09T20:50:04.455Z",
    "meta": {
     "name": "taskdb",
     "fullName": "andrey-utkin/taskdb",
@@ -124619,17 +124721,6 @@
     }
    ]
   },
-  "gauge-sh/tach": {
-   "mentions": [
-    {
-     "source": "HN front page",
-     "author": "the1024",
-     "url": "https://news.ycombinator.com/item?id=43174041",
-     "date": "2025-02-25T16:34:07Z",
-     "snippet": "Show HN: Tach – Visualize and untangle your Python codebase (263 points)"
-    }
-   ]
-  },
   "browser-use/browser-use": {
    "mentions": [
     {
@@ -125811,13 +125902,42 @@
   "ggml-org/llama.vim": {
    "mentions": [
     {
+     "source": "Stack Exchange",
+     "author": "se:Geremia",
+     "url": "https://softwarerecs.stackexchange.com/a/95863",
+     "date": "2026-11-29T21:34:42.000Z",
+     "snippet": "Run llama.cpp to serve a model you can run locally, like a 4-bit quantized coder such as qwen2.5-coder-7b-q4_k_m.gguf : llama-server -m qwen2.5-coder-7b-q4_k_m.gguf --port 8012 -ngl 99 -c 4096 Check which model can fit on your GPU with the GPU VRAM Calculator . in conjunction wit"
+    },
+    {
      "source": "HN front page",
      "author": "kgwgk",
      "url": "https://news.ycombinator.com/item?id=42806328",
      "date": "2025-01-23T18:06:42Z",
      "snippet": "Llama.vim – Local LLM-assisted text completion (530 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:05.417Z",
+   "meta": {
+    "name": "llama.vim",
+    "fullName": "ggml-org/llama.vim",
+    "description": "Vim plugin for LLM-assisted code/text completion",
+    "homepage": null,
+    "stars": 2212,
+    "language": "Vim Script",
+    "topics": [
+     "copilot",
+     "developer-tool",
+     "llama",
+     "llm",
+     "vim",
+     "vim-plugin"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-08T14:56:04Z"
+   },
+   "listedAt": "2026-12-09T20:50:08.540Z"
   },
   "yassinebenaid/bunster": {
    "mentions": [
@@ -132655,6 +132775,13 @@
   "typst/typst": {
    "mentions": [
     {
+     "source": "Lobsters",
+     "author": "lobsters:pekkavaa",
+     "url": "https://lobste.rs/c/tfehha",
+     "date": "2026-12-09T06:05:44.129-06:00",
+     "snippet": "I've been playing with Typst's HTML export. In general, it does work and I enjoy it. Some issues I've faced so far:\r\n- MathML formulas don't support all features. For example [underlining & overlining](https://github.com/typst/typst/issues/8509) and crossing over a term to \"cance"
+    },
+    {
      "source": "HN front page",
      "author": "vogu66",
      "url": "https://news.ycombinator.com/item?id=41014941",
@@ -135512,6 +135639,13 @@
   "verus-lang/verus": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "yencabulator",
+     "url": "https://news.ycombinator.com/item?id=50826212",
+     "date": "2026-12-09T18:10:21Z",
+     "snippet": "> being able to write your specifications in_your_code is a better way of expressing intent and empowering the developer. > Especially if the specs are as easy to read as they are in [...] As a complete outsider, I've been looking at formal methods from the viewpoint of a pragmat"
+    },
+    {
      "source": "Lobsters",
      "author": "lobsters:jtm",
      "url": "https://lobste.rs/c/kdhmvd",
@@ -135525,7 +135659,22 @@
      "date": "2024-05-04T17:50:53Z",
      "snippet": "Verified Rust for low-level systems code (284 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:03.037Z",
+   "meta": {
+    "name": "verus",
+    "fullName": "verus-lang/verus",
+    "description": "Verified Rust for low-level systems code",
+    "homepage": null,
+    "stars": 4081,
+    "language": "Rust",
+    "topics": [],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-09T20:48:52Z"
+   },
+   "listedAt": "2026-12-09T20:50:08.540Z"
   },
   "abi/secret-llama": {
    "mentions": [
@@ -141772,13 +141921,39 @@
   "acly/krita-ai-diffusion": {
    "mentions": [
     {
+     "source": "Ask HN",
+     "author": "dole",
+     "url": "https://news.ycombinator.com/item?id=40672454",
+     "date": "2024-06-13T17:43:26.000Z",
+     "snippet": "I drag around a 60MB portable version of CS3 that does 99% of anything I'd need to do. I've found myself missing out on the generative AI fill train but recently discovered Krita AI diffusion, not too difficult to set up and use from a PS diehard, and pretty magical. https://gith"
+    },
+    {
      "source": "HN front page",
      "author": "unstuck3958",
      "url": "https://news.ycombinator.com/item?id=38342670",
      "date": "2023-11-20T05:22:12Z",
      "snippet": "Krita AI Diffusion (574 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:05.657Z",
+   "meta": {
+    "name": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "description": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
+    "homepage": "https://www.interstice.cloud",
+    "stars": 11007,
+    "language": "Python",
+    "topics": [
+     "generative-ai",
+     "krita-plugin",
+     "stable-diffusion"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-08T08:31:48Z"
+   },
+   "listedAt": "2026-12-09T20:50:08.541Z"
   },
   "bitswired/rustgpt": {
    "mentions": [
@@ -147076,13 +147251,40 @@
   "jellyfin/jellyfin": {
    "mentions": [
     {
+     "source": "Ask HN",
+     "author": "mrcsharp",
+     "url": "https://news.ycombinator.com/item?id=40852922",
+     "date": "2024-07-02T02:10:16.000Z",
+     "snippet": "With how anti-consumer the recent Plex moves have been, Jellyfin [1] has gotten really popular among self-hosting community. It is arguably the best alternative to Plex in terms of features and the amount of freedom given to the user. [1] https://github.com/jellyfin/jellyfin"
+    },
+    {
      "source": "HN front page",
      "author": "majkinetor",
      "url": "https://news.ycombinator.com/item?id=36378689",
      "date": "2023-06-18T09:43:24Z",
      "snippet": "Jellyfin: Free software media system (592 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:06.010Z",
+   "meta": {
+    "name": "jellyfin",
+    "fullName": "jellyfin/jellyfin",
+    "description": "The Free Software Media System - Server Backend & API",
+    "homepage": "https://jellyfin.org",
+    "stars": 60333,
+    "language": "C#",
+    "topics": [
+     "csharp",
+     "dotnet",
+     "hacktoberfest",
+     "jellyfin"
+    ],
+    "license": "GPL-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-09T16:45:06Z"
+   },
+   "listedAt": "2026-12-09T20:50:08.541Z"
   },
   "diasurgical/devilutionx": {
    "mentions": [
@@ -156173,13 +156375,44 @@
   "accrescent/accrescent": {
    "mentions": [
     {
+     "source": "Fosstodon",
+     "author": "mastodon:lacze@infosec.exchange",
+     "url": "https://infosec.exchange/@lacze/117757646392967342",
+     "date": "2026-12-09T17:58:06.000Z",
+     "snippet": "The new Accrescent release enables hybrid post-quantum TLS key exchange by default to protect against \"store now, decrypt later\" attacks... Great to see Accrescent planning to open for more applications in early 2027! It’s awesome to see the progress being made—every donation rea"
+    },
+    {
      "source": "Lemmy",
      "author": "lemmy:https://sh.itjust.works/u/ModerateImprovement",
      "url": "https://sh.itjust.works/post/23834340",
      "date": "2024-08-17T17:29:37.325409Z",
      "snippet": "Organic Maps got removed from Google Play Store.: [Mastodon Post.](https://fosstodon.org/@organicmaps/112976308191001762) Apk Link: https://cdn.organicmaps.app/apk/OrganicMaps-24081605-GooglePlay.apk **Note:** If you don't want to deal with stuff like this, I recommend you downlo"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:06.344Z",
+   "meta": {
+    "name": "accrescent",
+    "fullName": "accrescent/accrescent",
+    "description": "A novel Android app store focused on security, privacy, and usability",
+    "homepage": "https://accrescent.app",
+    "stars": 2364,
+    "language": "Kotlin",
+    "topics": [
+     "android",
+     "appstore",
+     "jetpack-compose",
+     "kotlin",
+     "material-design",
+     "material3",
+     "privacy",
+     "security"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-08T03:28:29Z"
+   },
+   "listedAt": "2026-12-09T20:50:08.541Z"
   },
   "coredevices/mobileapp": {
    "mentions": [
@@ -156843,13 +157076,34 @@
   "qaisermehdi3-coder/qvunex": {
    "mentions": [
     {
+     "source": "Ask HN",
+     "author": "qaisermehdi",
+     "url": "https://news.ycombinator.com/item?id=50818753",
+     "date": "2026-12-09T05:22:20.000Z",
+     "snippet": "Location: India Remote: Yes (worldwide, any timezone) Willing to relocate: No Technologies: vLLM, LLM inference benchmarking, GPU cost per token (RTX 3090/4090/5090, L40S, A100, H100 PCIe/SXM), Prometheus /metrics, Python, bash, vast.ai Résumé/CV: https://github.com/qaisermehdi3-"
+    },
+    {
      "source": "HN comment",
      "author": "qaisermehdi",
      "url": "https://news.ycombinator.com/item?id=50339429",
      "date": "2026-11-02T16:36:21Z",
      "snippet": "Location: India Remote: Yes Willing to relocate: No Technologies: vLLM, SGLang, Prometheus /metrics, Python, GPU benchmarking (T4, L4, L40S, RTX 3090, A100) Résumé/CV: https://github.com/qaisermehdi3-coder Email: qvunexaudit@gmail.com Looking for fixed-price contract work: I meas"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:06.674Z",
+   "meta": {
+    "name": "qvunex",
+    "fullName": "qaisermehdi3-coder/qvunex",
+    "description": "Measure what your AI inference actually costs. Local only, no dependencies.",
+    "homepage": null,
+    "stars": 1,
+    "language": "Python",
+    "topics": [],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-09T14:08:14Z"
+   }
   },
   "kwm3354/spider-solitaire-rl": {
    "mentions": [
@@ -171696,11 +171950,49 @@
     {
      "source": "HN comment",
      "author": "vedantshah2001",
+     "url": "https://news.ycombinator.com/item?id=50823497",
+     "date": "2026-12-09T15:09:06Z",
+     "snippet": "Hey so i built a mod myself to added some of the main issues i had with claude code. I noticed that when claude goes into a long chat, its main chat is often blocked- i cant do other tasks or change current instructions without stopping it and asking it to. So i built clawd - chi"
+    },
+    {
+     "source": "HN comment",
+     "author": "vedantshah2001",
      "url": "https://news.ycombinator.com/item?id=50758033",
      "date": "2026-12-04T08:30:26Z",
      "snippet": "so i’ve been building something for this over the last few days. What i noticed is that claude code’s main chat interface starts doing slightly longer tasks, it’s blocked , if i need to change something, i need to stop the thread and give it the changes. I can’t ask it to do thin"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:06.964Z",
+   "meta": {
+    "name": "clawd-hq",
+    "fullName": "vedant-shah/clawd-hq",
+    "description": "A chief of staff for Claude Code, with a live pixel-art office. You talk to Clawd; he hires specialists from your installed helpers and runs them in the background",
+    "homepage": null,
+    "stars": 15,
+    "language": "TypeScript",
+    "topics": [
+     "chief-of-staff",
+     "claude",
+     "claude-ai",
+     "claude-code",
+     "claude-code-mod",
+     "claude-code-plugin",
+     "claude-code-plugins",
+     "claude-plugin",
+     "orchestration",
+     "orchestrator",
+     "pixel-art",
+     "productivity",
+     "subagent-driven-development",
+     "subagent-orchestration",
+     "subagents",
+     "subagents-parallelization"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-23T16:34:18Z"
+   }
   },
   "ashvolt/agents": {
    "mentions": [
@@ -172629,7 +172921,9 @@
      "date": "2026-12-08T17:19:35Z",
      "snippet": "I asked it to generate a diagram of cars doing a zipper merge (on gemini.google.com, using Hydrogen, and as I clicked through something about Nano Banana 3, I assume it handed off the image generation to the new model). The diagram actually made sense! Previous models produced sc"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:07.159Z",
+   "meta": null
   },
   "scottlamb/69c5b19562966f28f980cb8b41": {
    "mentions": [
@@ -172647,7 +172941,9 @@
      "date": "2026-12-08T17:19:35Z",
      "snippet": "I asked it to generate a diagram of cars doing a zipper merge (on gemini.google.com, using Hydrogen, and as I clicked through something about Nano Banana 3, I assume it handed off the image generation to the new model). The diagram actually made sense! Previous models produced sc"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:07.344Z",
+   "meta": null
   },
   "filosottile/passage": {
    "mentions": [
@@ -173037,16 +173333,32 @@
   "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
    "mentions": [
     {
+     "source": "Ask HN",
+     "author": "mobiuscog",
+     "url": "https://news.ycombinator.com/item?id=50824781",
+     "date": "2026-12-09T16:33:32.000Z",
+     "snippet": "It's not that. It's the idioms that are used throughout the text. Not just Claude of course, but it's one of the worst offenders. This blog post, for example, makes sense, but doesn't read as if a human wrote it - it 'feels' very machine-written (or edited): https://blog.github.c"
+    },
+    {
      "source": "HN front page",
      "author": "gmays",
      "url": "https://news.ycombinator.com/item?id=50811663",
      "date": "2026-12-08T17:50:55Z",
      "snippet": "Copilot Fusion (169 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:07.522Z",
+   "meta": null
   },
   "google/anneal": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "droidjj",
+     "url": "https://news.ycombinator.com/item?id=50818064",
+     "date": "2026-12-09T03:30:24Z",
+     "snippet": "Anneal – Formal verification for Rust programs in Lean 4 (713 points)"
+    },
     {
      "source": "Lobsters",
      "author": "lobsters:jtm",
@@ -173054,7 +173366,27 @@
      "date": "2026-12-08T10:56:32.334-06:00",
      "snippet": "After reading the first paragraph, I’m  immediately skeptical:\r\n\r\n> Formal methods have long been relegated to resolving hypotheticals like the Riemann Hypothesis. Anneal reconstitutes the tools of formal methods […] to solve the thorny problems of software optimization and verif"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-09T20:50:07.851Z",
+   "meta": {
+    "name": "anneal",
+    "fullName": "google/anneal",
+    "description": "Formal verification for Rust programs in Lean 4",
+    "homepage": "https://anneal.rs",
+    "stars": 2562,
+    "language": "Lean",
+    "topics": [
+     "formal-verification",
+     "lean4",
+     "rust",
+     "verification"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-09T20:29:53Z"
+   },
+   "listedAt": "2026-12-09T20:50:08.541Z"
   },
   "tanin47/programmable-tooltip": {
    "mentions": [
@@ -173100,6 +173432,469 @@
    },
    "checkedAt": "2026-12-09T03:49:14.504Z",
    "listedAt": "2026-12-09T03:49:30.641Z"
+  },
+  "scynthiadunlop/writingfordevelopersbook": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "cyndunlop",
+     "url": "https://news.ycombinator.com/item?id=50828023",
+     "date": "2026-12-09T20:03:18Z",
+     "snippet": "Specifically for developers: Docs for Developers https://docsfordevelopers.com/ Writing for Developers https://github.com/scynthiadunlop/WritingForDevelopersBook Those are both books, widely available via public libraries Articles: Becoming a Better Writer as a Software Engineer "
+    }
+   ]
+  },
+  "hashicorp-forge/nomad-nodesim": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "schmichael",
+     "url": "https://news.ycombinator.com/item?id=50827100",
+     "date": "2026-12-09T19:02:43Z",
+     "snippet": "(Disclaimer: I worked on HashiCorp Nomad for nearly a decade, lead for over half that) I love this post and can't help but see some interesting parallels with Nomad here: > In Karavel, because the pod is a first-class object Nomad is effectively if etcd had 3 object types: nodes,"
+    }
+   ]
+  },
+  "benwheatley/baize": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ben_w",
+     "url": "https://news.ycombinator.com/item?id=50826876",
+     "date": "2026-12-09T18:49:40Z",
+     "snippet": "Twenty? A year? Bah. Even when I sold shareware for that, it was to buy forever. If anyone wants a vibe-coded (tested, but vibe coded) solitaire alternative with no ads, no tracking, here's mine: https://github.com/BenWheatley/Baize for the repo, https://benwheatley.github.io/Bai"
+    }
+   ]
+  },
+  "joker-vd/klondike": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Joker_vD",
+     "url": "https://news.ycombinator.com/item?id=50826546",
+     "date": "2026-12-09T18:30:40Z",
+     "snippet": "Considering that Klondike is not that a difficult game to make, it's astounding that they even try to charge for it. There must be thousands of freeware clones out there! Hell, even I've done a TUI version in C [0] a couple of months ago, and the game logic itself is almost trivi"
+    }
+   ]
+  },
+  "model-checking/kani": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "yencabulator",
+     "url": "https://news.ycombinator.com/item?id=50826212",
+     "date": "2026-12-09T18:10:21Z",
+     "snippet": "> being able to write your specifications in_your_code is a better way of expressing intent and empowering the developer. > Especially if the specs are as easy to read as they are in [...] As a complete outsider, I've been looking at formal methods from the viewpoint of a pragmat"
+    }
+   ]
+  },
+  "flux-rs/flux": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "yencabulator",
+     "url": "https://news.ycombinator.com/item?id=50826212",
+     "date": "2026-12-09T18:10:21Z",
+     "snippet": "> being able to write your specifications in_your_code is a better way of expressing intent and empowering the developer. > Especially if the specs are as easy to read as they are in [...] As a complete outsider, I've been looking at formal methods from the viewpoint of a pragmat"
+    }
+   ]
+  },
+  "aeneasverif/aeneas": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "yencabulator",
+     "url": "https://news.ycombinator.com/item?id=50826212",
+     "date": "2026-12-09T18:10:21Z",
+     "snippet": "> being able to write your specifications in_your_code is a better way of expressing intent and empowering the developer. > Especially if the specs are as easy to read as they are in [...] As a complete outsider, I've been looking at formal methods from the viewpoint of a pragmat"
+    }
+   ]
+  },
+  "anodized-rs/anodized": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "yencabulator",
+     "url": "https://news.ycombinator.com/item?id=50826212",
+     "date": "2026-12-09T18:10:21Z",
+     "snippet": "> being able to write your specifications in_your_code is a better way of expressing intent and empowering the developer. > Especially if the specs are as easy to read as they are in [...] As a complete outsider, I've been looking at formal methods from the viewpoint of a pragmat"
+    }
+   ]
+  },
+  "mrsachindixit/thryd": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "tbaadm",
+     "url": "https://news.ycombinator.com/item?id=50825712",
+     "date": "2026-12-09T17:35:43Z",
+     "snippet": "Hi Sharing with you all Thryd .It is a local front-end wrapper for already-installed coding CLIs [Claude Code, OpenCode, Pi, and Antigravity ]. The core idea being : humans think in steps and stages, but our current interaction with coding CLIs is one long flat serial stream of t"
+    }
+   ]
+  },
+  "afreidah/s3-orchestrator": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "munch-o-man",
+     "url": "https://news.ycombinator.com/item?id=50825126",
+     "date": "2026-12-09T16:54:25Z",
+     "snippet": "a chance to plug https://github.com/afreidah/s3-orchestrator that allows you to configure multiple s3/blob backends to combine behind a single endpoint and put storage_bytes and monthly api/ingress/egress quotas per backend to lock transactions to that backend to avoid spending m"
+    }
+   ]
+  },
+  "afreidah/vagabond": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "munch-o-man",
+     "url": "https://news.ycombinator.com/item?id=50825126",
+     "date": "2026-12-09T16:54:25Z",
+     "snippet": "a chance to plug https://github.com/afreidah/s3-orchestrator that allows you to configure multiple s3/blob backends to combine behind a single endpoint and put storage_bytes and monthly api/ingress/egress quotas per backend to lock transactions to that backend to avoid spending m"
+    }
+   ]
+  },
+  "solarkennedy/karavel": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "mdaniel",
+     "url": "https://news.ycombinator.com/item?id=50824929",
+     "date": "2026-12-09T16:42:34Z",
+     "snippet": "> https://kyle.cascade.family/posts/solving-the-k8s-1m-problem... I bet this forum is great for finding the right person inside GCP that can issue the hypothetical \"UPDATE quota SET ...\" or even start a collaboration with the EKS team since https://github.com/solarkennedy/karavel"
+    }
+   ]
+  },
+  "commonplace-technologies/kernel": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "johnbacus",
+     "url": "https://news.ycombinator.com/item?id=50822623",
+     "date": "2026-12-09T13:56:35Z",
+     "snippet": "Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the browser (or Node). No native code, no wasm. I'm releasing"
+    }
+   ]
+  },
+  "scriptsmith/transcribe": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "scriptsmith",
+     "url": "https://news.ycombinator.com/item?id=50822490",
+     "date": "2026-12-09T13:45:14Z",
+     "snippet": "It's a great open-source model, plus it's small and runs well with WebGPU in the browser. I threw together a quick demo, and it blew me away: https://transcribe.adsm.dev/ https://github.com/ScriptSmith/transcribe"
+    }
+   ]
+  },
+  "nodo-labs-uk/socratui": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "orbis-tertius",
+     "url": "https://news.ycombinator.com/item?id=50822323",
+     "date": "2026-12-09T13:28:40Z",
+     "snippet": "I find LLMs to be incredible for self-driven socratic learning. That, plus automated Anki flashcards creation, made self-learning 10x more fun. Reading textbooks is still the key aspect, but being forced to answer questions about what you learned in a structured and relentless wa"
+    }
+   ]
+  },
+  "domynai/domyn-agents": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "CastFX",
+     "url": "https://news.ycombinator.com/item?id=50822012",
+     "date": "2026-12-09T12:55:54Z",
+     "snippet": "(disclaimer: I worked on this at Domyn, happy to answer any questions!) I just wanted to share our harness that we use internally along with the official release blog post. From our tests this is competitive with other top harnesses when compared with open weight models, while be"
+    }
+   ]
+  },
+  "nasa-sw-vnv/ikos": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Nokinside",
+     "url": "https://news.ycombinator.com/item?id=50821770",
+     "date": "2026-12-09T12:27:25Z",
+     "snippet": "We who write safety critical code have been using formal correctness proofs for a long time. C/C++: Astree (commercial) https://www.absint.com/astree/index.htm , NASA icos (open source) https://github.com/NASA-SW-VnV/ikos Ada: SPARK & GNATProve (deductive formal verification), Po"
+    },
+    {
+     "source": "HN comment",
+     "author": "Nokinside",
+     "url": "https://news.ycombinator.com/item?id=50820642",
+     "date": "2026-12-09T09:58:07Z",
+     "snippet": "FYI: We who write safety critical code have been using formal correctness proofs for a long time. C/C++: Astree (commercial) https://www.absint.com/astree/index.htm , NASA icos (open source) https://github.com/NASA-SW-VnV/ikos Ada: SPARK & GNATProve (deductive formal verification"
+    }
+   ],
+   "checkedAt": "2026-12-09T20:50:08.208Z",
+   "meta": {
+    "name": "ikos",
+    "fullName": "NASA-SW-VnV/ikos",
+    "description": "Static analyzer for C/C++ based on the theory of Abstract Interpretation.",
+    "homepage": null,
+    "stars": 3188,
+    "language": "C++",
+    "topics": [
+     "abstract-interpretation",
+     "program-analysis",
+     "software-verification",
+     "static-analysis"
+    ],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-05-31T18:45:21Z"
+   }
+  },
+  "gterzian/formal-web": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "polyglotfacto",
+     "url": "https://news.ycombinator.com/item?id=50821413",
+     "date": "2026-12-09T11:41:45Z",
+     "snippet": "I'm missing some examples in your repo, what kind of verification of the Rust code are you targeting? is it more function level invariant type of things, or would it also work for system-wide concurrent algorithms (which might even cross process)? I have been using TLA+ paired wi"
+    }
+   ]
+  },
+  "jfhg/c2lean": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "j0h064",
+     "url": "https://news.ycombinator.com/item?id=50819529",
+     "date": "2026-12-09T07:20:31Z",
+     "snippet": "I wrote some tooling to verify BF with Lean - that's pretty straight forward because of the simplicity of BF. Then I switched to C as it's a bit more realistic for the experiment: https://github.com/jfhg/c2lean"
+    }
+   ]
+  },
+  "lazierthanthou/lecture_notes_gr": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "rramadass",
+     "url": "https://news.ycombinator.com/item?id=50818833",
+     "date": "2026-12-09T05:35:10Z",
+     "snippet": "Great! Their website is no longer operative, but i found the following (courtesy Google); 1) The Tutorial PDFs and some missing videos hosted by a kind soul here - https://tales.mbivert.com/on-heraeus-winter-school-tutorials... 2) Notes on the above by Richie Dadhley - https://ri"
+    }
+   ]
+  },
+  "ai-and-ml/copilot-fusion-1-among-cod": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "mobiuscog",
+     "url": "https://news.ycombinator.com/item?id=50824781",
+     "date": "2026-12-09T16:33:32.000Z",
+     "snippet": "It's not that. It's the idioms that are used throughout the text. Not just Claude of course, but it's one of the worst offenders. This blog post, for example, makes sense, but doesn't read as if a human wrote it - it 'feels' very machine-written (or edited): https://blog.github.c"
+    }
+   ]
+  },
+  "oscarjr09/cv": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "OscarJr09",
+     "url": "https://news.ycombinator.com/item?id=50818898",
+     "date": "2026-12-09T05:49:02.000Z",
+     "snippet": "Location: Philippines Remote: Yes (Anywhere in the world, any time zone) Willing to relocate: Yes Technologies: [ Languages: C#, Java, Kotlin, VB.Net, JavaScript, TypeScript Cloud Technology: Amazon Web Services (DynamoDB, Secret Manager, Lambda, EventBridge, S3, CloudWatch, SQS,"
+    }
+   ]
+  },
+  "swamigawai/recon": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "swamigawai",
+     "url": "https://news.ycombinator.com/item?id=50822774",
+     "date": "2026-12-09T14:09:45.000Z",
+     "snippet": "Location: Bengaluru / India (Open to Remote Worldwide or Relocation) Remote: Yes Willing to relocate: Yes Technologies: Python, FastAPI, SQL, LangGraph, RAG, Pydantic, Docker, GitHub Actions, JSON Schema / OpenAPI Résumé/CV: https://ai-portfolio-one-smoky.vercel.app/ GitHub: http"
+    }
+   ]
+  },
+  "raymond-van/animama": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "raymv",
+     "url": "https://news.ycombinator.com/item?id=50828085",
+     "date": "2026-12-09T20:07:11.000Z",
+     "snippet": "Location: Toronto, Canada Remote: Yes. Also open to hybrid or on-site Willing to relocate: Yes. Canadian citizen and TN-eligible, so no H-1B needed Technologies: Python, TypeScript, React, Node.js, Electron, three.js/WebGL, FastAPI, PostgreSQL, Java/Spring, Docker, AWS, Cloudflar"
+    }
+   ]
+  },
+  "bazelbuild/examples": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "lbhdc",
+     "url": "https://news.ycombinator.com/item?id=41120894",
+     "date": "2024-07-31T16:53:23.000Z",
+     "snippet": "I've worked in a few monorepos, and organize my personal projects into a monorepo. The most common tool I have seen to manage them (and what I use for my personal stuff) has been bazel. The first monorepo I worked in was a python/typescript monorepo. It largely grew organically, "
+    }
+   ]
+  },
+  "simplesurance/baur": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "thesardorbek",
+     "url": "https://news.ycombinator.com/item?id=41122601",
+     "date": "2024-07-31T19:31:39.000Z",
+     "snippet": "This one I used a few times, might be useful for your case. https://github.com/simplesurance/baur"
+    }
+   ]
+  },
+  "bhouston/template-typescript-monorepo": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "bhouston",
+     "url": "https://news.ycombinator.com/item?id=41122613",
+     "date": "2024-07-31T19:32:34.000Z",
+     "snippet": "I have this template project for Node.js/NPM monorepostories: https://github.com/bhouston/template-typescript-monorepo"
+    }
+   ]
+  },
+  "korfuri/awesome-monorepo": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "gigatexal",
+     "url": "https://news.ycombinator.com/item?id=41122744",
+     "date": "2024-07-31T19:45:46.000Z",
+     "snippet": "https://github.com/korfuri/awesome-monorepo"
+    }
+   ]
+  },
+  "adobe/react-spectrum": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "cheema33",
+     "url": "https://news.ycombinator.com/item?id=40672416",
+     "date": "2024-06-13T17:40:27.000Z",
+     "snippet": "> they are terrible OS citizens I used to feel this way. And then I discovered their Spectrum design and React libraries. I use them in production. And I am a huge fan. I don't think anything like this exists. Opensource or commercial. Don't get me wrong, there are plenty of UI l"
+    }
+   ]
+  },
+  "jmshrv/finamp": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "mrcsharp",
+     "url": "https://news.ycombinator.com/item?id=40853135",
+     "date": "2024-07-02T02:50:43.000Z",
+     "snippet": "Jellyfin has its own apps plus a few other community-built ones like finamp[1] and findroid[2] which I personally use a lot. I would argue that setting up nginx or other reverse proxy servers is outside the scope of Jellyfin. That is an infrastructure concern that is usually goin"
+    }
+   ]
+  },
+  "jarnedemeulemeester/findroid": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "mrcsharp",
+     "url": "https://news.ycombinator.com/item?id=40853135",
+     "date": "2024-07-02T02:50:43.000Z",
+     "snippet": "Jellyfin has its own apps plus a few other community-built ones like finamp[1] and findroid[2] which I personally use a lot. I would argue that setting up nginx or other reverse proxy servers is outside the scope of Jellyfin. That is an infrastructure concern that is usually goin"
+    }
+   ]
+  },
+  "mxhm11cr/wsm": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "greenchair",
+     "url": "https://news.ycombinator.com/item?id=50778583",
+     "date": "2026-12-05T22:28:39Z",
+     "snippet": "Windows Subsystem for macOS (146 points)"
+    }
+   ]
+  },
+  "biolend83/tubehaus": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:nemo@manganiello.tech",
+     "url": "https://manganiello.tech/@nemo/117758106614857413",
+     "date": "2026-12-09T19:55:09.234Z",
+     "snippet": "Dec. 7, 2026 — TubeHaus offers a private YouTube client: self-host the web version with one Docker Compose, or use its native apps without hosting a server. #Android , #Windows , #macOS , #Linux & #iPhone / #iPad ; no Google account or tracking. Independent, not affiliated with Y"
+    }
+   ]
+  },
+  "buddhi1980/mandelbulber2": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:_timemit_@mastodon.scot",
+     "url": "https://mastodon.scot/@_timemit_/117756416694321476",
+     "date": "2026-12-09T12:45:23.000Z",
+     "snippet": "New Mandelbulber release 2.35 ! whole new UI approach. As always much thanks to a great team . # foss # fractal # mandelbulber2 https:// github.com/buddhi1980/mandelbu lber2/releases/tag/2.35?fbclid=IwY2xjawWF-3lleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR-X7xT"
+    }
+   ]
+  },
+  "buddhi1980/mandelbu": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:_timemit_@mastodon.scot",
+     "url": "https://mastodon.scot/@_timemit_/117756416694321476",
+     "date": "2026-12-09T12:45:23.000Z",
+     "snippet": "New Mandelbulber release 2.35 ! whole new UI approach. As always much thanks to a great team . # foss # fractal # mandelbulber2 https:// github.com/buddhi1980/mandelbu lber2/releases/tag/2.35?fbclid=IwY2xjawWF-3lleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR-X7xT"
+    }
+   ]
+  },
+  "tach-org/tach": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "the1024",
+     "url": "https://news.ycombinator.com/item?id=43174041",
+     "date": "2025-02-25T16:34:07Z",
+     "snippet": "Show HN: Tach – Visualize and untangle your Python codebase (263 points)"
+    },
+    {
+     "source": "Ask HN",
+     "author": "the1024",
+     "url": "https://news.ycombinator.com/item?id=41122533",
+     "date": "2024-07-31T19:26:37.000Z",
+     "snippet": "Bazel (originating from Blaze inside Google) is great but very heavy/takes a lot of work to adopt. It's likely the gold standard if you're working with a large polyglot repo. As a python dev, I've been frustrated with existing solutions, which is why we built Tach to solve some o"
+    }
+   ],
+   "meta": {
+    "name": "tach",
+    "fullName": "tach-org/tach",
+    "description": "A Python tool to visualize + enforce dependencies, using modular architecture 🌎 Open source 🐍 Installable via pip 🔧 Able to be adopted incrementally - ⚡ Implemented with no runtime impact ♾️ Interoperable with your existing systems 🦀 Written in rust",
+    "homepage": "https://docs.gauge.sh/",
+    "stars": 2887,
+    "language": "Rust",
+    "topics": [
+     "ci",
+     "cli",
+     "code-quality",
+     "config",
+     "dependency-management",
+     "developer-tools",
+     "devops",
+     "framework",
+     "library",
+     "monorepo",
+     "open-source",
+     "package",
+     "productivity",
+     "programming",
+     "python",
+     "rust",
+     "static-code-analysis",
+     "terminal"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-10-29T14:09:34Z"
+   },
+   "checkedAt": "2026-12-09T20:50:05.099Z",
+   "listedAt": "2026-12-09T20:50:08.541Z"
   }
  },
  "hnThreads": {
@@ -173601,15 +174396,19 @@
   "40139538": 1793608036933,
   "40181000": 1793635502542,
   "40277933": 1793608037358,
+  "40405037": 1796849356856,
   "40461447": 1793608037344,
   "40482845": 1793608037360,
   "40508417": 1793608037396,
   "40544558": 1793608076867,
   "40581285": 1793608037913,
   "40651585": 1793608037601,
+  "40671842": 1796849357061,
   "40719253": 1793608037735,
   "40726735": 1793608015196,
+  "40793987": 1796849357035,
   "40820316": 1793608037689,
+  "40848998": 1796849357161,
   "40878040": 1793802547883,
   "40878765": 1793608049193,
   "40884750": 1793608038013,
@@ -173619,6 +174418,7 @@
   "40947524": 1793608038085,
   "40948485": 1793608037973,
   "40988637": 1793608078328,
+  "41120662": 1796849356922,
   "41161315": 1793608055601,
   "41184726": 1793608038475,
   "41196237": 1793608038363,
@@ -174009,23 +174809,25 @@
   "50630809": 1796694967928,
   "50633601": 1796787935804,
   "50643310": 1796694966600,
-  "50643767": 1796787936192,
-  "50649864": 1796787935447,
-  "50655664": 1796694966435,
-  "50656763": 1796787935266,
-  "50657957": 1796787936242,
-  "50685061": 1796787935066,
-  "50697631": 1796787935767,
-  "50716605": 1796787934920,
-  "50716606": 1796787934473,
-  "50734479": 1796787934851,
-  "50750281": 1796787935981,
-  "50773852": 1796787935739,
-  "50796504": 1796787936254,
-  "50797973": 1796787935825,
-  "50798828": 1796787935721,
-  "50805617": 1796787936253,
-  "50808369": 1796787935400,
-  "50808749": 1796787936071
+  "50643767": 1796849357358,
+  "50649864": 1796849356580,
+  "50655664": 1796849355946,
+  "50656763": 1796849356192,
+  "50657957": 1796849357255,
+  "50685061": 1796849356232,
+  "50697631": 1796849356612,
+  "50716605": 1796849356639,
+  "50716606": 1796849356190,
+  "50734479": 1796849356071,
+  "50750281": 1796849357434,
+  "50773852": 1796849356834,
+  "50796504": 1796849357610,
+  "50797973": 1796849357260,
+  "50798828": 1796849356543,
+  "50805617": 1796849357792,
+  "50808369": 1796849356635,
+  "50808749": 1796849357495,
+  "50820868": 1796849356474,
+  "50822944": 1796849357254
  }
 }
