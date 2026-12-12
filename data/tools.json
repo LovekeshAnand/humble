@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T05:51:16.904Z",
+ "updatedAt": "2026-12-12T22:05:08.405Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -2294,6 +2294,13 @@
   },
   "tmux/tmux": {
    "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:mitchellh",
+     "url": "https://lobste.rs/c/xpa3ro",
+     "date": "2026-12-11T22:01:45.506-06:00",
+     "snippet": "I'm more than happy to field criticisms as well as yield to the objective truths (e.g. venture backed) and fully respect that. There are two things I want to point out.\r\n\r\nFirst, I think Zellij is great. I think the maintainer/creator of Zellij is great and I respect him greatly."
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=50280151",
@@ -10264,6 +10271,13 @@
   "anthropics/claude-code": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "ilsubyeega",
+     "url": "https://news.ycombinator.com/item?id=50869796",
+     "date": "2026-12-12T21:24:58Z",
+     "snippet": "> if it works well enough No, https://github.com/anthropics/claude-code/issues?q=is%3Aissu... Still, there is no actual ideal thing atm i believe, whether it's AI or not(like mega companies) for sure."
+    },
+    {
      "source": "HN front page",
      "author": "motoroco",
      "url": "https://news.ycombinator.com/item?id=50385272",
@@ -17448,6 +17462,13 @@
   "kovidgoyal/kitty": {
    "mentions": [
     {
+     "source": "Lobsters",
+     "author": "lobsters:mitchellh",
+     "url": "https://lobste.rs/c/xpa3ro",
+     "date": "2026-12-11T22:01:45.506-06:00",
+     "snippet": "I'm more than happy to field criticisms as well as yield to the objective truths (e.g. venture backed) and fully respect that. There are two things I want to point out.\r\n\r\nFirst, I think Zellij is great. I think the maintainer/creator of Zellij is great and I respect him greatly."
+    },
+    {
      "source": "HN comment",
      "author": "msdz",
      "url": "https://news.ycombinator.com/item?id=50364798",
@@ -17799,6 +17820,13 @@
   },
   "openai/math": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "asdfologist",
+     "url": "https://news.ycombinator.com/item?id=50867875",
+     "date": "2026-12-12T18:11:14Z",
+     "snippet": "The abc conjecture [pdf] (381 points)"
+    },
     {
      "source": "HN front page",
      "author": "xhevahir",
@@ -20778,6 +20806,13 @@
   },
   "ggml-org/llama.cpp": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Zellige",
+     "url": "https://news.ycombinator.com/item?id=50776097",
+     "date": "2026-12-05T18:05:16Z",
+     "snippet": "BasinKV is a cross-engine system that lets you run 256K context on a 24 GB GPU with no decode slowdown as context grows, and scales multi-user serving on a single A100/H100 far past the HBM wall. Nerdy details in our full release paper: https://zellige.ai/research/basinkv Github:"
+    },
     {
      "source": "Stack Exchange",
      "author": "se:Geremia",
@@ -45032,13 +45067,13 @@
      "snippet": "PayPal still works on GrapheneOS. It's because PayPal shipped an update with incorrect anti-tampering code incompatible with secure app spawning. It can be worked around with the per-app secure app spawning toggle until they fix it. Starling Bank app still works on GrapheneOS too"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:35.475Z",
+   "checkedAt": "2026-12-12T22:04:59.237Z",
    "meta": {
     "name": "banking-apps-compat-report",
     "fullName": "PrivSec-dev/banking-apps-compat-report",
     "description": "Report and track banking app compatibility with GrapheneOS, including which workarounds may be required.",
     "homepage": "https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/",
-    "stars": 382,
+    "stars": 410,
     "language": null,
     "topics": [
      "android",
@@ -58061,19 +58096,19 @@
      "snippet": "Pop OS, combined with \"Toshy\" for using Mac keyboard shortcuts. I find this is a really comprehensive translation of Mac shortcuts, even cmd+shift+{} works for moving between tabs. I use my Keychron keyboard in Mac mode retaining all the same muscle memory. https://github.com/Red"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:51.338Z",
+   "checkedAt": "2026-12-12T22:04:59.541Z",
    "meta": {
     "name": "Toshy",
     "fullName": "RedBearAK/Toshy",
     "description": "Keymapper config to make Linux keyboard shortcuts work like a 'Tosh! And more. (A Kinto alternative.)",
     "homepage": "https://toshy.app",
-    "stars": 1350,
+    "stars": 1355,
     "language": "Python",
     "topics": [],
     "license": "GPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-01T23:14:34Z"
+    "pushedAt": "2026-12-12T01:45:03Z"
    },
    "listedAt": "2026-11-07T05:55:09.999Z"
   },
@@ -62559,13 +62594,13 @@
      "snippet": "- Buy an LG OLED TV. They're as gorgeous as they are notorious. I just got a 77\" LG C6 and it is crazy good. - Root it [0]. - Install Glasshouse [1] and disable all telemetry. YOU now own the glass. Now you can chromecast to the TV, use Adfree YouTube, access IP TV, etc etc etc. "
     }
    ],
-   "checkedAt": "2026-12-05T07:39:35.754Z",
+   "checkedAt": "2026-12-12T22:04:59.867Z",
    "meta": {
     "name": "glasshouse",
     "fullName": "rorygallagher2024/glasshouse",
     "description": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.",
     "homepage": "https://rorygallagher2024.github.io/glasshouse/",
-    "stars": 2506,
+    "stars": 2637,
     "language": "JavaScript",
     "topics": [
      "adblock",
@@ -62579,7 +62614,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T16:30:41Z"
+    "pushedAt": "2026-12-12T11:35:20Z"
    },
    "listedAt": "2026-12-05T07:39:38.696Z"
   },
@@ -74511,7 +74546,7 @@
      "snippet": "Lemme give another. I was formerly quite anti-AI but bought a cheap Claude plan just to play around with it a bit. First thing I built with it was this - https://github.com/tylereaves/onscreen-piano , in about an hour and maybe 10 prompt cycles. It replaced, for my specific use c"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:36.042Z",
+   "checkedAt": "2026-12-12T22:05:00.232Z",
    "meta": {
     "name": "onscreen-piano",
     "fullName": "tylereaves/onscreen-piano",
@@ -88192,7 +88227,7 @@
      "snippet": "I have always been interested in computers, building my own, playing pc games, etc. However, I never learned to program. LLMs have given me the ability to bring things to life that would have otherwise been impossible. I have a lot of pent-up software I have wanted for a long tim"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:36.291Z",
+   "checkedAt": "2026-12-12T22:05:00.554Z",
    "meta": {
     "name": "MewgenicsBreedingManager",
     "fullName": "frankieg33/MewgenicsBreedingManager",
@@ -101163,13 +101198,13 @@
      "snippet": "You might find this interesting: https://github.com/donnemartin/haxor-news"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:51.615Z",
+   "checkedAt": "2026-12-12T22:05:00.904Z",
    "meta": {
     "name": "haxor-news",
     "fullName": "donnemartin/haxor-news",
     "description": "Browse Hacker News like a haxor: A Hacker News command line interface (CLI).",
     "homepage": null,
-    "stars": 4090,
+    "stars": 4091,
     "language": "Python",
     "topics": [
      "cli",
@@ -104286,13 +104321,13 @@
      "snippet": "Emitting metadata early makes building/checking Rust up to twice as fast (157 points)"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:36.573Z",
+   "checkedAt": "2026-12-12T22:05:01.247Z",
    "meta": {
     "name": "headstart",
     "fullName": "PowderworksCode/headstart",
     "description": "Start dependent crates before their dependencies finish type-checking",
     "homepage": null,
-    "stars": 197,
+    "stars": 198,
     "language": "Rust",
     "topics": [],
     "license": null,
@@ -106448,13 +106483,13 @@
      "snippet": "Reynard: A real Firefox web browser for iOS 13 or later (170 points)"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:36.839Z",
+   "checkedAt": "2026-12-12T22:05:01.734Z",
    "meta": {
     "name": "reynard-browser",
     "fullName": "minh-ton/reynard-browser",
     "description": "A Gecko-based web browser for iOS 13+.",
     "homepage": null,
-    "stars": 2072,
+    "stars": 2107,
     "language": "Swift",
     "topics": [
      "gecko",
@@ -106465,7 +106500,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T17:07:20Z"
+    "pushedAt": "2026-12-12T18:06:03Z"
    },
    "listedAt": "2026-11-20T20:11:09.884Z"
   },
@@ -109884,13 +109919,13 @@
      "snippet": "Show HN: Agent Vault – Open-source credential proxy and vault for agents (156 points)"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:35.156Z",
+   "checkedAt": "2026-12-12T22:04:58.882Z",
    "meta": {
     "name": "agent-vault",
     "fullName": "Infisical/agent-vault",
     "description": "A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.",
     "homepage": "https://docs.agent-vault.dev",
-    "stars": 2597,
+    "stars": 2637,
     "language": "Go",
     "topics": [
      "agents",
@@ -109900,7 +109935,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-02T17:37:21Z"
+    "pushedAt": "2026-12-08T04:44:38Z"
    }
   },
   "calcom/cal.diy": {
@@ -116356,13 +116391,13 @@
      "snippet": "Myna: Monospace typeface designed for symbol-heavy programming languages (407 points)"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:51.784Z",
+   "checkedAt": "2026-12-12T22:05:02.278Z",
    "meta": {
     "name": "Myna",
     "fullName": "sayyadirfanali/Myna",
     "description": "monospace typeface designed for symbol-rich programming",
     "homepage": null,
-    "stars": 1671,
+    "stars": 1673,
     "language": "Python",
     "topics": [],
     "license": "OFL-1.1",
@@ -117369,13 +117404,13 @@
      "snippet": "Show HN: Pyscn – Python code quality analyzer for vibe coders (136 points)"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:52.036Z",
+   "checkedAt": "2026-12-12T22:05:02.641Z",
    "meta": {
     "name": "pyscn",
     "fullName": "ludo-technologies/pyscn",
     "description": "Code quality analysis for Python in the age of AI coding.",
     "homepage": "https://docs.codescan.dev/",
-    "stars": 1125,
+    "stars": 1126,
     "language": "Go",
     "topics": [
      "architecture-analysis",
@@ -117389,7 +117424,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-02T13:03:21Z"
+    "pushedAt": "2026-12-08T03:48:28Z"
    },
    "listedAt": "2026-11-21T19:11:46.227Z"
   },
@@ -119468,13 +119503,13 @@
      "snippet": "Harmony: OpenAI's response format for its open-weight model series (374 points)"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:52.292Z",
+   "checkedAt": "2026-12-12T22:05:03.011Z",
    "meta": {
     "name": "harmony",
     "fullName": "openai/harmony",
     "description": "Renderer for the harmony response format to be used with gpt-oss",
     "homepage": null,
-    "stars": 4547,
+    "stars": 4549,
     "language": "Rust",
     "topics": [],
     "license": "Apache-2.0",
@@ -120117,13 +120152,13 @@
      "snippet": "Thunderbird: Fluent Windows 11 Design (217 points)"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:37.142Z",
+   "checkedAt": "2026-12-12T22:05:03.350Z",
    "meta": {
     "name": "fluentbird",
     "fullName": "Deathbyteacup/fluentbird",
     "description": "FluentBird is a userChrome.css theme for Mozilla Thunderbird, that implemenets Windows 11 Fluent Design and Mica transparency materials.",
     "homepage": null,
-    "stars": 734,
+    "stars": 754,
     "language": "CSS",
     "topics": [
      "css",
@@ -120137,7 +120172,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-27T18:19:12Z"
+    "pushedAt": "2026-12-10T19:11:41Z"
    },
    "listedAt": "2026-12-05T07:39:38.697Z"
   },
@@ -124210,13 +124245,13 @@
      "snippet": "Docs – Open source alternative to Notion or Outline (1952 points)"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:37.372Z",
+   "checkedAt": "2026-12-12T22:05:03.678Z",
    "meta": {
     "name": "docs",
     "fullName": "suitenumerique/docs",
     "description": "Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your data. Built to scale with Django and React.",
     "homepage": "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/",
-    "stars": 17023,
+    "stars": 17029,
     "language": "TypeScript",
     "topics": [
      "blocknotejs",
@@ -124239,7 +124274,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T17:21:24Z"
+    "pushedAt": "2026-12-11T17:14:48Z"
    },
    "listedAt": "2026-11-27T21:13:58.088Z"
   },
@@ -155902,19 +155937,19 @@
      "snippet": "Babun I'm surprised nobody mentioned Babun, \"a windows shell you will love\". It's a preconfigured Cygwin that \"just works\", generally quite awesome out of the box. For a long time I used Git Bash (prettified with Console2), but I felt it quite lacking. I wanted more, but I was qu"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:52.517Z",
+   "checkedAt": "2026-12-12T22:05:04.000Z",
    "meta": {
     "name": "mintty",
     "fullName": "mintty/mintty",
     "description": "The Cygwin Terminal – terminal emulator for Cygwin, MSYS, and WSL",
     "homepage": "http://mintty.github.io/",
-    "stars": 1802,
+    "stars": 1803,
     "language": "C",
     "topics": [],
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-28T23:10:30Z"
+    "pushedAt": "2026-12-11T10:53:36Z"
    }
   },
   "babun/babun": {
@@ -160091,13 +160126,13 @@
      "snippet": "I'm juggling multiple claude ultra subs, multiple codex $500 a month subs, antigravity for argon, plus API rate deepseek 4.1 flash, mercury 3, and abliterated large v2 for red teaming. I work across multiple models and harnesses using a really simple redis-backed message bus call"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:52.806Z",
+   "checkedAt": "2026-12-12T22:05:04.297Z",
    "meta": {
     "name": "nova-sprint",
     "fullName": "mas-bandwidth/nova-sprint",
     "description": "Coordinate AI sprints across different models, harnesses and machines.",
     "homepage": "https://github.com/mas-bandwidth/nova-sprint/blob/main/docs/README.md",
-    "stars": 24,
+    "stars": 25,
     "language": "Go",
     "topics": [
      "ai-coding",
@@ -160123,7 +160158,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T17:48:05Z"
+    "pushedAt": "2026-12-12T17:16:34Z"
    },
    "listedAt": "2026-11-07T05:55:10.002Z"
   },
@@ -164342,7 +164377,7 @@
      "snippet": "More info at https://github.com/bsgcl/SmartTubeLocal/blob/master/FAQ.md . One thing to note is, that this is developed and maintained by a single person. And according to the README https://github.com/bsgcl/SmartTubeLocal: > This repository is maintained offline for private use, "
     }
    ],
-   "checkedAt": "2026-12-05T07:39:37.615Z",
+   "checkedAt": "2026-12-12T22:05:04.743Z",
    "meta": {
     "name": "SmartTubeLocal",
     "fullName": "bsgcl/SmartTubeLocal",
@@ -166608,20 +166643,8 @@
      "snippet": "It sat there for about half an hour working out the problem, step by step, before asking me for the preferred solution. At one point, it was trying to decompile the .APK, so I interrupted it and reminded it that Kodi was open source - it was welcome to clone from GitHub. The only"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:37.950Z",
-   "meta": {
-    "name": ".claude",
-    "fullName": "EspoTek/.claude",
-    "description": "",
-    "homepage": null,
-    "stars": 3,
-    "language": null,
-    "topics": [],
-    "license": null,
-    "archived": false,
-    "fork": false,
-    "pushedAt": "2026-06-05T23:38:27Z"
-   }
+   "checkedAt": "2026-12-12T22:05:04.958Z",
+   "meta": null
   },
   "xbmc/xbmc": {
    "mentions": [
@@ -166750,7 +166773,7 @@
      "snippet": "most tweets you see were written in the last day. most great tweets happened in the past! free extension here: https://github.com/polymathematics/motmot"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:53.055Z",
+   "checkedAt": "2026-12-12T22:05:05.449Z",
    "meta": {
     "name": "motmot",
     "fullName": "polymathematics/motmot",
@@ -168448,13 +168471,13 @@
      "snippet": "Bare Metal Qwen (136 points)"
     }
    ],
-   "checkedAt": "2026-12-05T20:25:53.291Z",
+   "checkedAt": "2026-12-12T22:05:05.782Z",
    "meta": {
     "name": "llm.asm",
     "fullName": "alesha-pro/llm.asm",
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
     "homepage": null,
-    "stars": 6039,
+    "stars": 7130,
     "language": "Assembly",
     "topics": [
      "assembly",
@@ -168475,7 +168498,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-05T06:29:04Z"
+    "pushedAt": "2026-12-12T18:24:52Z"
    },
    "listedAt": "2026-11-28T19:58:29.256Z"
   },
@@ -168562,19 +168585,19 @@
      "snippet": "Thanks for making an official MCP server! I do also maintain an OSS one that you can self-host which does more :) I may need to update the feature matrix if you've added more things to the official one. https://github.com/radiosilence/fastmail-cli"
     }
    ],
-   "checkedAt": "2026-12-05T07:39:38.210Z",
+   "checkedAt": "2026-12-12T22:05:06.136Z",
    "meta": {
     "name": "fastmail-cli",
     "fullName": "radiosilence/fastmail-cli",
     "description": "CLI and MCP server for Fastmail — email, contacts, masked email, attachments, text extraction. JMAP + CardDAV + GraphQL.",
     "homepage": null,
-    "stars": 83,
+    "stars": 84,
     "language": "Rust",
     "topics": [],
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-05T07:35:02Z"
+    "pushedAt": "2026-12-08T13:46:56Z"
    },
    "listedAt": "2026-11-27T21:13:58.089Z"
   },
@@ -169740,13 +169763,13 @@
      "snippet": "I have felt the distribution pain deeply as well. What moved the needle for me early was crawling online communities for people who are experiencing the problem I solve actively and offering them value. Outside of communities, I also run workflows that are triggered by different "
     }
    ],
-   "checkedAt": "2026-12-05T20:25:53.512Z",
+   "checkedAt": "2026-12-12T22:05:06.453Z",
    "meta": {
     "name": "openmagpie",
     "fullName": "obris-dev/openmagpie",
     "description": "Open-source, self-hostable social listening.",
     "homepage": "https://www.openmagpie.ai",
-    "stars": 119,
+    "stars": 128,
     "language": "Python",
     "topics": [
      "django",
@@ -169769,7 +169792,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-05T19:19:48Z"
+    "pushedAt": "2026-12-12T20:53:20Z"
    }
   },
   "obris-dev/openbower": {
@@ -170580,6 +170603,13 @@
     {
      "source": "Fosstodon",
      "author": "mastodon:ff3",
+     "url": "https://fosstodon.org/@ff3/117774067461712431",
+     "date": "2026-12-12T15:34:12.433Z",
+     "snippet": "📢 Here we go, a new version of the Firefly III Data Importer is out! Version v2.3.12 can be downloaded right now. Firefly III is a free and open source personal finance manager, and the data importer helps you to automate your financial routines. This release fixes a regression "
+    },
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:ff3",
      "url": "https://fosstodon.org/@ff3/117726031147390865",
      "date": "2026-12-04T03:57:56.445Z",
      "snippet": "📢 A new version Firefly III Data Importer has been released. Version v2.3.10 is out. The Firefly III data importer allows you to download transactions directly from your bank into Firefly III, a free and open source personal finance manager. This release fixes some minor issues "
@@ -170633,6 +170663,13 @@
   },
   "firefly-iii/data-im": {
    "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:ff3",
+     "url": "https://fosstodon.org/@ff3/117774067461712431",
+     "date": "2026-12-12T15:34:12.433Z",
+     "snippet": "📢 Here we go, a new version of the Firefly III Data Importer is out! Version v2.3.12 can be downloaded right now. Firefly III is a free and open source personal finance manager, and the data importer helps you to automate your financial routines. This release fixes a regression "
+    },
     {
      "source": "Fosstodon",
      "author": "mastodon:ff3",
@@ -170785,7 +170822,7 @@
      "snippet": "> You cannot teach AI a new programming language with prompts Incorrect. I built my own programming language [0] and agents just look up the docs and write it with great success. It helps to have static linting/analysis of course, but they always do just fine writing Rad despite "
     }
    ],
-   "checkedAt": "2026-12-05T07:39:38.471Z",
+   "checkedAt": "2026-12-12T22:05:07.429Z",
    "meta": {
     "name": "rad",
     "fullName": "amterp/rad",
@@ -170805,7 +170842,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-06T22:32:47Z"
+    "pushedAt": "2026-12-10T06:14:57Z"
    },
    "listedAt": "2026-12-05T07:39:38.697Z"
   },
@@ -175037,6 +175074,246 @@
      "snippet": "Files in Just Dashboard now deletes to a Trash, and every save from the dashboard keeps the version it replaced, with a diff and a restore. Setup is also tested on 24 Linux distributions now. https:// github.com/JustDashboard/Just- Dashboard # selfhosted # linux # homelab (Writte"
     }
    ]
+  },
+  "liblouis/liblouis": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "lioeters",
+     "url": "https://news.ycombinator.com/item?id=50869947",
+     "date": "2026-12-12T21:37:48Z",
+     "snippet": "> 3d printed molds to make embossed braille media Braillest looks great, a smart and helpful solution. The mentioned library: liblouis: Open-source braille translator and back-translator. - https://github.com/liblouis/liblouis I imagine the concept of Braillest can be applied in "
+    }
+   ]
+  },
+  "felixding/nextspace": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "felixding",
+     "url": "https://news.ycombinator.com/item?id=50867050",
+     "date": "2026-12-12T16:45:51Z",
+     "snippet": "As of the time of writing this reply, I'm recreating the AppKits of Jaguar, Tiger and Snow Leopard on Linux using static analysis, so that the whole DE looks exactly like Mac OS X while it's still Linux underneath (of course, the UX won't be exactly the same since, after all, Qt/"
+    }
+   ]
+  },
+  "aafn/bookmark-search-plus-2": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "tezza",
+     "url": "https://news.ycombinator.com/item?id=50866780",
+     "date": "2026-12-12T16:16:47Z",
+     "snippet": "If you want to find them better I use \"Bookmark search plus 2\" which improves it a bit. https://github.com/aaFn/Bookmark-search-plus-2/wiki That'll help until my one reaches public alpha. Email in my profile if you want to join the alpha users group"
+    }
+   ]
+  },
+  "onmoose/os": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "onel",
+     "url": "https://news.ycombinator.com/item?id=50866771",
+     "date": "2026-12-12T16:15:19Z",
+     "snippet": "Biased here but: https://github.com/onmoose/os Agents run in a docker container, only have access to the folders / services you want. You can self-host other apps as well on the same machine and have the agent use the mcp/api from that app"
+    }
+   ]
+  },
+  "darlinghq/darling": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "vintagedave",
+     "url": "https://news.ycombinator.com/item?id=50866511",
+     "date": "2026-12-12T15:45:39Z",
+     "snippet": "You may love some of these articles then! I too want to do this but haven't made the leap. Running Snow Leopard in 2024: https://blog.greggant.com/posts/2024/07/03/running-10.6-snow... 2022, offloading compiling to another machine: https://silvae86.github.io/posts/using-a-vintage"
+    }
+   ]
+  },
+  "clojure/clojurenative": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ertucetin",
+     "url": "https://news.ycombinator.com/item?id=50864544",
+     "date": "2026-12-12T10:58:38Z",
+     "snippet": "This is great! Are you guys also considering to move the project under the official github repo like http://github.com/clojure/clojurenative ?"
+    }
+   ]
+  },
+  "eur0pa/dsna": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "eur0pa",
+     "url": "https://news.ycombinator.com/item?id=50864112",
+     "date": "2026-12-12T09:32:32Z",
+     "snippet": "I value and use Pi over the many other harnesses because it is minimal, fast, built-as-you-go without bloat, and supports local models easily and without obscure incantations. I love running it in a tiny native Node container on Apple Silicon; it just works. I launched it today a"
+    }
+   ]
+  },
+  "eur0pa/ds2fix": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "eur0pa",
+     "url": "https://news.ycombinator.com/item?id=50864112",
+     "date": "2026-12-12T09:32:32Z",
+     "snippet": "I value and use Pi over the many other harnesses because it is minimal, fast, built-as-you-go without bloat, and supports local models easily and without obscure incantations. I love running it in a tiny native Node container on Apple Silicon; it just works. I launched it today a"
+    }
+   ]
+  },
+  "eur0pa/ds2fix64": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "eur0pa",
+     "url": "https://news.ycombinator.com/item?id=50864112",
+     "date": "2026-12-12T09:32:32Z",
+     "snippet": "I value and use Pi over the many other harnesses because it is minimal, fast, built-as-you-go without bloat, and supports local models easily and without obscure incantations. I love running it in a tiny native Node container on Apple Silicon; it just works. I launched it today a"
+    }
+   ]
+  },
+  "zellige-ai/basinkv": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Zellige",
+     "url": "https://news.ycombinator.com/item?id=50776097",
+     "date": "2026-12-05T18:05:16Z",
+     "snippet": "BasinKV is a cross-engine system that lets you run 256K context on a 24 GB GPU with no decode slowdown as context grows, and scales multi-user serving on a single A100/H100 far past the HBM wall. Nerdy details in our full release paper: https://zellige.ai/research/basinkv Github:"
+    }
+   ]
+  },
+  "jiaminres/drop-the-ffn": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "gaojiamin",
+     "url": "https://news.ycombinator.com/item?id=50772814",
+     "date": "2026-12-05T12:25:26Z",
+     "snippet": "What happens if you keep a Transformer’s attention over earlier tokens but replace every feed-forward network with attention over channels? I trained a 107M-parameter language model from scratch on the original TinyStories-train.txt to try this. In all eight Transformer blocks, e"
+    }
+   ]
+  },
+  "nemesis0007/physio-pose": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "nirajkhumkar24",
+     "url": "https://news.ycombinator.com/item?id=50865310",
+     "date": "2026-12-12T13:11:27.000Z",
+     "snippet": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, F"
+    },
+    {
+     "source": "Ask HN",
+     "author": "nirajkhumkar24",
+     "url": "https://news.ycombinator.com/item?id=50865300",
+     "date": "2026-12-12T13:09:01.000Z",
+     "snippet": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, F"
+    }
+   ],
+   "checkedAt": "2026-12-12T22:05:07.742Z",
+   "meta": {
+    "name": "physio-pose",
+    "fullName": "nemesis0007/physio-pose",
+    "description": "",
+    "homepage": null,
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": [],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-08-17T18:56:48Z"
+   }
+  },
+  "nemesis0007/worldling": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "nirajkhumkar24",
+     "url": "https://news.ycombinator.com/item?id=50865310",
+     "date": "2026-12-12T13:11:27.000Z",
+     "snippet": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, F"
+    },
+    {
+     "source": "Ask HN",
+     "author": "nirajkhumkar24",
+     "url": "https://news.ycombinator.com/item?id=50865300",
+     "date": "2026-12-12T13:09:01.000Z",
+     "snippet": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, F"
+    }
+   ],
+   "checkedAt": "2026-12-12T22:05:08.095Z",
+   "meta": {
+    "name": "worldling",
+    "fullName": "nemesis0007/worldling",
+    "description": "Voice-first agentic language travel game with local Ollama support",
+    "homepage": null,
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-08-29T07:00:48Z"
+   }
+  },
+  "total-expectation/9a8e975c5d7730cd9421fe8f0d83953c": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "Valk3_",
+     "url": "https://news.ycombinator.com/item?id=50863840",
+     "date": "2026-12-12T08:52:21.000Z",
+     "snippet": "Since rito here mentioned paper reading groups, AI has become pretty good at finding reading groups, so if you prompt them with the right keywords they can probably find some for you! I did this a few days ago and compiled them into a list, most of these are paper clubs, there ar"
+    }
+   ]
+  },
+  "total-expectation/9a8e975c5d7730cd94": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "Valk3_",
+     "url": "https://news.ycombinator.com/item?id=50863840",
+     "date": "2026-12-12T08:52:21.000Z",
+     "snippet": "Since rito here mentioned paper reading groups, AI has become pretty good at finding reading groups, so if you prompt them with the right keywords they can probably find some for you! I did this a few days ago and compiled them into a list, most of these are paper clubs, there ar"
+    }
+   ]
+  },
+  "mcfredward/tabletop-beamer": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "coconutrandom",
+     "url": "https://news.ycombinator.com/item?id=50867196",
+     "date": "2026-12-12T17:02:50Z",
+     "snippet": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games (202 points)"
+    }
+   ]
+  },
+  "plainprince/pwb": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "plainprince",
+     "url": "https://news.ycombinator.com/item?id=50864434",
+     "date": "2026-12-12T10:35:10Z",
+     "snippet": "Show HN: Building a peer to peer \"internet\" (188 points)"
+    }
+   ]
+  },
+  "wezterm/wezterm": {
+   "mentions": [
+    {
+     "source": "Lobsters",
+     "author": "lobsters:mitchellh",
+     "url": "https://lobste.rs/c/xpa3ro",
+     "date": "2026-12-11T22:01:45.506-06:00",
+     "snippet": "I'm more than happy to field criticisms as well as yield to the objective truths (e.g. venture backed) and fully respect that. There are two things I want to point out.\r\n\r\nFirst, I think Zellij is great. I think the maintainer/creator of Zellij is great and I respect him greatly."
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -175956,24 +176233,26 @@
   "50655664": 1796849355946,
   "50656763": 1796980370383,
   "50657957": 1796980370941,
-  "50685061": 1797054641004,
-  "50697631": 1797054641901,
-  "50716605": 1797054641264,
-  "50716606": 1797054641038,
+  "50685061": 1797113029271,
+  "50697631": 1797113029582,
+  "50716605": 1797113029530,
+  "50716606": 1797113029204,
   "50734479": 1797054640914,
-  "50750281": 1797054641760,
+  "50750281": 1797113029888,
   "50773852": 1796849356834,
-  "50796504": 1797054641853,
-  "50797973": 1797054641634,
-  "50798828": 1797054641182,
-  "50805617": 1797054642749,
-  "50808369": 1797054641279,
-  "50808749": 1797054642037,
-  "50820868": 1797054641325,
-  "50822944": 1797054642054,
-  "50826155": 1797054642104,
-  "50835699": 1797054641648,
-  "50840177": 1797054641393,
-  "50854831": 1797054640980
+  "50796504": 1797113030316,
+  "50797973": 1797113030058,
+  "50798828": 1797113029321,
+  "50805617": 1797113030050,
+  "50808369": 1797113029316,
+  "50808749": 1797113030125,
+  "50820868": 1797113029509,
+  "50822944": 1797113029804,
+  "50826155": 1797113030065,
+  "50835699": 1797113029705,
+  "50840177": 1797113029689,
+  "50854831": 1797113029292,
+  "50859956": 1797113029939,
+  "50865757": 1797113029621
  }
 }
