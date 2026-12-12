@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T09:15:02.747Z",
+ "updatedAt": "2026-12-12T05:51:16.904Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -4529,6 +4529,13 @@
   },
   "charmbracelet/crush": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "andreynering",
+     "url": "https://news.ycombinator.com/item?id=50856699",
+     "date": "2026-12-11T18:05:42Z",
+     "snippet": "Crush v1.0 (205 points)"
+    },
     {
      "source": "HN comment",
      "author": "justauserid",
@@ -42601,6 +42608,13 @@
     {
      "source": "Fosstodon",
      "author": "mastodon:ff3",
+     "url": "https://fosstodon.org/@ff3/117769121266827154",
+     "date": "2026-12-11T18:36:19.487Z",
+     "snippet": "📢 Alright, announcing version v6.7.17 of Firefly III! 🎉 Firefly III is a free and open source personal finance manager with great budgeting options. This release fixes some security issues, and will be one of the last to support PHP 8.5 Check it out over at GitHub, Docker, or d"
+    },
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:ff3",
      "url": "https://fosstodon.org/@ff3/117688436384818511",
      "date": "2026-11-27T12:37:05.892Z",
      "snippet": "📢 Woohoo! Version v6.7.12 of Firefly III has just been released! 🎉 Firefly III is a free and open source personal finance manager with great budgeting options. This release fixes several (security) issues and introduces a sankey chart. Check it out over at GitHub, Docker, or do"
@@ -48259,6 +48273,13 @@
   },
   "jart/cosmopolitan": {
    "mentions": [
+    {
+     "source": "HN front page",
+     "author": "rowbin",
+     "url": "https://news.ycombinator.com/item?id=50860580",
+     "date": "2026-12-11T23:10:41Z",
+     "snippet": "Cosmopolitan v5.0 (213 points)"
+    },
     {
      "source": "Ask HN",
      "author": "G4Vi",
@@ -70534,7 +70555,7 @@
      "snippet": "You have to design your process for writing code to handle more code than you could ever read. To do this you also have to accept that you will not be able to hand manage all of your agents and all of your projects. The key thing is to figure out how to manage your time better an"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:14.211Z",
+   "checkedAt": "2026-12-12T05:51:09.103Z",
    "meta": null
   },
   "jchsoft/mcp4mail": {
@@ -76050,13 +76071,13 @@
      "snippet": "Genuine question: why not just have your own e-mail server with a bit of automation thrown in, something simple like https://github.com/docker-mailserver/docker-mailserver I can understand something like SendGrid or PostMark for the more complex use cases or larger platforms, but"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:15.283Z",
+   "checkedAt": "2026-12-12T05:51:10.227Z",
    "meta": {
     "name": "docker-mailserver",
     "fullName": "docker-mailserver/docker-mailserver",
     "description": "Production-ready fullstack but simple mail server running inside a container.",
     "homepage": "https://docker-mailserver.github.io/docker-mailserver/latest/",
-    "stars": 19797,
+    "stars": 19803,
     "language": "Shell",
     "topics": [
      "container",
@@ -76069,7 +76090,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-03T15:27:57Z"
+    "pushedAt": "2026-12-07T18:39:32Z"
    },
    "listedAt": "2026-11-12T23:36:13.435Z"
   },
@@ -85727,7 +85748,7 @@
      "snippet": "I made a tool that creates sandboxes (docker, podman, orbstack, seatbelt, tart, containerd, kata, firecracker) and then sets up an agent (claude, codex, gemini, aider, opencode) inside it with max permissiveness (no prompts to call sed, etc). It creates its own copy of your workd"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:14.655Z",
+   "checkedAt": "2026-12-12T05:51:09.383Z",
    "meta": {
     "name": "yoloai",
     "fullName": "kstenerud/yoloai",
@@ -85874,7 +85895,7 @@
      "snippet": "I made a sandbox to productively work with agents while restricting files they can read and write: https://github.com/wrr/drop"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:15.574Z",
+   "checkedAt": "2026-12-12T05:51:10.531Z",
    "meta": {
     "name": "drop",
     "fullName": "wrr/drop",
@@ -85892,7 +85913,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T12:59:08Z"
+    "pushedAt": "2026-12-11T15:24:37Z"
    },
    "listedAt": "2026-11-05T19:56:10.811Z"
   },
@@ -97215,13 +97236,13 @@
      "snippet": "* https://github.com/excalidraw/excalidraw * https://github.com/calcom/cal.com * https://github.com/supabase/supabase * https://github.com/appwrite/appwrite * https://github.com/n8n-io/n8n * https://github.com/appsmithorg/appsmith * https://github.com/directus/directus * https://"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:14.977Z",
+   "checkedAt": "2026-12-12T05:51:09.673Z",
    "meta": {
     "name": "n8n",
     "fullName": "n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "homepage": "https://n8n.io",
-    "stars": 213126,
+    "stars": 213894,
     "language": "TypeScript",
     "topics": [
      "ai",
@@ -97248,7 +97269,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T20:28:41Z"
+    "pushedAt": "2026-12-12T02:49:11Z"
    }
   },
   "directus/directus": {
@@ -106091,13 +106112,13 @@
      "snippet": "Show HN: Yap – OSS on-device voice dictation for macOS with no model to download (104 points)"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:15.949Z",
+   "checkedAt": "2026-12-12T05:51:10.795Z",
    "meta": {
     "name": "yap",
     "fullName": "FrigadeHQ/yap",
     "description": "Free, open source voice dictation for macOS. On-device transcription with Apple's Speech framework. No cloud/no API keys/no account.",
     "homepage": "https://frigade.com/yap",
-    "stars": 485,
+    "stars": 491,
     "language": "Swift",
     "topics": [
      "accessibility",
@@ -112492,13 +112513,13 @@
      "snippet": "AI uBlock Blacklist (295 points)"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:16.245Z",
+   "checkedAt": "2026-12-12T05:51:11.039Z",
    "meta": {
     "name": "ai-ublock-blacklist",
     "fullName": "alvi-se/ai-ublock-blacklist",
     "description": "Block AI slop sites with uBlock Origin and uBlacklist",
     "homepage": "https://subscribe.adblockplus.org/?location=https%3A%2F%2Fraw%2Egithubusercontent%2Ecom%2Falvi%2Dse%2Fai%2Dublock%2Dblacklist%2Fmaster%2Flist%2Etxt&title=AI%20Content%20Farms",
-    "stars": 733,
+    "stars": 739,
     "language": "Adblock Filter List",
     "topics": [
      "ai",
@@ -112512,7 +112533,7 @@
     "license": "GPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-10-28T16:59:06Z"
+    "pushedAt": "2026-12-06T20:04:31Z"
    },
    "listedAt": "2026-11-20T07:09:28.947Z"
   },
@@ -113690,13 +113711,56 @@
   "emulatorjs/emulatorjs": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "MattCruikshank",
+     "url": "https://news.ycombinator.com/item?id=50862480",
+     "date": "2026-12-12T03:55:33Z",
+     "snippet": "I Love Cosmo. At one point, I got Blink [1] compiled through Cosmopolitan. The end result was that you could embed Linux binaries into the it's-also-a-zip that is a Cosmo Actually Portable Executable, and run them right in the virtual machine. I had snake, mojozork (Zork I), tcc "
+    },
+    {
      "source": "HN front page",
      "author": "avaer",
      "url": "https://news.ycombinator.com/item?id=46729139",
      "date": "2026-01-23T06:26:40Z",
      "snippet": "EmulatorJS (102 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-12T05:51:11.300Z",
+   "meta": {
+    "name": "EmulatorJS",
+    "fullName": "EmulatorJS/EmulatorJS",
+    "description": "A web-based frontend for RetroArch",
+    "homepage": "https://emulatorjs.org",
+    "stars": 4400,
+    "language": "JavaScript",
+    "topics": [
+     "atari-lynx",
+     "atari2600",
+     "atari7800",
+     "ds",
+     "emulation",
+     "emulator",
+     "emulatorjs",
+     "gameboy",
+     "n64",
+     "nes",
+     "nintendo",
+     "nintendo-game-boy",
+     "playstation",
+     "retroarch",
+     "retroarch-wasm",
+     "sega-cd",
+     "sega-mega-drive",
+     "sega-saturn",
+     "snes",
+     "virtualboy"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-01T01:41:53Z"
+   },
+   "listedAt": "2026-12-12T05:51:16.902Z"
   },
   "freedomofpress/dangerzone": {
    "mentions": [
@@ -135779,6 +135843,13 @@
    "mentions": [
     {
      "source": "HN comment",
+     "author": "Gajurgensen",
+     "url": "https://news.ycombinator.com/item?id=50859936",
+     "date": "2026-12-11T22:03:08Z",
+     "snippet": "Also check out Verus. It is a lot like Dafny, but built directly on top of Rust. Some folks at AWS use it a lot. https://github.com/verus-lang/verus https://www.amazon.science/blog/developing-provably-correct-..."
+    },
+    {
+     "source": "HN comment",
      "author": "yencabulator",
      "url": "https://news.ycombinator.com/item?id=50826212",
      "date": "2026-12-09T18:10:21Z",
@@ -138326,13 +138397,13 @@
      "snippet": "Show HN: TinyWasm – A tiny WebAssembly Runtime written in Rust (172 points)"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:16.550Z",
+   "checkedAt": "2026-12-12T05:51:11.566Z",
    "meta": {
     "name": "tinywasm",
     "fullName": "explodingcamera/tinywasm",
     "description": "A tiny WebAssembly runtime written in safe Rust",
     "homepage": "https://tinywasm.dev",
-    "stars": 602,
+    "stars": 603,
     "language": "Rust",
     "topics": [
      "embedded",
@@ -145916,13 +145987,13 @@
      "snippet": "Chicago95 – Windows 95 Theme for Linux (358 points)"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:16.893Z",
+   "checkedAt": "2026-12-12T05:51:09.918Z",
    "meta": {
     "name": "Chicago95",
     "fullName": "grassmunk/Chicago95",
     "description": "A rendition of everyone's favorite 1995 Microsoft operating system for Linux. ",
     "homepage": null,
-    "stars": 6040,
+    "stars": 6048,
     "language": "HTML",
     "topics": [
      "gtk3-theme",
@@ -147235,13 +147306,13 @@
      "snippet": "Research papers on ML in Compilers (105 points)"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:17.168Z",
+   "checkedAt": "2026-12-12T05:51:11.856Z",
    "meta": {
     "name": "awesome-machine-learning-in-compilers",
     "fullName": "zwang4/awesome-machine-learning-in-compilers",
     "description": "Must read research papers and links to tools and datasets that are related to using machine learning for compilers and systems optimisation",
     "homepage": null,
-    "stars": 1708,
+    "stars": 1711,
     "language": null,
     "topics": [
      "artificial-intelligence",
@@ -147809,13 +147880,35 @@
   "jart/blink": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "MattCruikshank",
+     "url": "https://news.ycombinator.com/item?id=50862480",
+     "date": "2026-12-12T03:55:33Z",
+     "snippet": "I Love Cosmo. At one point, I got Blink [1] compiled through Cosmopolitan. The end result was that you could embed Linux binaries into the it's-also-a-zip that is a Cosmo Actually Portable Executable, and run them right in the virtual machine. I had snake, mojozork (Zork I), tcc "
+    },
+    {
      "source": "HN front page",
      "author": "todsacerdoti",
      "url": "https://news.ycombinator.com/item?id=36189920",
      "date": "2023-06-04T21:48:56Z",
      "snippet": "Blink 1.0 (336 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-12T05:51:12.132Z",
+   "meta": {
+    "name": "blink",
+    "fullName": "jart/blink",
+    "description": "tiniest x86-64-linux emulator",
+    "homepage": null,
+    "stars": 7623,
+    "language": "C",
+    "topics": [],
+    "license": "ISC",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-11T19:52:18Z"
+   },
+   "listedAt": "2026-12-12T05:51:16.904Z"
   },
   "containers/crun": {
    "mentions": [
@@ -156450,13 +156543,13 @@
      "snippet": "Tether is a useful tool for keeping an iPhone, but switching off MacOS. The main features I use it for are: - Clipboard access between devices - Notifications/replies to Messages -General notifications Works over a combo of bluetooth and wifi. It's not as neat as the MacOS / iOS "
     }
    ],
-   "checkedAt": "2026-12-04T20:46:17.481Z",
+   "checkedAt": "2026-12-12T05:51:12.419Z",
    "meta": {
     "name": "tether",
     "fullName": "zackb/tether",
     "description": "Linux + iPhone Continuity / iMessage / SMS",
     "homepage": null,
-    "stars": 1582,
+    "stars": 1596,
     "language": "C++",
     "topics": [
      "imessage",
@@ -156467,7 +156560,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T20:33:20Z"
+    "pushedAt": "2026-12-10T04:58:57Z"
    },
    "listedAt": "2026-11-06T06:37:52.535Z"
   },
@@ -157422,7 +157515,7 @@
      "snippet": "Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: Yes Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP Résumé/CV: https://ashvolt.github.io/resume/ Ema"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:18.482Z",
+   "checkedAt": "2026-12-12T05:51:12.703Z",
    "meta": {
     "name": "civo_ui_sdk",
     "fullName": "ashvolt/civo_ui_sdk",
@@ -157450,7 +157543,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T03:44:40Z"
+    "pushedAt": "2026-12-11T18:48:34Z"
    }
   },
   "chainwright/open-counter": {
@@ -158239,7 +158332,7 @@
      "snippet": "Location: Vijayawada, India Remote: Yes (worldwide, comfortable with EU / US-East overlap) Willing to relocate: Yes Technologies: Python, FastAPI, LangGraph, Docker (Sandboxing), Threading/Queue Concurrency, SQLite (WAL), MQL5, React GitHub: https://github.com/sriramvarun0636 Res"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:18.818Z",
+   "checkedAt": "2026-12-12T05:51:12.983Z",
    "meta": {
     "name": "HydraPrime",
     "fullName": "sriramvarun0636/HydraPrime",
@@ -158278,7 +158371,7 @@
      "snippet": "Location: Lafayette, CO, USA Remote: Yes Willing to relocate: No Technologies: Ruby, Ruby on Rails, PostgreSQL, Redis, Sidekiq, Java, AWS, GCP, Docker, Kubernetes, CI/CD, REST APIs, distributed systems Résumé/CV: [ https://github.com/dmccarty/backend-engineer-resume/blob/mai... G"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:19.164Z",
+   "checkedAt": "2026-12-12T05:51:13.298Z",
    "meta": {
     "name": "backend-engineer-resume",
     "fullName": "dmccarty/backend-engineer-resume",
@@ -158856,13 +158949,13 @@
      "snippet": "One can use LightCraft . It is gratis and dual-licensed under MIT or Apache-2.0, at your option. It has a portable version. It is designed to be a free replacement for Adobe Lightroom. It works on Windows, Linux and macOS."
     }
    ],
-   "checkedAt": "2026-12-04T20:46:19.471Z",
+   "checkedAt": "2026-12-12T05:51:13.533Z",
    "meta": {
     "name": "lightcraft",
     "fullName": "storytold/lightcraft",
     "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
     "homepage": "https://getartcraft.com/apps/lightcraft",
-    "stars": 16714,
+    "stars": 16918,
     "language": "Rust",
     "topics": [
      "art",
@@ -158875,7 +158968,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T20:37:59Z"
+    "pushedAt": "2026-12-12T05:44:23Z"
    },
    "listedAt": "2026-11-20T07:09:28.948Z"
   },
@@ -159530,7 +159623,7 @@
      "snippet": "Location: Quezon City, Philippines Remote: Yes. Full-time on US Eastern hours (9 AM to 5 PM ET) Willing to relocate: Yes Technologies: Python, SQL, FastAPI, Pydantic, PostgreSQL, SQLite, pandas, scikit-learn, PyTorch, sentence-transformers, RAG with ChromaDB, LLM APIs (Groq, NVID"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:19.753Z",
+   "checkedAt": "2026-12-12T05:51:13.831Z",
    "meta": {
     "name": "andy-router",
     "fullName": "Dawngend/andy-router",
@@ -160193,19 +160286,19 @@
      "snippet": "If you’re looking for an open-source alternative, I’m the creator of woltspace [0], which is a way of coordinating your wolts (coding agents) by letting them talk to each other and giving them a lodge on your machine. I built it for myself as a dev who loves tmux and vim and who "
     }
    ],
-   "checkedAt": "2026-12-04T20:46:20.087Z",
+   "checkedAt": "2026-12-12T05:51:14.108Z",
    "meta": {
     "name": "woltspace",
     "fullName": "jerpint/woltspace",
     "description": "gnaw, build, repeat 🦫",
     "homepage": "https://woltspace.com",
-    "stars": 36,
+    "stars": 37,
     "language": "Python",
     "topics": [],
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T09:46:49Z"
+    "pushedAt": "2026-12-11T14:14:28Z"
    },
    "listedAt": "2026-11-05T19:56:10.812Z"
   },
@@ -160441,7 +160534,7 @@
      "snippet": "You'll like this too then https://github.com/mas-bandwidth/fixed3d -- port of box3d to fixed point :) https://github.com/mas-bandwidth/fixed -- fixed point math library"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:20.382Z",
+   "checkedAt": "2026-12-12T05:51:14.377Z",
    "meta": {
     "name": "fixed",
     "fullName": "mas-bandwidth/fixed",
@@ -160453,7 +160546,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T03:38:10Z"
+    "pushedAt": "2026-12-11T19:52:34Z"
    }
   },
   "m6r-ai/humbug": {
@@ -160714,13 +160807,13 @@
      "snippet": "Hey HN!! completey opensource - AutoCua, has ability to control phone while controlling computer browser, coding at same time. That give me thought how about i use AutoCua to fight a Clash Royale, clash of clan, chess all three game at same time in different device and give me go"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:20.704Z",
+   "checkedAt": "2026-12-12T05:51:14.680Z",
    "meta": {
     "name": "AutoCua",
     "fullName": "ComputerUseAgent/AutoCua",
     "description": "Automate with computer use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the screen, clicks, types, browses and writes the code too. One agent, every computer.",
     "homepage": "https://computeruse.uk",
-    "stars": 1576,
+    "stars": 1662,
     "language": "Rust",
     "topics": [
      "browser-use",
@@ -160747,7 +160840,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-03T16:20:46Z"
+    "pushedAt": "2026-12-12T00:23:55Z"
    },
    "listedAt": "2026-11-06T06:37:52.535Z"
   },
@@ -162008,7 +162101,7 @@
      "snippet": "I’ve been slowly chipping away at my open-source agent library, Axle. I know it’s small fry compared to the other players, but I’ve been working on it for more than two years. It’s got some nifty ideas and I’m really proud of it. Some highlights: - Axle is TypeScript-native. - It"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:20.998Z",
+   "checkedAt": "2026-12-12T05:51:14.978Z",
    "meta": {
     "name": "axle",
     "fullName": "johncch/axle",
@@ -164380,7 +164473,7 @@
      "snippet": "Location: India (currently travelling within India; IST, UTC+5:30) Remote: Yes – remote only. Happy to shift my hours for solid overlap with US or EU teams. Willing to relocate: No Technologies: React, TypeScript, Python, Kotlin/Spring Boot, GraphQL, FastAPI, Snowflake, C++; MCP "
     }
    ],
-   "checkedAt": "2026-12-04T20:46:21.288Z",
+   "checkedAt": "2026-12-12T05:51:15.283Z",
    "meta": {
     "name": "quantboard",
     "fullName": "ishanichugh/quantboard",
@@ -168568,13 +168661,13 @@
      "snippet": "For the barrier between natural and formal language, see Elenxis. https://github.com/kbr-/elenxis It still plugs in LLM as a module, and LLM can be misaligned, so there is no guarantee that the spec will be 100% reflecting the user's intent. (I do know how to solve this, and I wi"
     }
    ],
-   "checkedAt": "2026-12-04T20:46:21.577Z",
+   "checkedAt": "2026-12-12T05:51:15.587Z",
    "meta": {
     "name": "elenxis",
     "fullName": "kbr-/elenxis",
     "description": "Proof-backed adversarial specification engineering for humans and AI agents. Challenge contracts, establish realizability, expose ambiguities, and preserve approved intent.",
     "homepage": null,
-    "stars": 11,
+    "stars": 12,
     "language": "Lean",
     "topics": [
      "ai-agents",
@@ -168891,13 +168984,54 @@
   "recued/recued": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "recued",
+     "url": "https://news.ycombinator.com/item?id=50851959",
+     "date": "2026-12-11T12:22:21Z",
+     "snippet": "I work in the same topic so I can answer from my perspective: For the past year I have been trying to separate deterministic workflow and judgmental works into what I call a recipe, it is a json with logical steps that fetch and process data, and call AI at whichever step when it"
+    },
+    {
      "source": "Ask HN",
      "author": "recued",
      "url": "https://news.ycombinator.com/item?id=50664549",
      "date": "2026-11-27T08:58:02.000Z",
      "snippet": "the sense of achievements mostly comes from beating AI, in terms of making milestone advancements. So I have Claude & Codex working together on Max thinking, and on regular basis, I have 5-10 active terminal sessions with the AI working on different areas. My daily job is to watc"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-12T05:51:15.896Z",
+   "meta": {
+    "name": "recued",
+    "fullName": "recued/recued",
+    "description": "A self-hosted gateway between AI agents and your email, CRM and other accounts. Agents get only the tools you grant, never the keys behind them, and by default anything that writes, sends or deletes waits for your yes.",
+    "homepage": "https://recued.com",
+    "stars": 3,
+    "language": "TypeScript",
+    "topics": [
+     "agent-security",
+     "agentic-ai",
+     "ai-agents",
+     "ai-governance",
+     "ai-security",
+     "audit-log",
+     "claude",
+     "human-in-the-loop",
+     "llm-security",
+     "local-first",
+     "mcp",
+     "mcp-gateway",
+     "mcp-security",
+     "mcp-server",
+     "model-context-protocol",
+     "openclaw",
+     "pii",
+     "privacy",
+     "self-hosted"
+    ],
+    "license": "AGPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-30T00:10:32Z"
+   }
   },
   "convex/convex-backend-skill": {
    "mentions": [
@@ -168948,11 +169082,20 @@
     {
      "source": "Fosstodon",
      "author": "mastodon:ff3",
+     "url": "https://fosstodon.org/@ff3/117769121266827154",
+     "date": "2026-12-11T18:36:19.487Z",
+     "snippet": "📢 Alright, announcing version v6.7.17 of Firefly III! 🎉 Firefly III is a free and open source personal finance manager with great budgeting options. This release fixes some security issues, and will be one of the last to support PHP 8.5 Check it out over at GitHub, Docker, or d"
+    },
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:ff3",
      "url": "https://fosstodon.org/@ff3/117688436384818511",
      "date": "2026-11-27T12:37:05.892Z",
      "snippet": "📢 Woohoo! Version v6.7.12 of Firefly III has just been released! 🎉 Firefly III is a free and open source personal finance manager with great budgeting options. This release fixes several (security) issues and introduces a sankey chart. Check it out over at GitHub, Docker, or do"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-12T05:51:15.980Z",
+   "meta": null
   },
   "pojntfx/webnetes": {
    "mentions": [
@@ -171753,7 +171896,7 @@
      "snippet": "Built a native unfolding two-column layout for the iPhone Duo in Swift 6 and SwiftUI. FeedKeeper is a tracking-free reader for RSS, Atom, JSON, Mastodon, YouTube, and podcasts. Chronological reading by default, with optional daily newspaper editions. Use FeedKeeper Cloud (German "
     }
    ],
-   "checkedAt": "2026-12-04T20:46:21.875Z",
+   "checkedAt": "2026-12-12T05:51:16.262Z",
    "meta": {
     "name": "feedkeeper",
     "fullName": "visualfusion/feedkeeper",
@@ -171786,7 +171929,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-04T16:30:05Z"
+    "pushedAt": "2026-12-11T21:28:02Z"
    }
   },
   "visualfusion/feedke": {
@@ -171806,7 +171949,7 @@
      "snippet": "Built a native unfolding two-column layout for the iPhone Duo in Swift 6 and SwiftUI. FeedKeeper is a tracking-free reader for RSS, Atom, JSON, Mastodon, YouTube, and podcasts. Chronological reading by default, with optional daily newspaper editions. Use FeedKeeper Cloud (German "
     }
    ],
-   "checkedAt": "2026-12-04T20:46:22.033Z",
+   "checkedAt": "2026-12-12T05:51:16.344Z",
    "meta": null
   },
   "ace-music/ace-step-1.5": {
@@ -172150,7 +172293,7 @@
     "fork": false,
     "pushedAt": "2026-10-06T15:50:54Z"
    },
-   "checkedAt": "2026-12-04T20:46:18.106Z"
+   "checkedAt": "2026-12-12T05:51:16.636Z"
   },
   "medformatik/liquidbird": {
    "mentions": [
@@ -174685,6 +174828,215 @@
      "snippet": "0. Introduction This question is about Windows 11, but much of what is true for Windows 10 is still true for Windows 11. This goes for: helpful references – where the drivers are located – what software can be used to list, back up, remove, and restore drivers – and more. My case"
     }
    ]
+  },
+  "cesanta/mongoose": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "MattCruikshank",
+     "url": "https://news.ycombinator.com/item?id=50862480",
+     "date": "2026-12-12T03:55:33Z",
+     "snippet": "I Love Cosmo. At one point, I got Blink [1] compiled through Cosmopolitan. The end result was that you could embed Linux binaries into the it's-also-a-zip that is a Cosmo Actually Portable Executable, and run them right in the virtual machine. I had snake, mojozork (Zork I), tcc "
+    }
+   ]
+  },
+  "mattcruikshank/emu_ape": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "MattCruikshank",
+     "url": "https://news.ycombinator.com/item?id=50862480",
+     "date": "2026-12-12T03:55:33Z",
+     "snippet": "I Love Cosmo. At one point, I got Blink [1] compiled through Cosmopolitan. The end result was that you could embed Linux binaries into the it's-also-a-zip that is a Cosmo Actually Portable Executable, and run them right in the virtual machine. I had snake, mojozork (Zork I), tcc "
+    }
+   ]
+  },
+  "cocoindex-io/cocomem": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "badmonster0",
+     "url": "https://news.ycombinator.com/item?id=50861703",
+     "date": "2026-12-12T01:41:02Z",
+     "snippet": "https://github.com/cocoindex-io/cocomem great article! impmented this and got some benchmark"
+    }
+   ]
+  },
+  "clickhouse/musl": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "zX41ZdbW",
+     "url": "https://news.ycombinator.com/item?id=50861276",
+     "date": "2026-12-12T00:36:27Z",
+     "snippet": "I'm a big fan of the \"bring your own libc\" approach. Cosmopolitan Libc was always considered. However, today, for fully static builds of ClickHouse, we use a patched version of Musl. Musl does not work out of the box, as it requires replacing string functions (memcpy, etc), alloc"
+    }
+   ]
+  },
+  "beleon/rhci": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "rowbin",
+     "url": "https://news.ycombinator.com/item?id=50861074",
+     "date": "2026-12-12T00:08:55Z",
+     "snippet": "Same. I always loved the idea of using it, but never really had the right conditions to make use of it. Now with ai that changes. I use cosmocc to build rhci ( https://github.com/beleon/rhci ). Its a Haskell interpreter that runs everywhere thanks to cosmocc. Haskell environment "
+    }
+   ]
+  },
+  "fzakaria/rewindvm": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "lioeters",
+     "url": "https://news.ycombinator.com/item?id=50859619",
+     "date": "2026-12-11T21:36:00Z",
+     "snippet": "I love that this author is fired up these days, creating innovative projects and intriguing posts. The title is factually correct but a bit baity, I think QEMU is a wonderful thing that is worthy of respect. Rewind VM sounds pretty amazing too. https://github.com/fzakaria/rewindv"
+    }
+   ]
+  },
+  "minicut-official/skills": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "lliu56p",
+     "url": "https://news.ycombinator.com/item?id=50859501",
+     "date": "2026-12-11T21:27:17Z",
+     "snippet": "Hey HN, I’m Li, founder and dev behind MiniCut AI We're trying to make Minicut the FFmpeg for AI-generated media Here's a quick story on my thought process of iterating on a product in this competitive environment. Honestly, lots of emotional ups and downs in this short period of"
+    }
+   ]
+  },
+  "atelierforall/atelier3d": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "graine",
+     "url": "https://news.ycombinator.com/item?id=50856432",
+     "date": "2026-12-11T17:45:24Z",
+     "snippet": "Doubt many people will see this, but very excited on the value proposition/ability for people to duplicate monopolized proprietary software in certain industries in communal token efforts. see ethos: https://github.com/AtelierForAll/Atelier3d#ethos-read-this Still very much WIP, "
+    }
+   ]
+  },
+  "karpathy/mingpt": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "orbis-tertius",
+     "url": "https://news.ycombinator.com/item?id=50855899",
+     "date": "2026-12-11T17:08:40Z",
+     "snippet": "There's lots of great advice in the comments but just to add a few, and assuming you're interested in learning about LLMs: Videos: Let's build GPT from scratch, in code, spelled out [0] Books/Course: Sebastian Raschka, Build a Large Language Model from Scratch [1] Code: PyTorch t"
+    }
+   ]
+  },
+  "ertug/repocapsule": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "sparsesignal",
+     "url": "https://news.ycombinator.com/item?id=50853582",
+     "date": "2026-12-11T14:29:35Z",
+     "snippet": "Shameless plug: for private repos, I built a small local git server (HTTP) that stores repos as single encrypted files in a cloud folder you already sync (e.g. Dropbox). Every repo is on every machine and everything works offline. It also plays well with sandboxed agents. I use i"
+    }
+   ]
+  },
+  "faustinoaq/prompt2elf": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ben_w",
+     "url": "https://news.ycombinator.com/item?id=50852503",
+     "date": "2026-12-11T13:19:39Z",
+     "snippet": "> We are all using compilers and linkers and the like - so no, it does not do that very well otherwise the industry would have switched to that already. I mean, that's kinda the point I'm making. It doesn't help. > Is there a link to something that given input in English form pro"
+    }
+   ]
+  },
+  "abundantfrontier/e2m": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ben_w",
+     "url": "https://news.ycombinator.com/item?id=50852503",
+     "date": "2026-12-11T13:19:39Z",
+     "snippet": "> We are all using compilers and linkers and the like - so no, it does not do that very well otherwise the industry would have switched to that already. I mean, that's kinda the point I'm making. It doesn't help. > Is there a link to something that given input in English form pro"
+    }
+   ]
+  },
+  "sanketkalwar/prompttobinaryexecutable": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ben_w",
+     "url": "https://news.ycombinator.com/item?id=50852503",
+     "date": "2026-12-11T13:19:39Z",
+     "snippet": "> We are all using compilers and linkers and the like - so no, it does not do that very well otherwise the industry would have switched to that already. I mean, that's kinda the point I'm making. It doesn't help. > Is there a link to something that given input in English form pro"
+    }
+   ]
+  },
+  "askpext/fsproof": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "askadityapandey",
+     "url": "https://news.ycombinator.com/item?id=50851560",
+     "date": "2026-12-11T11:30:48Z",
+     "snippet": "try it :) https://github.com/askpext/fsproof"
+    }
+   ]
+  },
+  "notune/android_transcribe_app": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "taegee",
+     "url": "https://news.ycombinator.com/item?id=50850311",
+     "date": "2026-12-11T08:45:04Z",
+     "snippet": "I just tried it and it works but I don't get the use case when I manually have to copy paste the results to the destination. There's already a transcribe app that utilizes Handy's transcribe.cpp engine. https://github.com/notune/android_transcribe_app It can directly hook into th"
+    }
+   ]
+  },
+  "futo-org/android-keyboard": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "taegee",
+     "url": "https://news.ycombinator.com/item?id=50850311",
+     "date": "2026-12-11T08:45:04Z",
+     "snippet": "I just tried it and it works but I don't get the use case when I manually have to copy paste the results to the destination. There's already a transcribe app that utilizes Handy's transcribe.cpp engine. https://github.com/notune/android_transcribe_app It can directly hook into th"
+    }
+   ]
+  },
+  "yaschet/verto": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "yaschett",
+     "url": "https://news.ycombinator.com/item?id=50860759",
+     "date": "2026-12-11T23:28:39.000Z",
+     "snippet": "Location: Rabat, Morocco (UTC+0) Remote: Yes. I can work UK/EU hours or cover the full US Eastern day (9 to 5 ET is 2 to 10 pm here). Willing to relocate: Yes (I'd need visa sponsorship) Technologies: TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Supabase, LLMs (OpenAI"
+    }
+   ]
+  },
+  "justdashboard/just-dashboard": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:JustDashboard@mastodon.social",
+     "url": "https://mastodon.social/@JustDashboard/117768653529709616",
+     "date": "2026-12-11T16:37:22.000Z",
+     "snippet": "Files in Just Dashboard now deletes to a Trash, and every save from the dashboard keeps the version it replaced, with a diff and a restore. Setup is also tested on 24 Linux distributions now. https:// github.com/JustDashboard/Just- Dashboard # selfhosted # linux # homelab (Writte"
+    }
+   ]
+  },
+  "justdashboard/just-": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:JustDashboard@mastodon.social",
+     "url": "https://mastodon.social/@JustDashboard/117768653529709616",
+     "date": "2026-12-11T16:37:22.000Z",
+     "snippet": "Files in Just Dashboard now deletes to a Trash, and every save from the dashboard keeps the version it replaced, with a diff and a restore. Setup is also tested on 24 Linux distributions now. https:// github.com/JustDashboard/Just- Dashboard # selfhosted # linux # homelab (Writte"
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -175604,23 +175956,24 @@
   "50655664": 1796849355946,
   "50656763": 1796980370383,
   "50657957": 1796980370941,
-  "50685061": 1796980370328,
-  "50697631": 1796980370694,
-  "50716605": 1796980370427,
-  "50716606": 1796980370276,
-  "50734479": 1796980370250,
-  "50750281": 1796980371007,
+  "50685061": 1797054641004,
+  "50697631": 1797054641901,
+  "50716605": 1797054641264,
+  "50716606": 1797054641038,
+  "50734479": 1797054640914,
+  "50750281": 1797054641760,
   "50773852": 1796849356834,
-  "50796504": 1796980371418,
-  "50797973": 1796980370533,
-  "50798828": 1796980370637,
-  "50805617": 1796980371112,
-  "50808369": 1796980370708,
-  "50808749": 1796980371260,
-  "50820868": 1796980370726,
-  "50822944": 1796980370937,
-  "50826155": 1796980371446,
-  "50835699": 1796980371167,
-  "50840177": 1796980370851
+  "50796504": 1797054641853,
+  "50797973": 1797054641634,
+  "50798828": 1797054641182,
+  "50805617": 1797054642749,
+  "50808369": 1797054641279,
+  "50808749": 1797054642037,
+  "50820868": 1797054641325,
+  "50822944": 1797054642054,
+  "50826155": 1797054642104,
+  "50835699": 1797054641648,
+  "50840177": 1797054641393,
+  "50854831": 1797054640980
  }
 }
