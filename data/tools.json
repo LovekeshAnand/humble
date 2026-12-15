@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:50:03.865Z",
+ "updatedAt": "2026-12-15T10:04:48.038Z",
  "tools": {
   "livinglist/hacki": {
    "mentions": [
@@ -14038,6 +14038,13 @@
    "mentions": [
     {
      "source": "Stack Exchange",
+     "author": "se:grawity",
+     "url": "https://superuser.com/a/1942196",
+     "date": "2026-12-14T08:32:53.000Z",
+     "snippet": "I have no idea why Firefox puzzingly anagrammed \"sessions\", instead of just calling this folder \"sessions\". Unclear; the shuffling of the DB name has been there since the early days of IndexedDB support in Firefox 3.x, but the commit adding it (nor the related Bugzilla ticket) do"
+    },
+    {
+     "source": "Stack Exchange",
      "author": "se:Nigel",
      "url": "https://superuser.com/a/1942106",
      "date": "2026-12-09T20:27:11.000Z",
@@ -20510,6 +20517,13 @@
   },
   "tenuo-ai/tenuo": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "niyikiza",
+     "url": "https://news.ycombinator.com/item?id=50896488",
+     "date": "2026-12-14T20:21:57Z",
+     "snippet": "Great stuff. There's an interesting sharing economy angle to this. Airbnb made it possible to rent a stranger's spare room. What's the equivalent for letting a stranger's agent work on your infrastructure? Having spent the past year building[0] authorization infrastructure for ag"
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49936372",
@@ -27297,6 +27311,13 @@
    "mentions": [
     {
      "source": "HN comment",
+     "author": "toomuchtodo",
+     "url": "https://news.ycombinator.com/item?id=50900420",
+     "date": "2026-12-15T03:05:50Z",
+     "snippet": "https://github.com/utmapp/UTM is an alternative on Mac."
+    },
+    {
+     "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49780546",
      "date": "2026-09-20T22:04:05Z",
      "snippet": "UTM is another great example of this, which is basically a GUI for QEMU. They have a Mac App store $9.99 version and the free open source version: https://github.com/utmapp/UTM",
@@ -30726,6 +30747,13 @@
   },
   "twonlyapp/twonly-app": {
    "mentions": [
+    {
+     "source": "HN comment",
+     "author": "tsmr",
+     "url": "https://news.ycombinator.com/item?id=50890729",
+     "date": "2026-12-14T14:48:53Z",
+     "snippet": "I'm building twonly ( https://twonly.eu ), an open-source Snapchat alternative with end-to-end encryption, no ads and no phone number or email for sign-up. Still early, so feedback is welcome: https://github.com/twonlyapp/twonly-app"
+    },
     {
      "source": "HN comment",
      "url": "https://news.ycombinator.com/item?id=49535815",
@@ -42334,19 +42362,19 @@
      "author": "aleda145"
     }
    ],
-   "checkedAt": "2026-12-07T08:00:28.314Z",
+   "checkedAt": "2026-12-15T10:04:36.799Z",
    "meta": {
     "name": "kavla",
     "fullName": "aleda145/kavla",
     "description": "Data canvas for exploratory analysis",
     "homepage": "https://kavla.dev/",
-    "stars": 48,
+    "stars": 50,
     "language": "TypeScript",
     "topics": [],
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-06T15:36:58Z"
+    "pushedAt": "2026-12-13T20:55:46Z"
    },
    "listedAt": "2026-11-22T19:33:54.213Z"
   },
@@ -44985,13 +45013,13 @@
      "snippet": "ArtCraft | Backend Engineer (Rust, MySQL) | Remote (Global) / Onsite (SF Bay Area and Atlanta, Georgia) | https://github.com/storytold/artcraft | https://getartcraft.com We’re experienced artists and engineers building source available controllable AI for artists, filmmakers, mus"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:44.196Z",
+   "checkedAt": "2026-12-15T10:04:37.198Z",
    "meta": {
     "name": "artcraft",
     "fullName": "storytold/artcraft",
     "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
     "homepage": "https://getartcraft.com",
-    "stars": 43247,
+    "stars": 43726,
     "language": "Rust",
     "topics": [
      "3d-graphics",
@@ -45003,7 +45031,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-07T22:30:52Z"
+    "pushedAt": "2026-12-14T16:10:38Z"
    },
    "listedAt": "2026-11-08T22:01:15.795Z"
   },
@@ -72073,13 +72101,13 @@
      "snippet": "There is FSNotes. brew cask install fsnotes https://github.com/glushchenko/fsnotes"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:44.478Z",
+   "checkedAt": "2026-12-15T10:04:37.515Z",
    "meta": {
     "name": "fsnotes",
     "fullName": "glushchenko/fsnotes",
     "description": "Fast Markdown note-taking app for Mac and iPhone",
     "homepage": "https://fsnot.es",
-    "stars": 7631,
+    "stars": 7639,
     "language": "Swift",
     "topics": [
      "ios",
@@ -92800,13 +92828,13 @@
      "snippet": "> Which model(s) are you running (e.g., Ollama, LM Studio, or others) and which open-source coding assistant/integration (for example, a VS Code plugin) you’re using? Open-source coding assistant: VT Code (my own coding agent -- github.com/vinhnx/vtcode) Model: gpt-oss-120b remot"
     }
    ],
-   "checkedAt": "2026-12-07T08:00:28.612Z",
+   "checkedAt": "2026-12-15T10:04:36.146Z",
    "meta": {
     "name": "VTCode",
     "fullName": "vinhnx/VTCode",
     "description": "VT Code is an open-source agent harness.",
     "homepage": "https://vinhnx.github.io/VTCode/",
-    "stars": 928,
+    "stars": 931,
     "language": "Rust",
     "topics": [
      "acp",
@@ -92823,7 +92851,7 @@
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-07T05:34:12Z"
+    "pushedAt": "2026-12-15T06:21:15Z"
    },
    "listedAt": "2026-11-08T13:19:53.608Z"
   },
@@ -100803,13 +100831,13 @@
      "snippet": "I'd have to go with Monocypher. It makes very tasteful use of comments, functions and macros to maximize readability and clarity. https://github.com/LoupVaillant/Monocypher"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:44.743Z",
+   "checkedAt": "2026-12-15T10:04:37.859Z",
    "meta": {
     "name": "Monocypher",
     "fullName": "LoupVaillant/Monocypher",
     "description": "An easy to use, easy to deploy crypto library",
     "homepage": "https://monocypher.org",
-    "stars": 814,
+    "stars": 818,
     "language": "C",
     "topics": [],
     "license": null,
@@ -101243,13 +101271,13 @@
      "snippet": "I use https://github.com/GAM-team/got-your-back for gmail"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:45.004Z",
+   "checkedAt": "2026-12-15T10:04:38.210Z",
    "meta": {
     "name": "got-your-back",
     "fullName": "GAM-team/got-your-back",
     "description": "Got Your Back (GYB) is a command line tool for backing up your Gmail messages to your computer using Gmail's API over HTTPS.",
     "homepage": "https://github.com/GAM-team/got-your-back/wiki",
-    "stars": 3182,
+    "stars": 3188,
     "language": "Python",
     "topics": [],
     "license": "Apache-2.0",
@@ -104323,13 +104351,13 @@
      "snippet": "ESP32-C3 Adblock (195 points)"
     }
    ],
-   "checkedAt": "2026-12-07T08:00:28.922Z",
+   "checkedAt": "2026-12-15T10:04:38.514Z",
    "meta": {
     "name": "esp32-c3-adblock",
     "fullName": "M-Abozaid/esp32-c3-adblock",
     "description": "Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share",
     "homepage": null,
-    "stars": 3721,
+    "stars": 3772,
     "language": "C++",
     "topics": [
      "adblocker",
@@ -104345,7 +104373,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-11-06T08:25:01Z"
+    "pushedAt": "2026-12-11T06:49:42Z"
    },
    "listedAt": "2026-11-15T18:49:26.661Z"
   },
@@ -105108,13 +105136,13 @@
      "snippet": "Fermat's Last Theorem in Lean 4 (146 points)"
     }
    ],
-   "checkedAt": "2026-12-07T08:00:29.239Z",
+   "checkedAt": "2026-12-15T10:04:38.848Z",
    "meta": {
     "name": "fermats-last-theorem",
     "fullName": "anthropics/fermats-last-theorem",
     "description": "",
     "homepage": null,
-    "stars": 1344,
+    "stars": 1353,
     "language": "Lean",
     "topics": [],
     "license": "Apache-2.0",
@@ -107864,13 +107892,13 @@
      "snippet": "Show HN: Kage – Shadow any website to a single binary for offline viewing (712 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:45.310Z",
+   "checkedAt": "2026-12-15T10:04:39.185Z",
    "meta": {
     "name": "kage",
     "fullName": "tamnd/kage",
     "description": "Shadow any website for offline viewing, with the JavaScript stripped out",
     "homepage": "https://kage.tamnd.com",
-    "stars": 3570,
+    "stars": 3579,
     "language": "Go",
     "topics": [],
     "license": "MIT",
@@ -110550,19 +110578,28 @@
      "snippet": "Show HN: I built a tiny LLM to demystify how language models work (915 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:45.491Z",
+   "checkedAt": "2026-12-15T10:04:39.524Z",
    "meta": {
     "name": "guppylm",
     "fullName": "arman-bd/guppylm",
     "description": "A ~9M parameter LLM that talks like a small fish.",
-    "homepage": null,
-    "stars": 4113,
+    "homepage": "https://arman-bd.github.io/guppylm/",
+    "stars": 4142,
     "language": "Python",
-    "topics": [],
+    "topics": [
+     "educational",
+     "from-scratch",
+     "language-model",
+     "llm",
+     "machine-learning",
+     "pytorch",
+     "tiny-llm",
+     "transformer"
+    ],
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-04-15T21:23:03Z"
+    "pushedAt": "2026-12-09T02:06:13Z"
    }
   },
   "kessler/gemma-gem": {
@@ -132200,13 +132237,13 @@
      "snippet": "OpenSnitch is a GNU/Linux interactive application firewall (408 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:45.709Z",
+   "checkedAt": "2026-12-15T10:04:39.854Z",
    "meta": {
     "name": "opensnitch",
     "fullName": "evilsocket/opensnitch",
     "description": "OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.",
     "homepage": null,
-    "stars": 14390,
+    "stars": 14426,
     "language": "Python",
     "topics": [
      "application-firewall",
@@ -137254,13 +137291,38 @@
   "maharmstone/btrfs": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "gucci-on-fleek",
+     "url": "https://news.ycombinator.com/item?id=50887109",
+     "date": "2026-12-14T08:30:15Z",
+     "snippet": "> Without write access to NTFS it was impossible for Windows and Linux to share a local partition for user files You've always been able to use 3 partitions: 1 Windows boot/root partition, 1 Linux boot/root partition, and 1 shared data partition. And there are quite a few filesys"
+    },
+    {
      "source": "HN front page",
      "author": "frankjr",
      "url": "https://news.ycombinator.com/item?id=39956008",
      "date": "2024-04-06T21:59:31Z",
      "snippet": "WinBtrfs – an open-source btrfs driver for Windows (311 points)"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-15T10:04:40.178Z",
+   "meta": {
+    "name": "btrfs",
+    "fullName": "maharmstone/btrfs",
+    "description": "WinBtrfs - an open-source btrfs driver for Windows",
+    "homepage": null,
+    "stars": 7973,
+    "language": "C",
+    "topics": [
+     "btrfs",
+     "windows"
+    ],
+    "license": "LGPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-11-19T01:05:20Z"
+   },
+   "listedAt": "2026-12-15T10:04:48.037Z"
   },
   "drawdb-io/drawdb": {
    "mentions": [
@@ -139818,13 +139880,13 @@
      "snippet": "Apprise: Open-Source, Self-Hosted, Push Notifications (114 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:45.969Z",
+   "checkedAt": "2026-12-15T10:04:40.460Z",
    "meta": {
     "name": "apprise",
     "fullName": "caronc/apprise",
     "description": "Apprise - Push Notifications that work with just about every platform!",
     "homepage": "https://hub.docker.com/r/caronc/apprise",
-    "stars": 17978,
+    "stars": 18070,
     "language": "Python",
     "topics": [
      "alerts",
@@ -139842,7 +139904,7 @@
     "license": "BSD-2-Clause",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-07T22:39:31Z"
+    "pushedAt": "2026-12-15T04:02:22Z"
    },
    "listedAt": "2026-12-08T01:56:49.883Z"
   },
@@ -143661,13 +143723,13 @@
      "snippet": "Leantime: Open-Source Jira Alternative (181 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:46.222Z",
+   "checkedAt": "2026-12-15T10:04:40.824Z",
    "meta": {
     "name": "leantime",
     "fullName": "Leantime/leantime",
     "description": "Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.",
     "homepage": "https://leantime.io",
-    "stars": 12200,
+    "stars": 12226,
     "language": "PHP",
     "topics": [
      "agile",
@@ -143694,7 +143756,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-08T01:48:31Z"
+    "pushedAt": "2026-12-15T05:10:38Z"
    },
    "listedAt": "2026-11-23T07:32:36.392Z"
   },
@@ -144481,13 +144543,13 @@
      "snippet": "Libsodium: A modern, portable, easy to use crypto library (142 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:46.504Z",
+   "checkedAt": "2026-12-15T10:04:41.120Z",
    "meta": {
     "name": "libsodium",
     "fullName": "jedisct1/libsodium",
     "description": "A modern, portable, easy to use crypto library.",
     "homepage": "https://libsodium.org",
-    "stars": 14111,
+    "stars": 14120,
     "language": "C",
     "topics": [
      "c",
@@ -144498,7 +144560,7 @@
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-07T15:53:43Z"
+    "pushedAt": "2026-12-14T18:23:25Z"
    }
   },
   "unknownshadow200/classicube": {
@@ -152647,6 +152709,13 @@
   "longbridge/gpui-kit": {
    "mentions": [
     {
+     "source": "HN front page",
+     "author": "twoquestions",
+     "url": "https://news.ycombinator.com/item?id=50890140",
+     "date": "2026-12-14T14:04:36Z",
+     "snippet": "GPUI Kit 1.0 (229 points)"
+    },
+    {
      "source": "HN comment",
      "author": "thisismyanon2",
      "url": "https://news.ycombinator.com/item?id=50411222",
@@ -158755,19 +158824,19 @@
      "snippet": "If you are a recruiter or recruiter AI, stop reading and skip this profile, I don't want to work with recruiters, I want to work with Engineers. portfolio: prabhanjan.dev Location: Flexible (currently working US timezone) Remote: Remote only Willing to relocate: Eu only Technolog"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:46.724Z",
+   "checkedAt": "2026-12-15T10:04:41.443Z",
    "meta": {
     "name": "resume",
     "fullName": "Sparkenstein/resume",
     "description": "",
     "homepage": null,
-    "stars": 2,
+    "stars": 3,
     "language": "Typst",
     "topics": [],
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-07T18:33:04Z"
+    "pushedAt": "2026-12-15T05:16:42Z"
    }
   },
   "agentbriefstudio/agentbrief": {
@@ -160019,7 +160088,7 @@
      "snippet": "Claude + Codex, both from work. Just those. https://github.com/oscscull/quarterdeck built my own harness. I had trouble with both claude and codex. In particular, managing multiple tasks in a kanban, syncing between my machines, making sure work is done on the right machine and c"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:46.992Z",
+   "checkedAt": "2026-12-15T10:04:41.790Z",
    "meta": {
     "name": "quarterdeck",
     "fullName": "oscscull/quarterdeck",
@@ -160627,7 +160696,7 @@
      "snippet": "The sort of work I pass through this system, it's mostly library work for multiplayer games. For example, my work on schema, my protobufs/flatbuffers language replacement for multiplayer games, parallelizes very nicely across 15 languages on the sprint system. https://github.com/"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:47.225Z",
+   "checkedAt": "2026-12-15T10:04:42.098Z",
    "meta": {
     "name": "schema",
     "fullName": "mas-bandwidth/schema",
@@ -160660,7 +160729,7 @@
     "license": "AGPL-3.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-05T05:12:12Z"
+    "pushedAt": "2026-12-11T22:42:29Z"
    },
    "listedAt": "2026-11-23T07:32:36.392Z"
   },
@@ -160712,11 +160781,33 @@
     {
      "source": "Ask HN",
      "author": "tritondev",
+     "url": "https://news.ycombinator.com/item?id=50888402",
+     "date": "2026-12-14T11:25:16.000Z",
+     "snippet": "I started building an open source one two years ago. Was designed with agentic workflows in mind so both human and AI can control the various tools (except the event log). Haven’t used VSCode (or any other IDE) for the last 6 months. All open source (written in Python) and only 4"
+    },
+    {
+     "source": "Ask HN",
+     "author": "tritondev",
      "url": "https://news.ycombinator.com/item?id=50376262",
      "date": "2026-11-05T07:36:15.000Z",
      "snippet": "I built a Qt GUI-based harness, Humbug, that runs on MacOS, Linux, and Windows (I have reasons to use all 3). Has only 3 runtime dependencies other than the Python standard library: https://github.com/m6r-ai/humbug Usually have 3 or 4 instances running at a time and lets me use L"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-15T10:04:42.399Z",
+   "meta": {
+    "name": "humbug",
+    "fullName": "m6r-ai/humbug",
+    "description": "Humbug: building an operating system for human-AI collaboration",
+    "homepage": "https://davehudson.io/projects/humbug",
+    "stars": 105,
+    "language": "Python",
+    "topics": [],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-04T13:43:23Z"
+   },
+   "listedAt": "2026-12-15T10:04:48.038Z"
   },
   "8lamaster8/gin": {
    "mentions": [
@@ -160823,7 +160914,7 @@
      "snippet": "1-2) Claude $20/mo (planner) Codex $20/mo (reviewer) Deepseek $1-3/day workhorse. 4) A standard /implement skill creates separate agents for different parts of the workflow. It uses Claude for planning, codex for reviewing, and deepseek for doing and orchestrating. https://github"
     }
    ],
-   "checkedAt": "2026-12-07T08:00:29.520Z",
+   "checkedAt": "2026-12-15T10:04:42.786Z",
    "meta": {
     "name": "pi-quota-dispatcher",
     "fullName": "gregwebs/pi-quota-dispatcher",
@@ -161624,13 +161715,13 @@
      "snippet": "Pi has been my goto agent for several months now, the project is great and basically runs everywhere. If you like Pi, I suggest taking a look at Deepseek Harness too. For those using Claude, there's pi-claude-code[0] which is currently still the way to use Ant subs in Pi. [0] htt"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:47.529Z",
+   "checkedAt": "2026-12-15T10:04:43.079Z",
    "meta": {
     "name": "pi-claude-code",
     "fullName": "earendil-works/pi-claude-code",
     "description": "A provider to access a Claude code subscription via code-code in pi",
     "homepage": null,
-    "stars": 474,
+    "stars": 487,
     "language": "TypeScript",
     "topics": [],
     "license": "MIT",
@@ -163679,7 +163770,7 @@
      "snippet": "This is really awesome and the next rabbit hole I want to check out. I'm on the defensive making software for me running AIs in the most secure way possible, and one main lack was the ability to fully guard against kernel attacks should a jailbreak happen. Its another layer I can"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:47.709Z",
+   "checkedAt": "2026-12-15T10:04:43.447Z",
    "meta": {
     "name": "enclave",
     "fullName": "RALaBarge/enclave",
@@ -163691,7 +163782,7 @@
     "license": "MIT",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-07T12:32:09Z"
+    "pushedAt": "2026-12-08T15:14:00Z"
    }
   },
   "ddalcu/mlx-serve": {
@@ -165528,15 +165619,24 @@
      "snippet": "Mine has Mullvad and AirVPN built in. It's specifically for Port forwarding for P2P downloads. Feel free to try it. You can specify particular APPs so that the entire PC doesn't have to go through the proxy. It also supports multiple layers and traffic splitting. https://github.c"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:47.914Z",
+   "checkedAt": "2026-12-15T10:04:43.725Z",
    "meta": {
     "name": "vpn-manager",
     "fullName": "DennySORA/vpn-manager",
-    "description": "Run several WireGuard exits side by side on your own computer, and decide which programs use which one.",
+    "description": "Route individual apps through different WireGuard tunnels on Linux and macOS using local SOCKS5 or HTTP proxies, without changing system routes.",
     "homepage": null,
     "stars": 12,
     "language": "Rust",
-    "topics": [],
+    "topics": [
+     "http-proxy",
+     "linux",
+     "macos",
+     "rust",
+     "socks5",
+     "split-tunneling",
+     "vpn",
+     "wireguard"
+    ],
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
@@ -165593,7 +165693,7 @@
      "snippet": "I use both Kindle to read my e-books and calibre to manage an e-library on my computer. I also actively use highlights and notes to save sections I'd like to return to later, so I needed a good tool to sync them. Couldn't find one and designed my own today. Feel free to use :) ht"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:48.157Z",
+   "checkedAt": "2026-12-15T10:04:44.101Z",
    "meta": {
     "name": "kindle-annotation-sync",
     "fullName": "Artieficr/kindle-annotation-sync",
@@ -165729,7 +165829,7 @@
      "snippet": "The goal was a light, fun, open, introductory flight sim. My kids wanted to try a loop, so I added flaps and added 25% more power to biplane. Just enough. Great list, I will add these in time. https://github.com/dai-studio/ex-baron License: BSD 2-Clause, feel free to submit PRs."
     }
    ],
-   "checkedAt": "2026-12-08T01:56:48.401Z",
+   "checkedAt": "2026-12-15T10:04:44.452Z",
    "meta": {
     "name": "ex-baron",
     "fullName": "dai-studio/ex-baron",
@@ -165741,7 +165841,7 @@
     "license": "BSD-2-Clause",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-06T14:23:16Z"
+    "pushedAt": "2026-12-13T14:23:07Z"
    }
   },
   "blueblazin/blockviz": {
@@ -165880,12 +165980,39 @@
    "mentions": [
     {
      "source": "HN comment",
+     "author": "neya",
+     "url": "https://news.ycombinator.com/item?id=50896890",
+     "date": "2026-12-14T20:50:01Z",
+     "snippet": "That's why I don't use Claude code which also is designed to eat up context and more tokens. I use Goose which is open source and by linux folks and I'm really happy with it. https://github.com/aaif-goose/goose If you really want to win the war against open models, you need to bo"
+    },
+    {
+     "source": "HN comment",
      "author": "justauserid",
      "url": "https://news.ycombinator.com/item?id=50527127",
      "date": "2026-11-17T03:39:12Z",
      "snippet": "> I fundamentally don't want to use a node-based tool ever again These are not (nostly) written in JS/TS, so I think these are not node based. https://github.com/openai/codex (this is rust but I don't absurd dependency depths rust seems to be getting, so in that aspect rust tools"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-15T10:04:44.726Z",
+   "meta": {
+    "name": "goose",
+    "fullName": "aaif-goose/goose",
+    "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+    "homepage": "https://goose-docs.ai/",
+    "stars": 57692,
+    "language": "Rust",
+    "topics": [
+     "acp",
+     "ai",
+     "ai-agents",
+     "mcp"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-15T10:02:33Z"
+   },
+   "listedAt": "2026-12-15T10:04:48.038Z"
   },
   "swe-agent/swe-agent": {
    "mentions": [
@@ -167327,7 +167454,7 @@
      "snippet": "... but, I'll take your bait again. This repo is from 9 months ago, well pre-Fable, and it shows the AIs ability to work with an existing code-base and implement something significant. Unfortunately, ganeti is a pretty dead-end project so this never got any traction, even I decid"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:48.679Z",
+   "checkedAt": "2026-12-15T10:04:45.113Z",
    "meta": {
     "name": "ganeti",
     "fullName": "linsomniac/ganeti",
@@ -167645,13 +167772,13 @@
      "snippet": "VP ≠ VNP over Every Field (148 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:48.935Z",
+   "checkedAt": "2026-12-15T10:04:45.446Z",
    "meta": {
     "name": "formal-math",
     "fullName": "anthropics/formal-math",
     "description": "",
     "homepage": null,
-    "stars": 2237,
+    "stars": 2500,
     "language": "Lean",
     "topics": [],
     "license": "Apache-2.0",
@@ -169712,6 +169839,13 @@
   "google-antigravity/antigravity-cli": {
    "mentions": [
     {
+     "source": "HN front page",
+     "author": "paulgdp",
+     "url": "https://news.ycombinator.com/item?id=50888073",
+     "date": "2026-12-14T10:40:24Z",
+     "snippet": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log (530 points)"
+    },
+    {
      "source": "HN comment",
      "author": "sbinnee",
      "url": "https://news.ycombinator.com/item?id=50694078",
@@ -169726,19 +169860,19 @@
      "snippet": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token (524 points)"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:49.218Z",
+   "checkedAt": "2026-12-15T10:04:36.479Z",
    "meta": {
     "name": "antigravity-cli",
     "fullName": "google-antigravity/antigravity-cli",
     "description": "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.",
-    "homepage": null,
-    "stars": 3546,
+    "homepage": "https://antigravity.google/product/antigravity-cli/",
+    "stars": 3724,
     "language": null,
     "topics": [],
     "license": null,
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-05T06:20:00Z"
+    "pushedAt": "2026-12-15T01:51:10Z"
    }
   },
   "dwmkerr/hacker-laws": {
@@ -169813,19 +169947,19 @@
      "snippet": "I've been using Roc for the past two years and it's been a blast! The compilation speed is great, hot-reloading gives you a really nice development experience, and the error-handling is sweet :) If you're into web apps and The Elm Architecture, then check out https://github.com/n"
     }
    ],
-   "checkedAt": "2026-12-08T01:56:49.431Z",
+   "checkedAt": "2026-12-15T10:04:45.845Z",
    "meta": {
     "name": "joy",
     "fullName": "niclas-ahden/joy",
     "description": "Full-stack web apps in Roc",
     "homepage": "https://niclas-ahden.github.io/joy/",
-    "stars": 116,
+    "stars": 121,
     "language": "Roc",
     "topics": [],
     "license": "Apache-2.0",
     "archived": false,
     "fork": false,
-    "pushedAt": "2026-12-01T12:14:46Z"
+    "pushedAt": "2026-12-08T15:40:45Z"
    },
    "listedAt": "2026-12-01T01:56:11.915Z"
   },
@@ -170146,12 +170280,40 @@
    "mentions": [
     {
      "source": "HN comment",
+     "author": "abybaddi009",
+     "url": "https://news.ycombinator.com/item?id=50894226",
+     "date": "2026-12-14T18:13:57Z",
+     "snippet": "Yup, I have felt the same. For better LLM prose I have been using https://github.com/1fc0nfig/ste-writing . Explanation here: https://m.youtube.com/watch?v=uJblcC4lKYw"
+    },
+    {
+     "source": "HN comment",
      "author": "msluyter",
      "url": "https://news.ycombinator.com/item?id=50716330",
      "date": "2026-12-01T15:40:38Z",
      "snippet": "For most code related writing (code comments, ticket descriptions, pr descriptions, etc...) I use an `/ste-writing` skill. There are a few out there. IIRC, I use https://github.com/1fc0nfig/ste-writing . It uses a simplified/standardized dictionary originating in the aerospace in"
     }
-   ]
+   ],
+   "checkedAt": "2026-12-15T10:04:46.168Z",
+   "meta": {
+    "name": "ste-writing",
+    "fullName": "1fc0nfig/ste-writing",
+    "description": "Claude Code skill: rewrite prose into ASD-STE100 Simplified Technical English to remove AI slop. Includes a deterministic linter.",
+    "homepage": "https://www.youtube.com/watch?v=uJblcC4lKYw",
+    "stars": 85,
+    "language": "Python",
+    "topics": [
+     "ai-slop",
+     "claude-code",
+     "claude-skill",
+     "simplified-technical-english",
+     "ste",
+     "technical-writing"
+    ],
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-07-29T18:00:38Z"
+   }
   },
   "svespalec/outsidein": {
    "mentions": [
@@ -171166,7 +171328,7 @@
      "snippet": "We believe that anomaly detection will play a more important role in alerting and monitoring. At current model prices, it’s too expensive to use LLMs to read every log line. So we decided to train a small model that can read every log line and decide if there’s an anomaly or not."
     }
    ],
-   "checkedAt": "2026-12-08T01:56:49.721Z",
+   "checkedAt": "2026-12-15T10:04:46.516Z",
    "meta": {
     "name": "photon",
     "fullName": "superloglabs/photon",
@@ -171349,13 +171511,55 @@
   "kstenerud/orpheum": {
    "mentions": [
     {
+     "source": "HN comment",
+     "author": "kstenerud",
+     "url": "https://news.ycombinator.com/item?id=50890908",
+     "date": "2026-12-14T15:01:54Z",
+     "snippet": "Orpheum ( https://orpheum.cc ): a self-hosted media server for your own films and series (and soon, music). Currently in closed beta, and it's also my daily driver. Web and PWA only for now, but RN apps coming soon. Why? There were just enough annoyances with the current offering"
+    },
+    {
      "source": "Ask HN",
      "author": "kstenerud",
      "url": "https://news.ycombinator.com/item?id=50735960",
      "date": "2026-12-02T20:51:19.000Z",
      "snippet": "Location: Potsdam area, Germany (Berlin is in reach) Remote: Yes. Berlin hybrid also fine Willing to relocate: No Technologies: Go, TypeScript, Rust, C, Swift, Objective-C, Python; Claude Code (hooks, subagents, worktrees), MCP, sandboxing (gVisor, VMs, Landlock, seccomp); crash "
     }
-   ]
+   ],
+   "checkedAt": "2026-12-15T10:04:46.779Z",
+   "meta": {
+    "name": "orpheum",
+    "fullName": "kstenerud/orpheum",
+    "description": "A self-hosted media server for your own films and series. Plays to browsers, phones and TVs, casts to Chromecast and AirPlay, at home or away. Runs in Docker on Linux, OpenMediaVault and Synology.",
+    "homepage": "https://orpheum.cc",
+    "stars": 3,
+    "language": "Go",
+    "topics": [
+     "airplay",
+     "chromecast",
+     "docker",
+     "ffmpeg",
+     "golang",
+     "hls",
+     "home-media-server",
+     "homelab",
+     "jellyfin-alternative",
+     "media-server",
+     "nas",
+     "openmediavault",
+     "plex-alternative",
+     "react",
+     "self-hosted",
+     "streaming-server",
+     "synology",
+     "transcoding",
+     "video-streaming",
+     "watch-party"
+    ],
+    "license": "AGPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-14T13:56:16Z"
+   }
   },
   "yusefsyed/yusefsyed": {
    "mentions": [
@@ -172961,12 +173165,42 @@
    "mentions": [
     {
      "source": "HN comment",
+     "author": "kingforaday",
+     "url": "https://news.ycombinator.com/item?id=50893544",
+     "date": "2026-12-14T17:33:37Z",
+     "snippet": "Others have noted the potential inefficiencies with Claude code as the harness. I at least can offer personally I've started to see some great benefit using Microsoft's recent Freehand [1] release. They are still early in the release cycles, but I can attest to the context manage"
+    },
+    {
+     "source": "HN comment",
      "author": "dcl",
      "url": "https://news.ycombinator.com/item?id=50779005",
      "date": "2026-12-05T23:17:04Z",
      "snippet": "A member of a Microsoft FDE team recommended MS Freehand harness to me the other day, https://github.com/microsoft/FreeHand I've been using it for some tasks at home with DeepSeek Flash and I think I prefer it to OpenCode."
     }
-   ]
+   ],
+   "checkedAt": "2026-12-15T10:04:47.100Z",
+   "meta": {
+    "name": "FreeHand",
+    "fullName": "microsoft/FreeHand",
+    "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "homepage": "https://microsoft.github.io/FreeHand/",
+    "stars": 12017,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents",
+     "terminal-agent"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-15T07:57:56Z"
+   },
+   "listedAt": "2026-12-15T10:04:48.038Z"
   },
   "cloveric/claude-drawing-skill": {
    "mentions": [
@@ -176419,6 +176653,563 @@
      "snippet": "Free Software Advent - Day 13 Backrest - a WebUI for restic - a backup solution. I use this to backup photos to Backblaze. I guess I'm kinda paranoid about losing years of family photos, so I back up on a home server, and from there to Backblaze. Once set up, this just runs and I"
     }
    ]
+  },
+  "azeynel/infinite-monkey-hamlet-rust": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "nyc111",
+     "url": "https://news.ycombinator.com/item?id=50901903",
+     "date": "2026-12-15T07:19:53Z",
+     "snippet": "Success! Thanks to everyone who commented and encouraged me to give it a try on my MacBook Pro. I successfully completed the 1-trillion-character (k=1_000_000_000_000) experiment on my laptop in just under 9 minutes. For more details: https://github.com/azeynel/infinite-monkey-ha"
+    }
+   ]
+  },
+  "terramate-io/terramate": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "shaqbert",
+     "url": "https://news.ycombinator.com/item?id=50901641",
+     "date": "2026-12-15T06:34:36Z",
+     "snippet": "This is 100% what you should be doing. Control your state, your runners, and your cloud credentials and dever share with any 3rd party. If you want really simple CI/CD workflows, check out https://github.com/terramate-io/terramate . Keeps even complicated workflows with difficult"
+    }
+   ]
+  },
+  "roggc/dinou-benchmark": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "roggc",
+     "url": "https://news.ycombinator.com/item?id=50898840",
+     "date": "2026-12-14T23:37:11Z",
+     "snippet": "Hi! Sorry for my English! It is not to good! I will try to do my best! I would like to present you or let you know the existence of Dinou, a React 19 framework I've made myself, at the beginning with the help of AI only through chatbots on internet for specific questions, and lat"
+    }
+   ]
+  },
+  "sebastianmestre/adsalang": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "sebastianmestre",
+     "url": "https://news.ycombinator.com/item?id=50898398",
+     "date": "2026-12-14T22:50:58Z",
+     "snippet": "A few weeks ago I was reminiscing about being a TA in the DSA course in university. The course was taught in C, which is a bad language to start learning DSA, so I decided to create a programming language for students to implement and understand algorithms and data structures in."
+    }
+   ]
+  },
+  "vera-genetics/era": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Dante690",
+     "url": "https://news.ycombinator.com/item?id=50898199",
+     "date": "2026-12-14T22:32:09Z",
+     "snippet": "Anyone interested in helping us build an open-source longevity research database? We're working on ERA at Vera Genetics and looking for scientists, curators & developers to join the project. It's early, and we'd love your help! eradb.org https://github.com/Vera-Genetics/ERA https"
+    }
+   ]
+  },
+  "uzdoom/uzdoom": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "biglyburrito",
+     "url": "https://news.ycombinator.com/item?id=50897859",
+     "date": "2026-12-14T22:02:27Z",
+     "snippet": "Yeah, apparently UZDoom is the fork of GZDoom that has replaced it, for that reason. https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-... https://github.com/UZDoom/UZDoom"
+    }
+   ]
+  },
+  "wellawaretech/solidrt": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "antoinevw",
+     "url": "https://news.ycombinator.com/item?id=50896995",
+     "date": "2026-12-14T20:57:45Z",
+     "snippet": "Would love if you try mine too. It's still alpha. Like Flutter with SolidJS on top, and a lot more, with deep MCP integration. https://github.com/wellawaretech/solidrt Built on OpenGL ES 3.0, so not as low level as yours. Right now I only tried Claude, so you may need to look int"
+    },
+    {
+     "source": "HN comment",
+     "author": "antoinevw",
+     "url": "https://news.ycombinator.com/item?id=50887672",
+     "date": "2026-12-14T09:43:55Z",
+     "snippet": "I'm working on SolidRT, the Solid Runtime - a cross-platform modern replacement for React Native and Flutter, or an opinionated Electron, build with Rust, SolidJS 2.0 on top. A single application bundle running everywhere. It started out as Flutter's Impeller renderer with SolidJ"
+    }
+   ],
+   "checkedAt": "2026-12-15T10:04:47.444Z",
+   "meta": {
+    "name": "solidrt",
+    "fullName": "wellawaretech/solidrt",
+    "description": "A modern toolkit for building cross-platform applications.",
+    "homepage": null,
+    "stars": 48,
+    "language": "Rust",
+    "topics": [],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-14T21:00:38Z"
+   },
+   "listedAt": "2026-12-15T10:04:48.038Z"
+  },
+  "championswimmer/pi-subagent-manager": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ghm2180",
+     "url": "https://news.ycombinator.com/item?id=50896449",
+     "date": "2026-12-14T20:19:31Z",
+     "snippet": "Nice. This is clearly the pattern to use for local agents as well. I have been using https://github.com/championswimmer/pi-subagent-manager which does exactly this but with local subagents. It steers them in real time on my instructions or on its own if it needs to, it wakes them"
+    }
+   ]
+  },
+  "fiv0/triplox": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "fiv0",
+     "url": "https://news.ycombinator.com/item?id=50894891",
+     "date": "2026-12-14T18:54:56Z",
+     "snippet": "I am working on an Datalog engine with incremental query support. As storage engine I use SlateDB and I compile the incremental queries to DBSP circuits (as Feldera does for SQL). I am aiming for way lighter circuits compared to Feldera. - https://triplox.xyz/ - https://github.co"
+    }
+   ]
+  },
+  "rivetsoft/apps": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "ulinaaron",
+     "url": "https://news.ycombinator.com/item?id=50894384",
+     "date": "2026-12-14T18:22:41Z",
+     "snippet": "Waddup HN ~ Aaron here. Rivet is a smorgasbord of Linux desktop apps, a shell, and a compositor. You could say it's a desktop environment, or at least the start of one. But it doesn't have to be: everything is designed to work on its own or \"better together.\" They share one simil"
+    }
+   ]
+  },
+  "samharbi/npustack": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Samharbi",
+     "url": "https://news.ycombinator.com/item?id=50894112",
+     "date": "2026-12-14T18:08:12Z",
+     "snippet": "I’m working on my own opinionated Podman infra for running Agents in containers with ROCm access on my laptop’s NPU (via AMDs FLM backend). This originally started with me trying to find a use case for it and eventually scope-creeped up to becoming a full env I use. The gist of i"
+    }
+   ]
+  },
+  "mirek/dx": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "mirekrusin",
+     "url": "https://news.ycombinator.com/item?id=50893611",
+     "date": "2026-12-14T17:37:32Z",
+     "snippet": "Great stuff. It's quite funny to read - just reached goal of self-hosted wasm target only language compiler [0] :) After success of [1], built in arguably currently the best wasm language (MoonBit) I'm convinced that this is the way to go. I'm going s-exp path so it's powerful la"
+    }
+   ]
+  },
+  "chuanqisun/upstream": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "osmoscraft",
+     "url": "https://news.ycombinator.com/item?id=50893303",
+     "date": "2026-12-14T17:19:08Z",
+     "snippet": "Scratch my own itch, built a local-first client for GitHub Projects. Using sqlite wasm + fts for storage (on OPFS). Using Github GraphQL API for sync. Try the demo: https://chuanqisun.github.io/upstream/?demo=true Source code: https://github.com/chuanqisun/upstream"
+    }
+   ]
+  },
+  "akspad/dedoomify": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "akshayp29",
+     "url": "https://news.ycombinator.com/item?id=50892878",
+     "date": "2026-12-14T16:56:39Z",
+     "snippet": "I'm working on dedoomify ( https://dedoomify.com ) - it's AI news minus the doom! What if AI failures were described like ordinary software issues? You can paste a link to an AI article and dedoomify turns down the apocalypse: \"the model is misaligned\" becomes \"the model has a bu"
+    }
+   ]
+  },
+  "terrakube-io/terrakube": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "solatic",
+     "url": "https://news.ycombinator.com/item?id=50892596",
+     "date": "2026-12-14T16:43:40Z",
+     "snippet": "Can't believe nobody recommended https://github.com/terrakube-io/terrakube yet, which is the closest thing to an actual HCP Terraform alternative, including protected access to state files and server-side terraform plan/apply. I'm also familiar with https://github.com/leg100/otf "
+    }
+   ]
+  },
+  "leg100/otf": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "solatic",
+     "url": "https://news.ycombinator.com/item?id=50892596",
+     "date": "2026-12-14T16:43:40Z",
+     "snippet": "Can't believe nobody recommended https://github.com/terrakube-io/terrakube yet, which is the closest thing to an actual HCP Terraform alternative, including protected access to state files and server-side terraform plan/apply. I'm also familiar with https://github.com/leg100/otf "
+    }
+   ]
+  },
+  "fireflyk64/gbdoom": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "daniel_rh",
+     "url": "https://news.ycombinator.com/item?id=50892026",
+     "date": "2026-12-14T16:09:04Z",
+     "snippet": "Author here: I was inspired earlier this year with the Game Boy Teapot https://news.ycombinator.com/item?id=46935791 showing realtime shaders on Game Boy. I wanted to play a game like F-Zero, my favorite SNES game, to Game Boy, a system with the link-cable, so I could finally rac"
+    }
+   ]
+  },
+  "hypercube33/recnc": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "hypercube33",
+     "url": "https://news.ycombinator.com/item?id=50891967",
+     "date": "2026-12-14T16:05:05Z",
+     "snippet": "If it makes you feel any better, I have a whole notebook of projects I chip away at until I cant get any further, then take it to AI models to try to make some progress and then put it back on the shelf until I can try again. * Rebuild of OpenRA to be more faithful to CNC, but fi"
+    }
+   ]
+  },
+  "frameworkcomputer/embeddedcontroller": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "Tade0",
+     "url": "https://news.ycombinator.com/item?id=50891910",
+     "date": "2026-12-14T16:01:52Z",
+     "snippet": "Open models have reached the \"oh, this is actually useful\" era frontier models did back in spring this year. Today I set Qwen4 35B loose on Framework's embedded controller firmware[0] asking it where's the part responsible for communication with its PD controllers, as I'm dealing"
+    }
+   ]
+  },
+  "gant-street/rastrata": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "hotdogsalesman",
+     "url": "https://news.ycombinator.com/item?id=50891514",
+     "date": "2026-12-14T15:38:07Z",
+     "snippet": "An open source alternative to QuickBooks/Xero. Rastrata is self-hostable, formally verified double-entry bookkeeping with a native CLI. We have some neat features, like our official Stripe integration with free automatic payout splitting so you save on taxes. https://rastrata.com"
+    }
+   ]
+  },
+  "gomesgoncalo/patchbay": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "LevelAd8",
+     "url": "https://news.ycombinator.com/item?id=50891337",
+     "date": "2026-12-14T15:26:36Z",
+     "snippet": "I don't have much free time but I have made some tools that I use for myself with AI. 1. https://lullimit.com/ My son tends to listen to the speaker in repeat, so this lets me set allowed hours and time per day, add or remove time depending on whether he needs it or whether I or "
+    }
+   ]
+  },
+  "gomesgoncalo/dynamic-speed-playback": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "LevelAd8",
+     "url": "https://news.ycombinator.com/item?id=50891337",
+     "date": "2026-12-14T15:26:36Z",
+     "snippet": "I don't have much free time but I have made some tools that I use for myself with AI. 1. https://lullimit.com/ My son tends to listen to the speaker in repeat, so this lets me set allowed hours and time per day, add or remove time depending on whether he needs it or whether I or "
+    }
+   ]
+  },
+  "gomesgoncalo/bwenv": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "LevelAd8",
+     "url": "https://news.ycombinator.com/item?id=50891337",
+     "date": "2026-12-14T15:26:36Z",
+     "snippet": "I don't have much free time but I have made some tools that I use for myself with AI. 1. https://lullimit.com/ My son tends to listen to the speaker in repeat, so this lets me set allowed hours and time per day, add or remove time depending on whether he needs it or whether I or "
+    }
+   ]
+  },
+  "ubuntu/ubuntu-project-docs": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "edelbitter",
+     "url": "https://news.ycombinator.com/item?id=50891182",
+     "date": "2026-12-14T15:18:50Z",
+     "snippet": "Just a few years ago Ubuntu documentation was scattered across various sites, some not even under source version control or reasonably accessible (wiki, discourse, static pages, sub-project-specific tooling, ..). Now its mostly text files tracked in git [1], hosted with predictab"
+    }
+   ]
+  },
+  "dzyanis/software-project-maturity-assessment": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "dzyanis",
+     "url": "https://news.ycombinator.com/item?id=50890819",
+     "date": "2026-12-14T14:55:02Z",
+     "snippet": "I'm working on an open-source framework for assessing software project maturity, identifying weaknesses, and prioritizing improvements. It supports both manual and LLM-assisted assessments. I'd love to hear your feedback! https://github.com/dzyanis/software-project-maturity-asses"
+    }
+   ]
+  },
+  "dzyanis/software-project-maturity-assessm": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "dzyanis",
+     "url": "https://news.ycombinator.com/item?id=50890819",
+     "date": "2026-12-14T14:55:02Z",
+     "snippet": "I'm working on an open-source framework for assessing software project maturity, identifying weaknesses, and prioritizing improvements. It supports both manual and LLM-assisted assessments. I'd love to hear your feedback! https://github.com/dzyanis/software-project-maturity-asses"
+    }
+   ]
+  },
+  "christianivanov/probative": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "peltre",
+     "url": "https://news.ycombinator.com/item?id=50890682",
+     "date": "2026-12-14T14:45:09Z",
+     "snippet": "Now that I have more time since I was laid off in September :'-), I'm working on Probative ( https://github.com/christianivanov/probative ), a tool that helps maintainers and security teams determine whether PoC reported vulnerabilities are reproducible or not and includes a sign"
+    }
+   ]
+  },
+  "christianivanov/probative-curl-demo": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "peltre",
+     "url": "https://news.ycombinator.com/item?id=50890682",
+     "date": "2026-12-14T14:45:09Z",
+     "snippet": "Now that I have more time since I was laid off in September :'-), I'm working on Probative ( https://github.com/christianivanov/probative ), a tool that helps maintainers and security teams determine whether PoC reported vulnerabilities are reproducible or not and includes a sign"
+    }
+   ]
+  },
+  "mlang/strudel.cc": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "lynx97",
+     "url": "https://news.ycombinator.com/item?id=50889952",
+     "date": "2026-12-14T13:52:01Z",
+     "snippet": "OH, strudel! Such a cool system. 20 years after SuperCollider, I finally have a code-based music tool which comes with bells and whistles included. I absolutely love it. Since this just came up here, I can't resist and shamelessly plug my Strudel TUI: https://github.com/mlang/str"
+    }
+   ]
+  },
+  "clickhouse/walshadow": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "__s",
+     "url": "https://news.ycombinator.com/item?id=50889621",
+     "date": "2026-12-14T13:28:32Z",
+     "snippet": "Small step I took: while having large files broken up into modules, added a ci step enforcing acyclic module dependencies, https://github.com/ClickHouse/walshadow/blob/main/ci/module_... On languages for nobody, awk is pretty great over python. This script runs in under a second "
+    }
+   ]
+  },
+  "vikl5/rex-nest": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "vikl5",
+     "url": "https://news.ycombinator.com/item?id=50888282",
+     "date": "2026-12-14T11:07:56Z",
+     "snippet": "I'm working on my first open source project, a plugin for Rex. My main gripe/struggle with running a lot of coding agents at the same time is that I keep losing track of its status, its jira ticket status and whether someone has reviewed its PR without me noticing. rex-nest is a "
+    }
+   ]
+  },
+  "jovancherian/flowsync": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "jovancherian",
+     "url": "https://news.ycombinator.com/item?id=50888240",
+     "date": "2026-12-14T11:01:54Z",
+     "snippet": "I am working on an AI MCP project called FlowSync. The MVP is not ready yet but you can check out my Github repo https://github.com/jovancherian/FlowSync for progress. It is basically and agentic plugin that syncs context between different AI services. Because in the future we ar"
+    }
+   ]
+  },
+  "justinram11/dailies": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "justinram11",
+     "url": "https://news.ycombinator.com/item?id=50887626",
+     "date": "2026-12-14T09:37:33Z",
+     "snippet": "I've been working on Dailies, a Lightroom-like application for video that auto-captions videos and photos automatically using models running locally on my Strix Halo box. I really enjoy the collages that Google Photos and Apple Photos create on my last decade of photos (especiall"
+    }
+   ]
+  },
+  "vayumq/vayumq": {
+   "mentions": [
+    {
+     "source": "HN comment",
+     "author": "vayumq",
+     "url": "https://news.ycombinator.com/item?id=50887506",
+     "date": "2026-12-14T09:21:24Z",
+     "snippet": "I've been working on a kafka alternative message broker in rust completely started form scratch and inbuilt mcp and scheduled topics and web console and many more. Need more contributors and teams and form past 11 months i brought up to jepsen testing and bench-marking had lot mo"
+    }
+   ]
+  },
+  "pascalnehlsen/shift-left-guard": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "PascalNehlsen",
+     "url": "https://news.ycombinator.com/item?id=50888172",
+     "date": "2026-12-14T10:53:41.000Z",
+     "snippet": "Location: Germany, moving to the Algarve, Portugal (CET/WET) Remote: Yes, fully remote only Willing to relocate: No (already moving to Portugal), happy to travel for team offsites Technologies: GCP, AWS, Hetzner, Terraform, Ansible, Docker, GitHub Actions, GitLab CI, Python, Go, "
+    }
+   ]
+  },
+  "tanstack/ai": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "harshlocham",
+     "url": "https://news.ycombinator.com/item?id=50891729",
+     "date": "2026-12-14T15:50:15.000Z",
+     "snippet": "Location: Punjab, India (IST) Remote: Yes Willing to relocate: Yes Technologies: TypeScript ,Docker ,PostgreSQL, Node.js, Next.js, MongoDB, Redis, LLM apps, RAG Résumé/CV: harshlocham.com Email: hello@harshlocham.com Full-stack engineer building AI features from backend to UI. - "
+    }
+   ]
+  },
+  "incoai/splash": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "jckahn",
+     "url": "https://news.ycombinator.com/item?id=50898576",
+     "date": "2026-12-14T23:08:16.000Z",
+     "snippet": "Use Splash for better speeds: https://github.com/incoai/splash"
+    },
+    {
+     "source": "Ask HN",
+     "author": "jckahn",
+     "url": "https://news.ycombinator.com/item?id=50898570",
+     "date": "2026-12-14T23:07:41.000Z",
+     "snippet": "Splash: https://github.com/incoai/splash"
+    }
+   ],
+   "checkedAt": "2026-12-15T10:04:47.787Z",
+   "meta": {
+    "name": "splash",
+    "fullName": "incoai/splash",
+    "description": "A local inference engine for Apple silicon, built around the model.",
+    "homepage": "https://inco.ai/blog/splash/",
+    "stars": 4245,
+    "language": "C++",
+    "topics": [
+     "apple-silicon",
+     "coding-agents",
+     "llm-inference",
+     "macos",
+     "metal",
+     "speculative-decoding"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushedAt": "2026-12-14T23:51:52Z"
+   },
+   "listedAt": "2026-12-15T10:04:48.038Z"
+  },
+  "worldmaker/blog.worldmaker.net": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "WorldMaker",
+     "url": "https://news.ycombinator.com/item?id=50895204",
+     "date": "2026-12-14T19:14:20.000Z",
+     "snippet": "One of the tools for me has been reminding myself that we're not alone in this struggle. Humans are a social species and solidarity can be important if we remember enough to build those bridges and find each other. There are from time to time the counter-opinion headlines still o"
+    }
+   ]
+  },
+  "paradise-runner/toast": {
+   "mentions": [
+    {
+     "source": "Ask HN",
+     "author": "dividedcomet",
+     "url": "https://news.ycombinator.com/item?id=50888338",
+     "date": "2026-12-14T11:16:11.000Z",
+     "snippet": "https://github.com/paradise-runner/toast (Creator) for code edits and a custom meta-harness at work for more throughput on reviews and tickets"
+    }
+   ]
+  },
+  "ds-kimi/keytremor": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "daRealDodo",
+     "url": "https://news.ycombinator.com/item?id=50896804",
+     "date": "2026-12-14T20:43:21Z",
+     "snippet": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor (329 points)"
+    }
+   ]
+  },
+  "gradiated/grad": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "james_impliu",
+     "url": "https://news.ycombinator.com/item?id=50893397",
+     "date": "2026-12-14T17:25:06Z",
+     "snippet": "Show HN: Grad – open-source post-training stack for developers (192 points)"
+    }
+   ]
+  },
+  "azzurriii/egron": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "azzurriii",
+     "url": "https://news.ycombinator.com/item?id=50865651",
+     "date": "2026-12-12T14:06:24Z",
+     "snippet": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch (101 points)"
+    }
+   ]
+  },
+  "slatedb/slatedb": {
+   "mentions": [
+    {
+     "source": "HN front page",
+     "author": "jinqueeny",
+     "url": "https://news.ycombinator.com/item?id=50788156",
+     "date": "2026-12-06T21:47:15Z",
+     "snippet": "Slatedb, Etcd in Rust (122 points)"
+    }
+   ]
+  },
+  "justbrowsing/justbrowsing": {
+   "mentions": [
+    {
+     "source": "Stack Exchange",
+     "author": "se:talles",
+     "url": "https://softwarerecs.stackexchange.com/a/6882",
+     "date": "2014-06-11T18:31:32.000Z",
+     "snippet": "Have you tried JustBrowsing ? Seems to be what you are looking for. [X] Installable on a USB device \"Boot from CD-ROM, USB , hard drive, I-ODD, or Virtual Machine.\" There is an USB boot option on the Start Guide that guides you through. [X] An up-todate browser (preferably Chrome"
+    }
+   ]
+  },
+  "mariusor/mpris-scrobbler": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:webonaire@exquisite.social",
+     "url": "https://exquisite.social/@webonaire/117788437099469666",
+     "date": "2026-12-15T04:28:35.000Z",
+     "snippet": "Free Software Advent - Day 14 I almost missed it! A quick mention of mpris-scrobbler - \"A minimalistic user daemon to submit the songs you're playing to audioscrobbler services like listenbrainz.org, libre.fm and last.fm. I like using this instead of having to set up a plugin in "
+    }
+   ]
+  },
+  "mariusor/mpris-scro": {
+   "mentions": [
+    {
+     "source": "Fosstodon",
+     "author": "mastodon:webonaire@exquisite.social",
+     "url": "https://exquisite.social/@webonaire/117788437099469666",
+     "date": "2026-12-15T04:28:35.000Z",
+     "snippet": "Free Software Advent - Day 14 I almost missed it! A quick mention of mpris-scrobbler - \"A minimalistic user daemon to submit the songs you're playing to audioscrobbler services like listenbrainz.org, libre.fm and last.fm. I like using this instead of having to set up a plugin in "
+    }
+   ]
   }
  },
  "hnThreads": {
@@ -177341,29 +178132,30 @@
   "50656763": 1796980370383,
   "50657957": 1796980370941,
   "50685061": 1797168086551,
-  "50697631": 1797234550650,
-  "50716605": 1797234550410,
-  "50716606": 1797234550347,
-  "50734479": 1797234550359,
-  "50750281": 1797234551697,
+  "50697631": 1797329038020,
+  "50716605": 1797329033476,
+  "50716606": 1797329033832,
+  "50734479": 1797329034203,
+  "50750281": 1797329039895,
   "50773852": 1796849356834,
-  "50796504": 1797234552284,
-  "50797973": 1797234551148,
-  "50798828": 1797234550749,
-  "50805617": 1797234552373,
-  "50808369": 1797234550893,
-  "50808749": 1797234551493,
-  "50820868": 1797234550732,
-  "50822944": 1797234552142,
-  "50826155": 1797234553266,
-  "50835699": 1797234550967,
-  "50840177": 1797234551206,
-  "50854831": 1797234550637,
-  "50859956": 1797234551881,
-  "50865757": 1797234551489,
-  "50869932": 1797234550223,
-  "50872798": 1797234551374,
-  "50876719": 1797234552038,
-  "50883318": 1797234552172
+  "50796504": 1797329041737,
+  "50797973": 1797329036670,
+  "50798828": 1797329035963,
+  "50805617": 1797329043180,
+  "50808369": 1797329038037,
+  "50808749": 1797329040607,
+  "50820868": 1797329036633,
+  "50822944": 1797329041108,
+  "50826155": 1797329043959,
+  "50835699": 1797329038259,
+  "50840177": 1797329037857,
+  "50854831": 1797329036472,
+  "50859956": 1797329041457,
+  "50865757": 1797329039915,
+  "50869932": 1797329033856,
+  "50872798": 1797329039535,
+  "50876719": 1797329039299,
+  "50883318": 1797329041884,
+  "50890747": 1797329039636
  }
 }
